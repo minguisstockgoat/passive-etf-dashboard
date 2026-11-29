@@ -3,120 +3,112 @@
  "name": "TIGER 바이오TOP10",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-11-27",
- "total_weight": 99.99,
+ "asof": "2026-11-29",
+ "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "068270",
    "name": "셀트리온",
-   "weight": 32.25,
+   "weight": 31.57,
    "shares": 481.0,
-   "amount": 103655500.0,
+   "amount": 106301000.0,
    "over_cap": true
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
-   "weight": 25.79,
+   "weight": 24.88,
    "shares": 62.0,
-   "amount": 82894000.0,
-   "over_cap": true
+   "amount": 83762000.0,
+   "over_cap": false
   },
   {
    "code": "196170",
    "name": "알테오젠",
-   "weight": 16.64,
+   "weight": 17.38,
    "shares": 314.0,
-   "amount": 53474200.0,
+   "amount": 58498200.0,
    "over_cap": false
   },
   {
    "code": "000100",
    "name": "유한양행",
-   "weight": 5.72,
+   "weight": 5.54,
    "shares": 224.0,
-   "amount": 18390400.0,
+   "amount": 18636800.0,
    "over_cap": false
   },
   {
    "code": "326030",
    "name": "SK바이오팜",
-   "weight": 4.48,
+   "weight": 4.6,
    "shares": 159.0,
-   "amount": 14389500.0,
+   "amount": 15502500.0,
    "over_cap": false
   },
   {
    "code": "028300",
    "name": "HLB",
-   "weight": 4.3,
+   "weight": 4.48,
    "shares": 476.0,
-   "amount": 13804000.0,
+   "amount": 15089200.0,
    "over_cap": false
   },
   {
    "code": "128940",
    "name": "한미약품",
-   "weight": 3.77,
+   "weight": 3.79,
    "shares": 26.0,
-   "amount": 12129000.0,
+   "amount": 12766000.0,
    "over_cap": false
   },
   {
    "code": "000250",
    "name": "삼천당제약",
-   "weight": 2.9,
+   "weight": 3.16,
    "shares": 56.0,
-   "amount": 9318400.0,
+   "amount": 10634400.0,
    "over_cap": false
   },
   {
    "code": "0126Z0",
    "name": "삼성에피스홀딩스",
-   "weight": 2.46,
+   "weight": 2.52,
    "shares": 22.0,
-   "amount": 7920000.0,
+   "amount": 8470000.0,
    "over_cap": false
   },
   {
    "code": "298380",
    "name": "에이비엘바이오",
-   "weight": 1.93,
+   "weight": 2.33,
    "shares": 168.0,
-   "amount": 6207600.0,
+   "amount": 7854000.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": -0.25,
-   "shares": -802785.0,
-   "amount": -802785.0,
+   "shares": -838653.0,
+   "amount": -838653.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 19491311700,
+  "count": 1,
+  "total_sell": 16824226050,
   "items": [
    {
     "code": "068270",
     "name": "셀트리온",
-    "weight": 32.25,
+    "weight": 31.57,
     "cap_pct": 25.0,
-    "excess_pp": 7.25,
-    "sell_amount": 17576120625
-   },
-   {
-    "code": "207940",
-    "name": "삼성바이오로직스",
-    "weight": 25.79,
-    "cap_pct": 25.0,
-    "excess_pp": 0.79,
-    "sell_amount": 1915191075
+    "excess_pp": 6.57,
+    "sell_amount": 16824226050
    }
   ]
  },

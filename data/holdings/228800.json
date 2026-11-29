@@ -3,128 +3,128 @@
  "name": "TIGER 여행레저",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-11-27",
+ "asof": "2026-11-29",
  "total_weight": 100.01,
  "count": 17,
  "holdings": [
   {
    "code": "034230",
    "name": "파라다이스",
-   "weight": 10.22,
+   "weight": 10.19,
    "shares": 688.0,
-   "amount": 8015200.0,
+   "amount": 8097760.0,
+   "over_cap": true
+  },
+  {
+   "code": "032350",
+   "name": "롯데관광개발",
+   "weight": 10.1,
+   "shares": 680.0,
+   "amount": 8024000.0,
    "over_cap": true
   },
   {
    "code": "008770",
    "name": "호텔신라",
-   "weight": 9.88,
+   "weight": 9.86,
    "shares": 200.0,
-   "amount": 7750000.0,
-   "over_cap": false
-  },
-  {
-   "code": "032350",
-   "name": "롯데관광개발",
-   "weight": 9.87,
-   "shares": 680.0,
-   "amount": 7738400.0,
+   "amount": 7830000.0,
    "over_cap": false
   },
   {
    "code": "035250",
    "name": "강원랜드",
-   "weight": 9.85,
+   "weight": 9.7,
    "shares": 551.0,
-   "amount": 7725020.0,
+   "amount": 7708490.0,
    "over_cap": false
   },
   {
    "code": "020560",
    "name": "아시아나항공",
-   "weight": 9.44,
+   "weight": 9.34,
    "shares": 922.0,
-   "amount": 7403660.0,
+   "amount": 7422100.0,
    "over_cap": false
   },
   {
    "code": "003490",
    "name": "대한항공",
-   "weight": 9.28,
+   "weight": 9.3,
    "shares": 245.0,
-   "amount": 7276500.0,
+   "amount": 7386750.0,
    "over_cap": false
   },
   {
    "code": "039130",
    "name": "하나투어",
-   "weight": 6.8,
+   "weight": 6.71,
    "shares": 163.0,
    "amount": 5330100.0,
    "over_cap": false
   },
   {
-   "code": "089590",
-   "name": "제주항공",
-   "weight": 6.1,
-   "shares": 574.0,
-   "amount": 4781420.0,
+   "code": "006730",
+   "name": "서부T&D",
+   "weight": 5.83,
+   "shares": 477.0,
+   "amount": 4631670.0,
    "over_cap": false
   },
   {
-   "code": "006730",
-   "name": "서부T&D",
-   "weight": 5.68,
-   "shares": 477.0,
-   "amount": 4455180.0,
+   "code": "089590",
+   "name": "제주항공",
+   "weight": 5.77,
+   "shares": 574.0,
+   "amount": 4580520.0,
    "over_cap": false
   },
   {
    "code": "114090",
    "name": "GKL",
-   "weight": 4.38,
+   "weight": 4.46,
    "shares": 469.0,
-   "amount": 3433080.0,
+   "amount": 3545640.0,
    "over_cap": false
   },
   {
    "code": "025980",
    "name": "아난티",
-   "weight": 4.12,
+   "weight": 4.4,
    "shares": 1024.0,
-   "amount": 3230720.0,
+   "amount": 3496960.0,
    "over_cap": false
   },
   {
    "code": "499790",
    "name": "GS피앤엘",
-   "weight": 4.11,
+   "weight": 4.33,
    "shares": 123.0,
-   "amount": 3222600.0,
+   "amount": 3437850.0,
    "over_cap": false
   },
   {
    "code": "298690",
    "name": "에어부산",
-   "weight": 3.33,
+   "weight": 3.28,
    "shares": 1387.0,
-   "amount": 2613108.0,
+   "amount": 2607560.0,
    "over_cap": false
   },
   {
    "code": "272450",
    "name": "진에어",
-   "weight": 3.19,
+   "weight": 3.03,
    "shares": 323.0,
-   "amount": 2500020.0,
+   "amount": 2409580.0,
    "over_cap": false
   },
   {
    "code": "080160",
    "name": "모두투어",
-   "weight": 2.96,
+   "weight": 2.92,
    "shares": 228.0,
-   "amount": 2323320.0,
+   "amount": 2316480.0,
    "over_cap": false
   },
   {
@@ -132,31 +132,39 @@
    "name": "레드캡투어",
    "weight": 0.67,
    "shares": 54.0,
-   "amount": 522180.0,
+   "amount": 529200.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 0.13,
-   "shares": 100074.0,
-   "amount": 100074.0,
+   "weight": 0.12,
+   "shares": 96532.0,
+   "amount": 96532.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 147687870,
+  "count": 2,
+  "total_sell": 196659150,
   "items": [
    {
     "code": "034230",
     "name": "파라다이스",
-    "weight": 10.22,
+    "weight": 10.19,
     "cap_pct": 10.0,
-    "excess_pp": 0.22,
-    "sell_amount": 147687870
+    "excess_pp": 0.19,
+    "sell_amount": 128845650
+   },
+   {
+    "code": "032350",
+    "name": "롯데관광개발",
+    "weight": 10.1,
+    "cap_pct": 10.0,
+    "excess_pp": 0.1,
+    "sell_amount": 67813500
    }
   ]
  },

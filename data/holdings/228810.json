@@ -3,152 +3,160 @@
  "name": "TIGER 미디어컨텐츠",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-11-27",
- "total_weight": 100.0,
+ "asof": "2026-11-29",
+ "total_weight": 100.01,
  "count": 12,
  "holdings": [
   {
    "code": "253450",
    "name": "스튜디오드래곤",
-   "weight": 14.18,
+   "weight": 14.07,
    "shares": 446.0,
-   "amount": 15141700.0,
+   "amount": 15498500.0,
    "over_cap": true
   },
   {
    "code": "035760",
    "name": "CJ ENM",
-   "weight": 13.4,
+   "weight": 12.75,
    "shares": 262.0,
-   "amount": 14305200.0,
-   "over_cap": true
-  },
-  {
-   "code": "041510",
-   "name": "에스엠",
-   "weight": 10.98,
-   "shares": 117.0,
-   "amount": 11723400.0,
+   "amount": 14043200.0,
    "over_cap": true
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 10.9,
+   "weight": 10.87,
    "shares": 239.0,
-   "amount": 11639300.0,
+   "amount": 11973900.0,
+   "over_cap": true
+  },
+  {
+   "code": "041510",
+   "name": "에스엠",
+   "weight": 10.66,
+   "shares": 117.0,
+   "amount": 11746800.0,
    "over_cap": true
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 10.1,
+   "weight": 10.22,
    "shares": 222.0,
-   "amount": 10778100.0,
+   "amount": 11255400.0,
    "over_cap": true
   },
   {
    "code": "376300",
    "name": "디어유",
-   "weight": 9.94,
+   "weight": 10.01,
    "shares": 489.0,
-   "amount": 10611300.0,
-   "over_cap": false
+   "amount": 11026950.0,
+   "over_cap": true
   },
   {
    "code": "352820",
    "name": "하이브",
-   "weight": 9.57,
+   "weight": 9.41,
    "shares": 55.0,
-   "amount": 10213500.0,
+   "amount": 10373000.0,
    "over_cap": false
   },
   {
    "code": "473980",
    "name": "노머스",
-   "weight": 6.97,
+   "weight": 7.12,
    "shares": 630.0,
-   "amount": 7446600.0,
+   "amount": 7843500.0,
    "over_cap": false
   },
   {
    "code": "403850",
    "name": "더핑크퐁컴퍼니",
-   "weight": 6.04,
+   "weight": 6.16,
    "shares": 635.0,
-   "amount": 6445250.0,
+   "amount": 6788150.0,
    "over_cap": false
   },
   {
    "code": "419530",
    "name": "SAMG엔터",
-   "weight": 4.72,
+   "weight": 5.59,
    "shares": 405.0,
-   "amount": 5042250.0,
+   "amount": 6156000.0,
    "over_cap": false
   },
   {
    "code": "086980",
    "name": "쇼박스",
-   "weight": 3.05,
+   "weight": 3.0,
    "shares": 2232.0,
-   "amount": 3254256.0,
+   "amount": 3310056.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.15,
-   "shares": 163148.0,
-   "amount": 163148.0,
+   "shares": 159895.0,
+   "amount": 159895.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 5,
-  "total_sell": 8261331360,
+  "count": 6,
+  "total_sell": 7605397800,
   "items": [
    {
     "code": "253450",
     "name": "스튜디오드래곤",
-    "weight": 14.18,
+    "weight": 14.07,
     "cap_pct": 10.0,
-    "excess_pp": 4.18,
-    "sell_amount": 3612172080
+    "excess_pp": 4.07,
+    "sell_amount": 3607688700
    },
    {
     "code": "035760",
     "name": "CJ ENM",
-    "weight": 13.4,
+    "weight": 12.75,
     "cap_pct": 10.0,
-    "excess_pp": 3.4,
-    "sell_amount": 2938130400
-   },
-   {
-    "code": "041510",
-    "name": "에스엠",
-    "weight": 10.98,
-    "cap_pct": 10.0,
-    "excess_pp": 0.98,
-    "sell_amount": 846872880
+    "excess_pp": 2.75,
+    "sell_amount": 2437627500
    },
    {
     "code": "035900",
     "name": "JYP Ent.",
-    "weight": 10.9,
+    "weight": 10.87,
     "cap_pct": 10.0,
-    "excess_pp": 0.9,
-    "sell_amount": 777740400
+    "excess_pp": 0.87,
+    "sell_amount": 771176700
+   },
+   {
+    "code": "041510",
+    "name": "에스엠",
+    "weight": 10.66,
+    "cap_pct": 10.0,
+    "excess_pp": 0.66,
+    "sell_amount": 585030600
    },
    {
     "code": "122870",
     "name": "와이지엔터테인먼트",
-    "weight": 10.1,
+    "weight": 10.22,
     "cap_pct": 10.0,
-    "excess_pp": 0.1,
-    "sell_amount": 86415600
+    "excess_pp": 0.22,
+    "sell_amount": 195010200
+   },
+   {
+    "code": "376300",
+    "name": "디어유",
+    "weight": 10.01,
+    "cap_pct": 10.0,
+    "excess_pp": 0.01,
+    "sell_amount": 8864100
    }
   ]
  },

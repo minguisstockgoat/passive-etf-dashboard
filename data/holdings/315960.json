@@ -3,92 +3,107 @@
  "name": "RISE 대형고배당10TR",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-11-27",
- "total_weight": 99.24,
+ "asof": "2026-11-30",
+ "total_weight": 99.27,
  "count": 10,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 24.99,
+   "weight": 25.33,
    "shares": 4007.0,
-   "amount": 686399100.0,
-   "over_cap": false
+   "amount": 717653700.0,
+   "over_cap": true
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 22.85,
+   "weight": 23.35,
    "shares": 596.0,
-   "amount": 627588000.0,
-   "over_cap": false
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "weight": 9.16,
-   "shares": 1732.0,
-   "amount": 251659600.0,
+   "amount": 661560000.0,
    "over_cap": false
   },
   {
    "code": "005380",
    "name": "현대차",
-   "weight": 8.97,
+   "weight": 9.03,
    "shares": 951.0,
-   "amount": 246309000.0,
+   "amount": 255819000.0,
+   "over_cap": false
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "weight": 8.86,
+   "shares": 1732.0,
+   "amount": 251140000.0,
    "over_cap": false
   },
   {
    "code": "032830",
    "name": "삼성생명",
-   "weight": 7.58,
+   "weight": 7.72,
    "shares": 929.0,
-   "amount": 208096000.0,
+   "amount": 218779500.0,
    "over_cap": false
   },
   {
    "code": "055550",
    "name": "신한지주",
-   "weight": 6.8,
+   "weight": 6.53,
    "shares": 2205.0,
-   "amount": 186763500.0,
+   "amount": 184999500.0,
    "over_cap": false
   },
   {
    "code": "000270",
    "name": "기아",
-   "weight": 6.19,
+   "weight": 6.06,
    "shares": 1813.0,
-   "amount": 169878100.0,
+   "amount": 171691100.0,
    "over_cap": false
   },
   {
    "code": "086790",
    "name": "하나금융지주",
-   "weight": 5.53,
+   "weight": 5.32,
    "shares": 1274.0,
-   "amount": 151860800.0,
+   "amount": 150586800.0,
    "over_cap": false
   },
   {
    "code": "316140",
    "name": "우리금융지주",
-   "weight": 3.84,
+   "weight": 3.71,
    "shares": 3382.0,
-   "amount": 105518400.0,
+   "amount": 105180200.0,
    "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 3.33,
+   "weight": 3.36,
    "shares": 368.0,
-   "amount": 91448000.0,
+   "amount": 95128000.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 25.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 1201538250,
+  "items": [
+   {
+    "code": "005930",
+    "name": "삼성전자",
+    "weight": 25.33,
+    "cap_pct": 25.0,
+    "excess_pp": 0.33,
+    "sell_amount": 1201538250
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.25,
   "index_exception": false,
