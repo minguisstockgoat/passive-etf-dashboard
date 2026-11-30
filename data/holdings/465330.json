@@ -3,92 +3,107 @@
  "name": "RISE 2차전지TOP10",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-11-30",
- "total_weight": 99.0,
+ "asof": "2026-12-01",
+ "total_weight": 99.01,
  "count": 10,
  "holdings": [
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 14.94,
+   "weight": 15.15,
    "shares": 77.0,
-   "amount": 34842500.0,
-   "over_cap": false
+   "amount": 36228500.0,
+   "over_cap": true
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 14.52,
+   "weight": 14.36,
    "shares": 107.0,
-   "amount": 33865500.0,
+   "amount": 34347000.0,
    "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 14.3,
+   "weight": 14.0,
    "shares": 129.0,
-   "amount": 33346500.0,
+   "amount": 33475500.0,
    "over_cap": false
   },
   {
    "code": "096770",
    "name": "SK이노베이션",
-   "weight": 12.92,
+   "weight": 12.79,
    "shares": 314.0,
-   "amount": 30144000.0,
+   "amount": 30583600.0,
    "over_cap": false
   },
   {
    "code": "086520",
    "name": "에코프로",
-   "weight": 12.66,
+   "weight": 12.75,
    "shares": 405.0,
-   "amount": 29524500.0,
+   "amount": 30496500.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 10.89,
+   "weight": 11.08,
    "shares": 145.0,
-   "amount": 25404000.0,
+   "amount": 26506000.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 9.54,
+   "weight": 9.61,
    "shares": 242.0,
-   "amount": 22264000.0,
+   "amount": 22990000.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 3.73,
+   "weight": 3.7,
    "shares": 118.0,
-   "amount": 8696600.0,
+   "amount": 8838200.0,
    "over_cap": false
   },
   {
    "code": "014680",
    "name": "한솔케미칼",
-   "weight": 2.8,
+   "weight": 2.81,
    "shares": 34.0,
-   "amount": 6534800.0,
+   "amount": 6718400.0,
    "over_cap": false
   },
   {
    "code": "011790",
    "name": "SKC",
-   "weight": 2.7,
+   "weight": 2.76,
    "shares": 92.0,
-   "amount": 6302000.0,
+   "amount": 6596400.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 15.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 88768500,
+  "items": [
+   {
+    "code": "006400",
+    "name": "삼성SDI",
+    "weight": 15.15,
+    "cap_pct": 15.0,
+    "excess_pp": 0.15,
+    "sell_amount": 88768500
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.15,
   "index_exception": false,
