@@ -1,6 +1,6 @@
 {
  "as_of": "2026-11-30",
- "generated_at": "2026-12-01T08:58:49+09:00",
+ "generated_at": "2026-12-01T20:48:54+09:00",
  "count": 158,
  "min_cap_eok": 300,
  "reg_note": "자본시장법 시행령 §80 — 지수형 ETF는 동일종목을 자산의 30%까지 편입 가능. 기초지수 내 비중이 30%를 넘는 대표종목(예: 삼성전자)은 그 지수 비중까지 예외 허용. cap을 둔 테마·전략 지수는 정기변경 때 상한으로 재조정된다.",
@@ -97,7 +97,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -155,28 +155,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 195878311200,
+    "total_sell": 200672535600,
     "items": [
-     {
-      "code": "005930",
-      "name": "삼성전자",
-      "weight": 26.87,
-      "cap_pct": 25.0,
-      "excess_pp": 1.87,
-      "sell_amount": 128074280400
-     },
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 25.99,
+      "weight": 26.56,
       "cap_pct": 25.0,
-      "excess_pp": 0.99,
-      "sell_amount": 67804030800
+      "excess_pp": 1.56,
+      "sell_amount": 106842715200
+     },
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "weight": 26.37,
+      "cap_pct": 25.0,
+      "excess_pp": 1.37,
+      "sell_amount": 93829820400
      }
     ]
    },
@@ -623,7 +623,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1019,7 +1019,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1268,7 +1268,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1326,7 +1326,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1545,7 +1545,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1601,36 +1601,36 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 3,
-    "total_sell": 41637360000,
+    "total_sell": 35976140000,
     "items": [
      {
       "code": "316140",
       "name": "우리금융지주",
-      "weight": 16.95,
+      "weight": 16.74,
       "cap_pct": 15.0,
-      "excess_pp": 1.95,
-      "sell_amount": 17805450000
+      "excess_pp": 1.74,
+      "sell_amount": 15887940000
      },
      {
       "code": "086790",
       "name": "하나금융지주",
-      "weight": 16.91,
+      "weight": 16.7,
       "cap_pct": 15.0,
-      "excess_pp": 1.91,
-      "sell_amount": 17440210000
+      "excess_pp": 1.7,
+      "sell_amount": 15522700000
      },
      {
       "code": "105560",
       "name": "KB금융",
-      "weight": 15.7,
+      "weight": 15.5,
       "cap_pct": 15.0,
-      "excess_pp": 0.7,
-      "sell_amount": 6391700000
+      "excess_pp": 0.5,
+      "sell_amount": 4565500000
      }
     ]
    },
@@ -1903,36 +1903,36 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 3,
-    "total_sell": 20546366400,
+    "total_sell": 18642456000,
     "items": [
      {
       "code": "005490",
       "name": "POSCO홀딩스",
-      "weight": 16.3,
+      "weight": 15.97,
       "cap_pct": 15.0,
-      "excess_pp": 1.3,
-      "sell_amount": 10312848000
-     },
-     {
-      "code": "373220",
-      "name": "LG에너지솔루션",
-      "weight": 15.68,
-      "cap_pct": 15.0,
-      "excess_pp": 0.68,
-      "sell_amount": 5394412800
+      "excess_pp": 0.97,
+      "sell_amount": 7694971200
      },
      {
       "code": "006400",
       "name": "삼성SDI",
-      "weight": 15.61,
+      "weight": 15.85,
       "cap_pct": 15.0,
-      "excess_pp": 0.61,
-      "sell_amount": 4839105600
+      "excess_pp": 0.85,
+      "sell_amount": 6743016000
+     },
+     {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "weight": 15.53,
+      "cap_pct": 15.0,
+      "excess_pp": 0.53,
+      "sell_amount": 4204468800
      }
     ]
    },
@@ -2052,7 +2052,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2243,28 +2243,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
-    "count": 2,
-    "total_sell": 2075789450,
+    "count": 1,
+    "total_sell": 2879320850,
     "items": [
      {
       "code": "298040",
       "name": "효성중공업",
-      "weight": 25.23,
+      "weight": 25.43,
       "cap_pct": 25.0,
-      "excess_pp": 0.23,
-      "sell_amount": 1540101850
-     },
-     {
-      "code": "010120",
-      "name": "LS ELECTRIC",
-      "weight": 25.08,
-      "cap_pct": 25.0,
-      "excess_pp": 0.08,
-      "sell_amount": 535687600
+      "excess_pp": 0.43,
+      "sell_amount": 2879320850
      }
     ]
    },
@@ -2327,28 +2319,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 11261337500,
+    "total_sell": 13022887500,
     "items": [
      {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "weight": 26.55,
+      "weight": 26.37,
       "cap_pct": 25.0,
-      "excess_pp": 1.55,
-      "sell_amount": 9751437500
+      "excess_pp": 1.37,
+      "sell_amount": 8619012500
      },
      {
       "code": "006400",
       "name": "삼성SDI",
-      "weight": 25.24,
+      "weight": 25.7,
       "cap_pct": 25.0,
-      "excess_pp": 0.24,
-      "sell_amount": 1509900000
+      "excess_pp": 0.7,
+      "sell_amount": 4403875000
      }
     ]
    },
@@ -2859,20 +2851,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 873828000,
+    "total_sell": 1310742000,
     "items": [
      {
       "code": "000270",
       "name": "기아",
-      "weight": 25.18,
+      "weight": 25.27,
       "cap_pct": 25.0,
-      "excess_pp": 0.18,
-      "sell_amount": 873828000
+      "excess_pp": 0.27,
+      "sell_amount": 1310742000
      }
     ]
    },
@@ -2934,20 +2926,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 5108749500,
+    "total_sell": 5687098500,
     "items": [
      {
       "code": "000720",
       "name": "현대건설",
-      "weight": 26.06,
+      "weight": 26.18,
       "cap_pct": 25.0,
-      "excess_pp": 1.06,
-      "sell_amount": 5108749500
+      "excess_pp": 1.18,
+      "sell_amount": 5687098500
      }
     ]
    },
@@ -3012,20 +3004,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 12966076800,
+    "total_sell": 14443828200,
     "items": [
      {
       "code": "003670",
       "name": "포스코퓨처엠",
-      "weight": 22.72,
+      "weight": 23.03,
       "cap_pct": 20.0,
-      "excess_pp": 2.72,
-      "sell_amount": 12966076800
+      "excess_pp": 3.03,
+      "sell_amount": 14443828200
      }
     ]
    },
@@ -3223,7 +3215,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -3327,7 +3319,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -3679,28 +3671,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 8994596400,
+    "total_sell": 13140254000,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 16.86,
+      "weight": 17.78,
       "cap_pct": 15.0,
-      "excess_pp": 1.86,
-      "sell_amount": 6884752800
+      "excess_pp": 2.78,
+      "sell_amount": 10290114400
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.57,
+      "weight": 15.77,
       "cap_pct": 15.0,
-      "excess_pp": 0.57,
-      "sell_amount": 2109843600
+      "excess_pp": 0.77,
+      "sell_amount": 2850139600
      }
     ]
    },
@@ -3820,7 +3812,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3878,7 +3870,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4303,7 +4295,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4437,20 +4429,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 16901982000,
+    "total_sell": 16721900000,
     "items": [
      {
       "code": "068270",
       "name": "셀트리온",
-      "weight": 31.57,
+      "weight": 31.5,
       "cap_pct": 25.0,
-      "excess_pp": 6.57,
-      "sell_amount": 16901982000
+      "excess_pp": 6.5,
+      "sell_amount": 16721900000
      }
     ]
    },
@@ -4769,28 +4761,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 8.0,
     "verified": true,
     "count": 2,
-    "total_sell": 27436462825,
+    "total_sell": 30010693900,
     "items": [
      {
       "code": "180640",
       "name": "한진칼",
-      "weight": 20.24,
+      "weight": 21.0,
       "cap_pct": 8.0,
-      "excess_pp": 12.24,
-      "sell_amount": 26930417400
+      "excess_pp": 13.0,
+      "sell_amount": 28602567500
      },
      {
       "code": "034730",
       "name": "SK",
-      "weight": 8.23,
+      "weight": 8.64,
       "cap_pct": 8.0,
-      "excess_pp": 0.23,
-      "sell_amount": 506045425
+      "excess_pp": 0.64,
+      "sell_amount": 1408126400
      }
     ]
    },
@@ -4910,36 +4902,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
-    "count": 3,
-    "total_sell": 5628848295,
+    "count": 2,
+    "total_sell": 4922566950,
     "items": [
-     {
-      "code": "090430",
-      "name": "아모레퍼시픽",
-      "weight": 11.27,
-      "cap_pct": 10.0,
-      "excess_pp": 1.27,
-      "sell_amount": 2718113055
-     },
      {
       "code": "192820",
       "name": "코스맥스",
-      "weight": 11.26,
+      "weight": 11.44,
       "cap_pct": 10.0,
-      "excess_pp": 1.26,
-      "sell_amount": 2696710590
+      "excess_pp": 1.44,
+      "sell_amount": 3081954960
      },
      {
-      "code": "051900",
-      "name": "LG생활건강",
-      "weight": 10.1,
+      "code": "090430",
+      "name": "아모레퍼시픽",
+      "weight": 10.86,
       "cap_pct": 10.0,
-      "excess_pp": 0.1,
-      "sell_amount": 214024650
+      "excess_pp": 0.86,
+      "sell_amount": 1840611990
      }
     ]
    },
@@ -5090,7 +5074,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5695,7 +5679,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5869,7 +5853,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5927,8 +5911,23 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
-   "breach_summary": null,
+   "holdings_asof": "2026-12-01",
+   "breach_summary": {
+    "cap_pct": 25.0,
+    "verified": true,
+    "count": 1,
+    "total_sell": 591116680,
+    "items": [
+     {
+      "code": "071050",
+      "name": "한국금융지주",
+      "weight": 25.41,
+      "cap_pct": 25.0,
+      "excess_pp": 0.41,
+      "sell_amount": 591116680
+     }
+    ]
+   },
    "rebalance": {
     "dates": [
      "2026-12-14",
@@ -6637,7 +6636,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -7041,60 +7040,52 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
-    "count": 6,
-    "total_sell": 7676182800,
+    "count": 5,
+    "total_sell": 7550930400,
     "items": [
      {
       "code": "253450",
       "name": "스튜디오드래곤",
-      "weight": 14.07,
+      "weight": 13.44,
       "cap_pct": 10.0,
-      "excess_pp": 4.07,
-      "sell_amount": 3641266200
+      "excess_pp": 3.44,
+      "sell_amount": 3077630400
      },
      {
       "code": "035760",
       "name": "CJ ENM",
-      "weight": 12.75,
+      "weight": 12.38,
       "cap_pct": 10.0,
-      "excess_pp": 2.75,
-      "sell_amount": 2460315000
+      "excess_pp": 2.38,
+      "sell_amount": 2129290800
      },
      {
       "code": "035900",
       "name": "JYP Ent.",
-      "weight": 10.87,
+      "weight": 11.29,
       "cap_pct": 10.0,
-      "excess_pp": 0.87,
-      "sell_amount": 778354200
+      "excess_pp": 1.29,
+      "sell_amount": 1154111400
      },
      {
       "code": "041510",
       "name": "에스엠",
-      "weight": 10.66,
+      "weight": 10.94,
       "cap_pct": 10.0,
-      "excess_pp": 0.66,
-      "sell_amount": 590475600
+      "excess_pp": 0.94,
+      "sell_amount": 840980400
      },
      {
       "code": "122870",
       "name": "와이지엔터테인먼트",
-      "weight": 10.22,
+      "weight": 10.39,
       "cap_pct": 10.0,
-      "excess_pp": 0.22,
-      "sell_amount": 196825200
-     },
-     {
-      "code": "376300",
-      "name": "디어유",
-      "weight": 10.01,
-      "cap_pct": 10.0,
-      "excess_pp": 0.01,
-      "sell_amount": 8946600
+      "excess_pp": 0.39,
+      "sell_amount": 348917400
      }
     ]
    },
@@ -7292,28 +7283,36 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
-    "count": 2,
-    "total_sell": 4319900000,
+    "count": 3,
+    "total_sell": 3921140000,
     "items": [
      {
       "code": "009830",
       "name": "한화솔루션",
-      "weight": 13.49,
+      "weight": 13.31,
       "cap_pct": 10.0,
-      "excess_pp": 3.49,
-      "sell_amount": 2899317500
+      "excess_pp": 3.31,
+      "sell_amount": 2749782500
      },
      {
       "code": "010060",
       "name": "OCI홀딩스",
-      "weight": 11.71,
+      "weight": 11.36,
       "cap_pct": 10.0,
-      "excess_pp": 1.71,
-      "sell_amount": 1420582500
+      "excess_pp": 1.36,
+      "sell_amount": 1129820000
+     },
+     {
+      "code": "298040",
+      "name": "효성중공업",
+      "weight": 10.05,
+      "cap_pct": 10.0,
+      "excess_pp": 0.05,
+      "sell_amount": 41537500
      }
     ]
    },
@@ -8019,31 +8018,8 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
-   "breach_summary": {
-    "cap_pct": 10.0,
-    "verified": true,
-    "count": 2,
-    "total_sell": 198652320,
-    "items": [
-     {
-      "code": "034230",
-      "name": "파라다이스",
-      "weight": 10.19,
-      "cap_pct": 10.0,
-      "excess_pp": 0.19,
-      "sell_amount": 130151520
-     },
-     {
-      "code": "032350",
-      "name": "롯데관광개발",
-      "weight": 10.1,
-      "cap_pct": 10.0,
-      "excess_pp": 0.1,
-      "sell_amount": 68500800
-     }
-    ]
-   },
+   "holdings_asof": "2026-12-01",
+   "breach_summary": null,
    "rebalance": {
     "dates": [
      "2027-01-15",
@@ -8236,7 +8212,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8293,44 +8269,44 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 3.0,
     "verified": true,
     "count": 4,
-    "total_sell": 1333539360,
+    "total_sell": 1260920880,
     "items": [
-     {
-      "code": "122900",
-      "name": "아이마켓코리아",
-      "weight": 3.72,
-      "cap_pct": 3.0,
-      "excess_pp": 0.72,
-      "sell_amount": 475320960
-     },
      {
       "code": "300720",
       "name": "한일시멘트",
-      "weight": 3.64,
+      "weight": 3.7,
       "cap_pct": 3.0,
-      "excess_pp": 0.64,
-      "sell_amount": 422507520
+      "excess_pp": 0.7,
+      "sell_amount": 462117600
+     },
+     {
+      "code": "122900",
+      "name": "아이마켓코리아",
+      "weight": 3.63,
+      "cap_pct": 3.0,
+      "excess_pp": 0.63,
+      "sell_amount": 415905840
      },
      {
       "code": "030000",
       "name": "제일기획",
-      "weight": 3.48,
+      "weight": 3.43,
       "cap_pct": 3.0,
-      "excess_pp": 0.48,
-      "sell_amount": 316880640
+      "excess_pp": 0.43,
+      "sell_amount": 283872240
      },
      {
       "code": "012750",
       "name": "에스원",
-      "weight": 3.18,
+      "weight": 3.15,
       "cap_pct": 3.0,
-      "excess_pp": 0.18,
-      "sell_amount": 118830240
+      "excess_pp": 0.15,
+      "sell_amount": 99025200
      }
     ]
    },
@@ -8388,7 +8364,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8445,28 +8421,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 5.0,
     "verified": true,
     "count": 2,
-    "total_sell": 466919280,
+    "total_sell": 523706760,
     "items": [
      {
       "code": "005830",
       "name": "DB손해보험",
-      "weight": 5.59,
+      "weight": 5.58,
       "cap_pct": 5.0,
-      "excess_pp": 0.59,
-      "sell_amount": 372273480
+      "excess_pp": 0.58,
+      "sell_amount": 365963760
      },
      {
       "code": "029780",
       "name": "삼성카드",
-      "weight": 5.15,
+      "weight": 5.25,
       "cap_pct": 5.0,
-      "excess_pp": 0.15,
-      "sell_amount": 94645800
+      "excess_pp": 0.25,
+      "sell_amount": 157743000
      }
     ]
    },
@@ -8660,7 +8636,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9028,7 +9004,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9204,7 +9180,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9739,7 +9715,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -10194,7 +10170,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -10252,28 +10228,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
     "count": 2,
-    "total_sell": 1233537525,
+    "total_sell": 1104406875,
     "items": [
      {
       "code": "259960",
       "name": "크래프톤",
-      "weight": 12.08,
+      "weight": 11.8,
       "cap_pct": 10.0,
-      "excess_pp": 2.08,
-      "sell_amount": 706820400
+      "excess_pp": 1.8,
+      "sell_amount": 611671500
      },
      {
       "code": "352820",
       "name": "하이브",
-      "weight": 11.55,
+      "weight": 11.45,
       "cap_pct": 10.0,
-      "excess_pp": 1.55,
-      "sell_amount": 526717125
+      "excess_pp": 1.45,
+      "sell_amount": 492735375
      }
     ]
    },
@@ -10437,7 +10413,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-11-30",
+   "holdings_asof": "2026-12-01",
    "breach_summary": null,
    "rebalance": {
     "dates": [
