@@ -3,62 +3,62 @@
  "name": "KODEX 원자력SMR",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-01",
- "total_weight": 100.01,
+ "asof": "2026-12-02",
+ "total_weight": 100.02,
  "count": 14,
  "holdings": [
   {
    "code": "000720",
    "name": "현대건설",
-   "weight": 20.6,
+   "weight": 20.5,
    "shares": 1344.0,
-   "amount": 101606400.0,
+   "amount": 102950400.0,
    "over_cap": true
   },
   {
    "code": "034020",
    "name": "두산에너빌리티",
-   "weight": 18.61,
+   "weight": 18.94,
    "shares": 1961.0,
-   "amount": 91774800.0,
+   "amount": 95108500.0,
    "over_cap": true
   },
   {
    "code": "052690",
    "name": "한전기술",
-   "weight": 16.94,
+   "weight": 16.87,
    "shares": 1216.0,
-   "amount": 83539200.0,
+   "amount": 84755200.0,
    "over_cap": true
   },
   {
    "code": "047040",
    "name": "대우건설",
-   "weight": 10.07,
+   "weight": 10.24,
    "shares": 4464.0,
-   "amount": 49639680.0,
+   "amount": 51425280.0,
    "over_cap": true
   },
   {
    "code": "028260",
    "name": "삼성물산",
-   "weight": 9.12,
+   "weight": 9.22,
    "shares": 163.0,
-   "amount": 44988000.0,
+   "amount": 46292000.0,
    "over_cap": false
   },
   {
    "code": "375500",
    "name": "DL이앤씨",
-   "weight": 6.8,
+   "weight": 6.71,
    "shares": 734.0,
-   "amount": 33543800.0,
+   "amount": 33690600.0,
    "over_cap": false
   },
   {
    "code": "032820",
    "name": "우리기술",
-   "weight": 5.89,
+   "weight": 5.78,
    "shares": 3148.0,
    "amount": 29024560.0,
    "over_cap": false
@@ -66,15 +66,15 @@
   {
    "code": "083650",
    "name": "비에이치아이",
-   "weight": 4.02,
+   "weight": 3.92,
    "shares": 513.0,
-   "amount": 19801800.0,
+   "amount": 19699200.0,
    "over_cap": false
   },
   {
    "code": "051600",
    "name": "한전KPS",
-   "weight": 3.92,
+   "weight": 3.85,
    "shares": 552.0,
    "amount": 19320000.0,
    "over_cap": false
@@ -82,25 +82,25 @@
   {
    "code": "014620",
    "name": "성광벤드",
-   "weight": 1.63,
+   "weight": 1.58,
    "shares": 421.0,
-   "amount": 8062150.0,
+   "amount": 7927430.0,
    "over_cap": false
   },
   {
    "code": "130660",
    "name": "한전산업",
-   "weight": 0.88,
+   "weight": 0.86,
    "shares": 460.0,
-   "amount": 4319400.0,
+   "amount": 4324000.0,
    "over_cap": false
   },
   {
    "code": "044490",
    "name": "태웅",
-   "weight": 0.6,
+   "weight": 0.62,
    "shares": 166.0,
-   "amount": 2968080.0,
+   "amount": 3097560.0,
    "over_cap": false
   },
   {
@@ -108,7 +108,7 @@
    "name": "우진",
    "weight": 0.57,
    "shares": 312.0,
-   "amount": 2832960.0,
+   "amount": 2845440.0,
    "over_cap": false
   },
   {
@@ -116,7 +116,7 @@
    "name": "일진파워",
    "weight": 0.36,
    "shares": 193.0,
-   "amount": 1769810.0,
+   "amount": 1823850.0,
    "over_cap": false
   }
  ],
@@ -124,39 +124,39 @@
   "cap_pct": 10.0,
   "verified": true,
   "count": 4,
-  "total_sell": 43939476000,
+  "total_sell": 45377799750,
   "items": [
    {
     "code": "000720",
     "name": "현대건설",
-    "weight": 20.6,
+    "weight": 20.5,
     "cap_pct": 10.0,
-    "excess_pp": 10.6,
-    "sell_amount": 17763480000
+    "excess_pp": 10.5,
+    "sell_amount": 17946022500
    },
    {
     "code": "034020",
     "name": "두산에너빌리티",
-    "weight": 18.61,
+    "weight": 18.94,
     "cap_pct": 10.0,
-    "excess_pp": 8.61,
-    "sell_amount": 14428638000
+    "excess_pp": 8.94,
+    "sell_amount": 15279756300
    },
    {
     "code": "052690",
     "name": "한전기술",
-    "weight": 16.94,
+    "weight": 16.87,
     "cap_pct": 10.0,
-    "excess_pp": 6.94,
-    "sell_amount": 11630052000
+    "excess_pp": 6.87,
+    "sell_amount": 11741826150
    },
    {
     "code": "047040",
     "name": "대우건설",
-    "weight": 10.07,
+    "weight": 10.24,
     "cap_pct": 10.0,
-    "excess_pp": 0.07,
-    "sell_amount": 117306000
+    "excess_pp": 0.24,
+    "sell_amount": 410194800
    }
   ]
  },
