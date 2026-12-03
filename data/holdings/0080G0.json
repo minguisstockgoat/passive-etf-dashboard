@@ -3,64 +3,56 @@
  "name": "KODEX 방산TOP10",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-02",
- "total_weight": 99.98,
+ "asof": "2026-12-03",
+ "total_weight": 100.0,
  "count": 10,
  "holdings": [
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 24.6,
+   "weight": 24.58,
    "shares": 1627.0,
-   "amount": 176204100.0,
+   "amount": 177180300.0,
    "over_cap": true
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 21.93,
+   "weight": 21.99,
    "shares": 228.0,
-   "amount": 157092000.0,
+   "amount": 158460000.0,
    "over_cap": true
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 18.04,
+   "weight": 18.3,
    "shares": 284.0,
-   "amount": 129220000.0,
+   "amount": 131918000.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 15.68,
+   "weight": 15.46,
    "shares": 1791.0,
-   "amount": 112295700.0,
+   "amount": 111400200.0,
    "over_cap": false
   },
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 11.55,
+   "weight": 11.61,
    "shares": 1225.0,
-   "amount": 82687500.0,
+   "amount": 83667500.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 4.79,
+   "weight": 4.78,
    "shares": 685.0,
-   "amount": 34318500.0,
-   "over_cap": false
-  },
-  {
-   "code": "214430",
-   "name": "아이쓰리시스템",
-   "weight": 1.25,
-   "shares": 147.0,
-   "amount": 8981700.0,
+   "amount": 34455500.0,
    "over_cap": false
   },
   {
@@ -68,7 +60,15 @@
    "name": "인텔리안테크",
    "weight": 1.19,
    "shares": 152.0,
-   "amount": 8542400.0,
+   "amount": 8603200.0,
+   "over_cap": false
+  },
+  {
+   "code": "214430",
+   "name": "아이쓰리시스템",
+   "weight": 1.15,
+   "shares": 147.0,
+   "amount": 8276100.0,
    "over_cap": false
   },
   {
@@ -76,15 +76,15 @@
    "name": "엠앤씨솔루션",
    "weight": 0.5,
    "shares": 279.0,
-   "amount": 3607470.0,
+   "amount": 3587940.0,
    "over_cap": false
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 0.45,
+   "weight": 0.44,
    "shares": 126.0,
-   "amount": 3250800.0,
+   "amount": 3168900.0,
    "over_cap": false
   }
  ],
@@ -92,23 +92,23 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 2,
-  "total_sell": 16178597400,
+  "total_sell": 16367184000,
   "items": [
    {
     "code": "047810",
     "name": "한국항공우주",
-    "weight": 24.6,
+    "weight": 24.58,
     "cap_pct": 20.0,
-    "excess_pp": 4.6,
-    "sell_amount": 11396868000
+    "excess_pp": 4.58,
+    "sell_amount": 11409696000
    },
    {
     "code": "012450",
     "name": "한화에어로스페이스",
-    "weight": 21.93,
+    "weight": 21.99,
     "cap_pct": 20.0,
-    "excess_pp": 1.93,
-    "sell_amount": 4781729400
+    "excess_pp": 1.99,
+    "sell_amount": 4957488000
    }
   ]
  },

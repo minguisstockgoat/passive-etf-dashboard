@@ -354,17 +354,6 @@
    "index_provider": "KEDI",
    "index_deep": false
   },
-  "315930": {
-   "code": "2ETFB5",
-   "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB5",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB5",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/MIS",
-   "index_label": "FnGuide 지수",
-   "index_provider": "FnGuide",
-   "index_deep": false
-  },
   "495050": {
    "code": "44H7",
    "manager_label": "KB RISE",
@@ -385,6 +374,17 @@
    "index_url": "https://www.kedindex.com/underlying/equity",
    "index_label": "한국경제 KEDI 지수",
    "index_provider": "KEDI",
+   "index_deep": false
+  },
+  "315930": {
+   "code": "2ETFB5",
+   "manager_label": "삼성 KODEX",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB5",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB5",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/MIS",
+   "index_label": "FnGuide 지수",
+   "index_provider": "FnGuide",
    "index_deep": false
   },
   "449450": {
@@ -453,6 +453,28 @@
    "index_provider": "KRX",
    "index_deep": false
   },
+  "488080": {
+   "code": "KR7488080003",
+   "manager_label": "미래에셋 TIGER",
+   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7488080003",
+   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7488080003#section7",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.MSE",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
+  },
+  "0101N0": {
+   "code": "44J3",
+   "manager_label": "KB RISE",
+   "product": "https://kbam.co.kr/products/44J3",
+   "pdf": "https://kbam.co.kr/products/44J3",
+   "pdf_exact": true,
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
+   "index_deep": false
+  },
   "0105E0": {
    "code": "211097",
    "manager_label": "신한 SOL",
@@ -475,24 +497,13 @@
    "index_provider": "iSelect",
    "index_deep": false
   },
-  "0101N0": {
-   "code": "44J3",
+  "367760": {
+   "code": "44A7",
    "manager_label": "KB RISE",
-   "product": "https://kbam.co.kr/products/44J3",
-   "pdf": "https://kbam.co.kr/products/44J3",
+   "product": "https://kbam.co.kr/products/44A7",
+   "pdf": "https://kbam.co.kr/products/44A7",
    "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
-  "488080": {
-   "code": "KR7488080003",
-   "manager_label": "미래에셋 TIGER",
-   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7488080003",
-   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7488080003#section7",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.MSE",
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.KB5",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -504,17 +515,6 @@
    "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7138540000#section7",
    "pdf_exact": true,
    "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.HFW",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
-  "367760": {
-   "code": "44A7",
-   "manager_label": "KB RISE",
-   "product": "https://kbam.co.kr/products/44A7",
-   "pdf": "https://kbam.co.kr/products/44A7",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.KB5",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -541,17 +541,6 @@
    "index_provider": "iSelect",
    "index_deep": false
   },
-  "277630": {
-   "code": "KR7277630000",
-   "manager_label": "미래에셋 TIGER",
-   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7277630000",
-   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7277630000#section7",
-   "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
   "434730": {
    "code": "5012FAEBEF0D4FB7",
    "manager_label": "NH아문디 HANARO",
@@ -561,6 +550,17 @@
    "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
    "index_label": "NH투자증권 iSelect 인덱스",
    "index_provider": "iSelect",
+   "index_deep": false
+  },
+  "277630": {
+   "code": "KR7277630000",
+   "manager_label": "미래에셋 TIGER",
+   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7277630000",
+   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7277630000#section7",
+   "pdf_exact": true,
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
    "index_deep": false
   },
   "361580": {
@@ -640,17 +640,6 @@
    "index_provider": "iSelect",
    "index_deep": false
   },
-  "469070": {
-   "code": "44F5",
-   "manager_label": "KB RISE",
-   "product": "https://kbam.co.kr/products/44F5",
-   "pdf": "https://kbam.co.kr/products/44F5",
-   "pdf_exact": true,
-   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
-   "index_label": "NH투자증권 iSelect 인덱스",
-   "index_provider": "iSelect",
-   "index_deep": false
-  },
   "293180": {
    "code": "FF68A9D0A7E949BB",
    "manager_label": "NH아문디 HANARO",
@@ -660,6 +649,17 @@
    "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
+   "index_deep": false
+  },
+  "469070": {
+   "code": "44F5",
+   "manager_label": "KB RISE",
+   "product": "https://kbam.co.kr/products/44F5",
+   "pdf": "https://kbam.co.kr/products/44F5",
+   "pdf_exact": true,
+   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
+   "index_label": "NH투자증권 iSelect 인덱스",
+   "index_provider": "iSelect",
    "index_deep": false
   },
   "0210A0": {
@@ -794,6 +794,17 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
+  "228790": {
+   "code": "KR7228790002",
+   "manager_label": "미래에셋 TIGER",
+   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7228790002",
+   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7228790002#section7",
+   "pdf_exact": true,
+   "index_url": "https://www.wiseindex.com/Index/Index#/WTI0103",
+   "index_label": "WISE 지수 상세",
+   "index_provider": "WISE",
+   "index_deep": true
+  },
   "0089D0": {
    "code": "2ETFS1",
    "manager_label": "삼성 KODEX",
@@ -814,17 +825,6 @@
    "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SBO",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
-   "index_deep": true
-  },
-  "228790": {
-   "code": "KR7228790002",
-   "manager_label": "미래에셋 TIGER",
-   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7228790002",
-   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7228790002#section7",
-   "pdf_exact": true,
-   "index_url": "https://www.wiseindex.com/Index/Index#/WTI0103",
-   "index_label": "WISE 지수 상세",
-   "index_provider": "WISE",
    "index_deep": true
   },
   "421320": {
@@ -860,22 +860,22 @@
    "index_provider": "iSelect",
    "index_deep": false
   },
-  "117700": {
-   "code": "2ETF22",
+  "363580": {
+   "code": "2ETFD5",
    "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETF22",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETF22",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD5",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD5",
    "pdf_exact": true,
    "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
    "index_deep": false
   },
-  "363580": {
-   "code": "2ETFD5",
+  "117700": {
+   "code": "2ETF22",
    "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD5",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD5",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETF22",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETF22",
    "pdf_exact": true,
    "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
    "index_label": "KRX 지수 (전체지수 시세)",
@@ -904,17 +904,6 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "0005D0": {
-   "code": "211079",
-   "manager_label": "신한 SOL",
-   "product": "https://www.soletf.com/ko/fund/etf/211079",
-   "pdf": "https://www.soletf.com/ko/fund/etf/211079?tabIndex=3",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SBP",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
   "266160": {
    "code": "4454",
    "manager_label": "KB RISE",
@@ -922,6 +911,17 @@
    "pdf": "https://kbam.co.kr/products/4454",
    "pdf_exact": true,
    "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.KDF",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
+  },
+  "0005D0": {
+   "code": "211079",
+   "manager_label": "신한 SOL",
+   "product": "https://www.soletf.com/ko/fund/etf/211079",
+   "pdf": "https://www.soletf.com/ko/fund/etf/211079?tabIndex=3",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SBP",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -942,6 +942,17 @@
    "manager_label": "미래에셋 TIGER",
    "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7139230007",
    "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7139230007#section7",
+   "pdf_exact": true,
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
+   "index_deep": false
+  },
+  "332930": {
+   "code": "6291738C49C1451B",
+   "manager_label": "NH아문디 HANARO",
+   "product": "https://www.hanaroetf.com/fund/6291738C49C1451B",
+   "pdf": "https://www.hanaroetf.com/fund/6291738C49C1451B",
    "pdf_exact": true,
    "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
    "index_label": "KRX 지수 (전체지수 시세)",
@@ -970,17 +981,6 @@
    "index_provider": "KRX",
    "index_deep": false
   },
-  "157500": {
-   "code": "KR7157500000",
-   "manager_label": "미래에셋 TIGER",
-   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7157500000",
-   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7157500000#section7",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.ISC",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
   "354500": {
    "code": "K55101D41516",
    "manager_label": "한국투자 ACE",
@@ -1003,16 +1003,16 @@
    "index_provider": "KRX",
    "index_deep": false
   },
-  "332930": {
-   "code": "6291738C49C1451B",
-   "manager_label": "NH아문디 HANARO",
-   "product": "https://www.hanaroetf.com/fund/6291738C49C1451B",
-   "pdf": "https://www.hanaroetf.com/fund/6291738C49C1451B",
+  "157500": {
+   "code": "KR7157500000",
+   "manager_label": "미래에셋 TIGER",
+   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7157500000",
+   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7157500000#section7",
    "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.ISC",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
   },
   "0093A0": {
    "code": "44J0",
@@ -1025,28 +1025,6 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "466930": {
-   "code": "211027",
-   "manager_label": "신한 SOL",
-   "product": "https://www.soletf.com/ko/fund/etf/211027",
-   "pdf": "https://www.soletf.com/ko/fund/etf/211027?tabIndex=3",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.ATP",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
-  "332500": {
-   "code": "K55101CT6711",
-   "manager_label": "한국투자 ACE",
-   "product": "https://www.aceetf.co.kr/fund/K55101CT6711",
-   "pdf": "https://www.aceetf.co.kr/fund/K55101CT6711",
-   "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
   "0115D0": {
    "code": "2ETFT1",
    "manager_label": "삼성 KODEX",
@@ -1057,6 +1035,17 @@
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
    "index_deep": false
+  },
+  "466930": {
+   "code": "211027",
+   "manager_label": "신한 SOL",
+   "product": "https://www.soletf.com/ko/fund/etf/211027",
+   "pdf": "https://www.soletf.com/ko/fund/etf/211027?tabIndex=3",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.ATP",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
   },
   "122090": {
    "code": "006181",
@@ -1080,11 +1069,33 @@
    "index_provider": "KRX",
    "index_deep": false
   },
+  "332500": {
+   "code": "K55101CT6711",
+   "manager_label": "한국투자 ACE",
+   "product": "https://www.aceetf.co.kr/fund/K55101CT6711",
+   "pdf": "https://www.aceetf.co.kr/fund/K55101CT6711",
+   "pdf_exact": true,
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
+   "index_deep": false
+  },
   "475050": {
    "code": "K55101E79688",
    "manager_label": "한국투자 ACE",
    "product": "https://www.aceetf.co.kr/fund/K55101E79688",
    "pdf": "https://www.aceetf.co.kr/fund/K55101E79688",
+   "pdf_exact": true,
+   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
+   "index_label": "NH투자증권 iSelect 인덱스",
+   "index_provider": "iSelect",
+   "index_deep": false
+  },
+  "491820": {
+   "code": "24A384532ECE491A",
+   "manager_label": "NH아문디 HANARO",
+   "product": "https://www.hanaroetf.com/fund/24A384532ECE491A",
+   "pdf": "https://www.hanaroetf.com/fund/24A384532ECE491A",
    "pdf_exact": true,
    "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
    "index_label": "NH투자증권 iSelect 인덱스",
@@ -1113,16 +1124,16 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "491820": {
-   "code": "24A384532ECE491A",
-   "manager_label": "NH아문디 HANARO",
-   "product": "https://www.hanaroetf.com/fund/24A384532ECE491A",
-   "pdf": "https://www.hanaroetf.com/fund/24A384532ECE491A",
+  "325010": {
+   "code": "2ETFB8",
+   "manager_label": "삼성 KODEX",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB8",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB8",
    "pdf_exact": true,
-   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
-   "index_label": "NH투자증권 iSelect 인덱스",
-   "index_provider": "iSelect",
-   "index_deep": false
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI01.GRO",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
   },
   "328370": {
    "code": "006327",
@@ -1135,13 +1146,13 @@
    "index_provider": "KRX",
    "index_deep": false
   },
-  "325010": {
-   "code": "2ETFB8",
-   "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB8",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB8",
+  "0008T0": {
+   "code": "211080",
+   "manager_label": "신한 SOL",
+   "product": "https://www.soletf.com/ko/fund/etf/211080",
+   "pdf": "https://www.soletf.com/ko/fund/etf/211080?tabIndex=3",
    "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI01.GRO",
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SCT",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -1153,17 +1164,6 @@
    "pdf": "https://www.soletf.com/ko/fund/etf/210981?tabIndex=3",
    "pdf_exact": true,
    "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SSB",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
-  "0008T0": {
-   "code": "211080",
-   "manager_label": "신한 SOL",
-   "product": "https://www.soletf.com/ko/fund/etf/211080",
-   "pdf": "https://www.soletf.com/ko/fund/etf/211080?tabIndex=3",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SCT",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -1212,6 +1212,17 @@
    "index_provider": "KRX",
    "index_deep": false
   },
+  "326240": {
+   "code": "4496",
+   "manager_label": "KB RISE",
+   "product": "https://kbam.co.kr/products/4496",
+   "pdf": "https://kbam.co.kr/products/4496",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.KIT",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
+  },
   "211900": {
    "code": "2ETF46",
    "manager_label": "삼성 KODEX",
@@ -1223,24 +1234,13 @@
    "index_provider": "KRX",
    "index_deep": false
   },
-  "359210": {
-   "code": "2ETFD2",
-   "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD2",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD2",
+  "0000J0": {
+   "code": "006380",
+   "manager_label": "한화 PLUS",
+   "product": "https://www.plusetf.co.kr/product/detail?n=006380",
+   "pdf": "https://www.plusetf.co.kr/product/detail?n=006380",
    "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
-  "326240": {
-   "code": "4496",
-   "manager_label": "KB RISE",
-   "product": "https://kbam.co.kr/products/4496",
-   "pdf": "https://kbam.co.kr/products/4496",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.KIT",
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.HWG",
    "index_label": "FnGuide 지수 상세",
    "index_provider": "FnGuide",
    "index_deep": true
@@ -1256,17 +1256,6 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "0000J0": {
-   "code": "006380",
-   "manager_label": "한화 PLUS",
-   "product": "https://www.plusetf.co.kr/product/detail?n=006380",
-   "pdf": "https://www.plusetf.co.kr/product/detail?n=006380",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.HWG",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
   "367770": {
    "code": "44A8",
    "manager_label": "KB RISE",
@@ -1278,16 +1267,16 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "325020": {
-   "code": "2ETFB9",
+  "359210": {
+   "code": "2ETFD2",
    "manager_label": "삼성 KODEX",
-   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB9",
-   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB9",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD2",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFD2",
    "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SDV",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
+   "index_deep": false
   },
   "266370": {
    "code": "2ETF82",
@@ -1299,6 +1288,17 @@
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
    "index_deep": false
+  },
+  "325020": {
+   "code": "2ETFB9",
+   "manager_label": "삼성 KODEX",
+   "product": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB9",
+   "pdf": "https://www.samsungfund.com/etf/product/view.do?id=2ETFB9",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.SDV",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
   },
   "0098N0": {
    "code": "006392",
@@ -1355,6 +1355,17 @@
    "index_provider": "KRX",
    "index_deep": false
   },
+  "454320": {
+   "code": "045134E6E3534476",
+   "manager_label": "NH아문디 HANARO",
+   "product": "https://www.hanaroetf.com/fund/045134E6E3534476",
+   "pdf": "https://www.hanaroetf.com/fund/045134E6E3534476",
+   "pdf_exact": true,
+   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
+   "index_label": "NH투자증권 iSelect 인덱스",
+   "index_provider": "iSelect",
+   "index_deep": false
+  },
   "364960": {
    "code": "KR7364960005",
    "manager_label": "미래에셋 TIGER",
@@ -1376,17 +1387,6 @@
    "index_label": "WISE 지수 상세",
    "index_provider": "WISE",
    "index_deep": true
-  },
-  "454320": {
-   "code": "045134E6E3534476",
-   "manager_label": "NH아문디 HANARO",
-   "product": "https://www.hanaroetf.com/fund/045134E6E3534476",
-   "pdf": "https://www.hanaroetf.com/fund/045134E6E3534476",
-   "pdf_exact": true,
-   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
-   "index_label": "NH투자증권 iSelect 인덱스",
-   "index_provider": "iSelect",
-   "index_deep": false
   },
   "211560": {
    "code": "KR7211560008",
@@ -1509,17 +1509,6 @@
    "index_provider": "KRX",
    "index_deep": false
   },
-  "0111J0": {
-   "code": "8B788EE0BB4342A9",
-   "manager_label": "NH아문디 HANARO",
-   "product": "https://www.hanaroetf.com/fund/8B788EE0BB4342A9",
-   "pdf": "https://www.hanaroetf.com/fund/8B788EE0BB4342A9",
-   "pdf_exact": true,
-   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.NHD",
-   "index_label": "FnGuide 지수 상세",
-   "index_provider": "FnGuide",
-   "index_deep": true
-  },
   "0115E0": {
    "code": "2ETFS6",
    "manager_label": "삼성 KODEX",
@@ -1541,6 +1530,17 @@
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
    "index_deep": false
+  },
+  "0111J0": {
+   "code": "8B788EE0BB4342A9",
+   "manager_label": "NH아문디 HANARO",
+   "product": "https://www.hanaroetf.com/fund/8B788EE0BB4342A9",
+   "pdf": "https://www.hanaroetf.com/fund/8B788EE0BB4342A9",
+   "pdf_exact": true,
+   "index_url": "https://www.fnindex.co.kr/overview/info/FI00.WLT.NHD",
+   "index_label": "FnGuide 지수 상세",
+   "index_provider": "FnGuide",
+   "index_deep": true
   },
   "261070": {
    "code": "KR7261070007",
@@ -1630,6 +1630,17 @@
    "index_provider": "iSelect",
    "index_deep": false
   },
+  "450910": {
+   "code": "210961",
+   "manager_label": "신한 SOL",
+   "product": "https://www.soletf.com/ko/fund/etf/210961",
+   "pdf": "https://www.soletf.com/ko/fund/etf/210961?tabIndex=3",
+   "pdf_exact": true,
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
+   "index_deep": false
+  },
   "0141S0": {
    "code": "211101",
    "manager_label": "신한 SOL",
@@ -1652,28 +1663,6 @@
    "index_provider": "FnGuide",
    "index_deep": false
   },
-  "450910": {
-   "code": "210961",
-   "manager_label": "신한 SOL",
-   "product": "https://www.soletf.com/ko/fund/etf/210961",
-   "pdf": "https://www.soletf.com/ko/fund/etf/210961?tabIndex=3",
-   "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
-  "365000": {
-   "code": "KR7365000009",
-   "manager_label": "미래에셋 TIGER",
-   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7365000009",
-   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7365000009#section7",
-   "pdf_exact": true,
-   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
-   "index_label": "KRX 지수 (전체지수 시세)",
-   "index_provider": "KRX",
-   "index_deep": false
-  },
   "476260": {
    "code": "2635AB1A7E3542EF",
    "manager_label": "NH아문디 HANARO",
@@ -1685,15 +1674,15 @@
    "index_provider": "FnGuide",
    "index_deep": true
   },
-  "0155N0": {
-   "code": "EFB4EF82E2904584",
-   "manager_label": "NH아문디 HANARO",
-   "product": "https://www.hanaroetf.com/fund/EFB4EF82E2904584",
-   "pdf": "https://www.hanaroetf.com/fund/EFB4EF82E2904584",
+  "365000": {
+   "code": "KR7365000009",
+   "manager_label": "미래에셋 TIGER",
+   "product": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7365000009",
+   "pdf": "https://investments.miraeasset.com/tigeretf/ko/product/search/detail/index.do?ksdFund=KR7365000009#section7",
    "pdf_exact": true,
-   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
-   "index_label": "NH투자증권 iSelect 인덱스",
-   "index_provider": "iSelect",
+   "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
+   "index_label": "KRX 지수 (전체지수 시세)",
+   "index_provider": "KRX",
    "index_deep": false
   },
   "400970": {
@@ -1727,6 +1716,17 @@
    "index_url": "https://index.krx.co.kr/contents/IDX/0101/IDX0101.jsp",
    "index_label": "KRX 지수 (전체지수 시세)",
    "index_provider": "KRX",
+   "index_deep": false
+  },
+  "0155N0": {
+   "code": "EFB4EF82E2904584",
+   "manager_label": "NH아문디 HANARO",
+   "product": "https://www.hanaroetf.com/fund/EFB4EF82E2904584",
+   "pdf": "https://www.hanaroetf.com/fund/EFB4EF82E2904584",
+   "pdf_exact": true,
+   "index_url": "https://wts.nhsec.com/wts/etn/wts8068.nh",
+   "index_label": "NH투자증권 iSelect 인덱스",
+   "index_provider": "iSelect",
    "index_deep": false
   },
   "227540": {
