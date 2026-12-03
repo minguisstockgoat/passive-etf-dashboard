@@ -3,14 +3,14 @@
  "name": "PLUS 우주항공",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-03",
- "total_weight": 99.74,
+ "asof": "2026-12-04",
+ "total_weight": 99.76,
  "count": 15,
  "holdings": [
   {
    "code": "099320",
    "name": "쎄트렉아이",
-   "weight": 13.2692,
+   "weight": 13.2741,
    "shares": 2022.0,
    "amount": 0.0,
    "over_cap": true
@@ -18,7 +18,7 @@
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 12.1373,
+   "weight": 12.037,
    "shares": 2221.0,
    "amount": 0.0,
    "over_cap": true
@@ -26,55 +26,55 @@
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 10.936,
+   "weight": 10.5585,
    "shares": 5546.0,
    "amount": 0.0,
    "over_cap": true
   },
   {
-   "code": "079550",
-   "name": "LIG디펜스앤에어로스페이스",
-   "weight": 9.7967,
-   "shares": 269.0,
+   "code": "189300",
+   "name": "인텔리안테크",
+   "weight": 9.8717,
+   "shares": 2029.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "weight": 9.0041,
-   "shares": 2029.0,
+   "code": "079550",
+   "name": "LIG디펜스앤에어로스페이스",
+   "weight": 9.6146,
+   "shares": 269.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 8.6855,
+   "weight": 8.8859,
    "shares": 1781.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "295310",
-   "name": "에이치브이엠",
-   "weight": 8.5888,
-   "shares": 1717.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 8.2281,
+   "weight": 8.2718,
    "shares": 151.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "295310",
+   "name": "에이치브이엠",
+   "weight": 8.241,
+   "shares": 1717.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "368770",
    "name": "파이버프로",
-   "weight": 5.42,
+   "weight": 5.3774,
    "shares": 6123.0,
    "amount": 0.0,
    "over_cap": false
@@ -82,7 +82,7 @@
   {
    "code": "462350",
    "name": "이노스페이스",
-   "weight": 3.859,
+   "weight": 3.8614,
    "shares": 8082.0,
    "amount": 0.0,
    "over_cap": false
@@ -90,7 +90,7 @@
   {
    "code": "451760",
    "name": "컨텍",
-   "weight": 2.848,
+   "weight": 2.7408,
    "shares": 3379.0,
    "amount": 0.0,
    "over_cap": false
@@ -98,7 +98,7 @@
   {
    "code": "211270",
    "name": "AP위성",
-   "weight": 2.4332,
+   "weight": 2.4826,
    "shares": 3226.0,
    "amount": 0.0,
    "over_cap": false
@@ -106,24 +106,24 @@
   {
    "code": "274090",
    "name": "켄코아에어로스페이스",
-   "weight": 2.3122,
+   "weight": 2.2856,
    "shares": 3072.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "361390",
-   "name": "제노코",
-   "weight": 1.1146,
-   "shares": 1458.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "474170",
    "name": "루미르",
-   "weight": 1.11,
+   "weight": 1.1501,
    "shares": 2776.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "361390",
+   "name": "제노코",
+   "weight": 1.106,
+   "shares": 1458.0,
    "amount": 0.0,
    "over_cap": false
   }
@@ -132,31 +132,31 @@
   "cap_pct": 10.0,
   "verified": true,
   "count": 3,
-  "total_sell": 13224718920,
+  "total_sell": 13288506000,
   "items": [
    {
     "code": "099320",
     "name": "쎄트렉아이",
-    "weight": 13.269,
+    "weight": 13.274,
     "cap_pct": 10.0,
-    "excess_pp": 3.269,
-    "sell_amount": 6816714940
+    "excess_pp": 3.274,
+    "sell_amount": 7411681200
    },
    {
     "code": "218410",
     "name": "RFHIC",
-    "weight": 12.137,
+    "weight": 12.037,
     "cap_pct": 10.0,
-    "excess_pp": 2.137,
-    "sell_amount": 4456200620
+    "excess_pp": 2.037,
+    "sell_amount": 4611360600
    },
    {
     "code": "347700",
     "name": "스피어",
-    "weight": 10.936,
+    "weight": 10.559,
     "cap_pct": 10.0,
-    "excess_pp": 0.936,
-    "sell_amount": 1951803360
+    "excess_pp": 0.559,
+    "sell_amount": 1265464200
    }
   ]
  },

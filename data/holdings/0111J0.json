@@ -3,112 +3,104 @@
  "name": "HANARO 증권고배당TOP3플러스",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-02",
- "total_weight": 99.79,
+ "asof": "2026-12-03",
+ "total_weight": 99.8,
  "count": 10,
  "holdings": [
   {
    "code": "039490",
    "name": "키움증권",
-   "weight": 20.22,
+   "weight": 20.05,
    "shares": 452.0,
-   "amount": 106446000.0,
+   "amount": 108932000.0,
    "over_cap": true
   },
   {
    "code": "071050",
    "name": "한국금융지주",
-   "weight": 20.16,
+   "weight": 19.92,
    "shares": 671.0,
-   "amount": 106152200.0,
-   "over_cap": true
+   "amount": 108232300.0,
+   "over_cap": false
   },
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 17.24,
+   "weight": 17.25,
    "shares": 3712.0,
-   "amount": 90758400.0,
+   "amount": 93728000.0,
    "over_cap": false
   },
   {
    "code": "016360",
    "name": "삼성증권",
-   "weight": 15.96,
+   "weight": 15.71,
    "shares": 1036.0,
-   "amount": 84019600.0,
+   "amount": 85366400.0,
    "over_cap": false
   },
   {
    "code": "006800",
    "name": "미래에셋증권",
-   "weight": 14.58,
+   "weight": 15.32,
    "shares": 3022.0,
-   "amount": 76758800.0,
+   "amount": 83256100.0,
    "over_cap": false
   },
   {
    "code": "001720",
    "name": "신영증권",
-   "weight": 5.22,
+   "weight": 5.18,
    "shares": 212.0,
-   "amount": 27475200.0,
+   "amount": 28153600.0,
    "over_cap": false
   },
   {
    "code": "003540",
    "name": "대신증권",
-   "weight": 2.67,
+   "weight": 2.66,
    "shares": 635.0,
-   "amount": 14065250.0,
+   "amount": 14446250.0,
    "over_cap": false
   },
   {
    "code": "003470",
    "name": "유안타증권",
-   "weight": 1.93,
+   "weight": 1.92,
    "shares": 2488.0,
-   "amount": 10151040.0,
+   "amount": 10449600.0,
    "over_cap": false
   },
   {
    "code": "016610",
    "name": "DB증권",
-   "weight": 0.93,
+   "weight": 0.92,
    "shares": 548.0,
-   "amount": 4899120.0,
+   "amount": 5003240.0,
    "over_cap": false
   },
   {
    "code": "001200",
    "name": "유진투자증권",
-   "weight": 0.88,
+   "weight": 0.87,
    "shares": 1251.0,
-   "amount": 4653720.0,
+   "amount": 4735035.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 20.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 173482350,
+  "count": 1,
+  "total_sell": 23664000,
   "items": [
    {
     "code": "039490",
     "name": "키움증권",
-    "weight": 20.22,
+    "weight": 20.05,
     "cap_pct": 20.0,
-    "excess_pp": 0.22,
-    "sell_amount": 100437150
-   },
-   {
-    "code": "071050",
-    "name": "한국금융지주",
-    "weight": 20.16,
-    "cap_pct": 20.0,
-    "excess_pp": 0.16,
-    "sell_amount": 73045200
+    "excess_pp": 0.05,
+    "sell_amount": 23664000
    }
   ]
  },

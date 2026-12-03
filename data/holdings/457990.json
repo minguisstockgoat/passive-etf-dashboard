@@ -3,14 +3,14 @@
  "name": "PLUS 태양광&ESS",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "total_weight": 99.89,
  "count": 10,
  "holdings": [
   {
    "code": "009830",
    "name": "한화솔루션",
-   "weight": 22.1304,
+   "weight": 21.9322,
    "shares": 13552.0,
    "amount": 0.0,
    "over_cap": true
@@ -18,7 +18,7 @@
   {
    "code": "010060",
    "name": "OCI홀딩스",
-   "weight": 18.7136,
+   "weight": 18.6995,
    "shares": 1354.0,
    "amount": 0.0,
    "over_cap": true
@@ -26,7 +26,7 @@
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 12.5336,
+   "weight": 12.1442,
    "shares": 385.0,
    "amount": 0.0,
    "over_cap": true
@@ -34,7 +34,7 @@
   {
    "code": "322000",
    "name": "HD현대에너지솔루션",
-   "weight": 10.4542,
+   "weight": 11.2218,
    "shares": 1881.0,
    "amount": 0.0,
    "over_cap": true
@@ -42,15 +42,15 @@
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 10.0094,
+   "weight": 9.6209,
    "shares": 447.0,
    "amount": 0.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 6.9959,
+   "weight": 7.4607,
    "shares": 658.0,
    "amount": 0.0,
    "over_cap": false
@@ -58,7 +58,7 @@
   {
    "code": "475150",
    "name": "SK이터닉스",
-   "weight": 5.4141,
+   "weight": 5.3654,
    "shares": 2366.0,
    "amount": 0.0,
    "over_cap": false
@@ -66,7 +66,7 @@
   {
    "code": "281740",
    "name": "레이크머티리얼즈",
-   "weight": 5.1875,
+   "weight": 5.2097,
    "shares": 6112.0,
    "amount": 0.0,
    "over_cap": false
@@ -74,7 +74,7 @@
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 4.5387,
+   "weight": 4.3963,
    "shares": 351.0,
    "amount": 0.0,
    "over_cap": false
@@ -82,7 +82,7 @@
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 3.914,
+   "weight": 3.8425,
    "shares": 611.0,
    "amount": 0.0,
    "over_cap": false
@@ -91,48 +91,40 @@
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 5,
-  "total_sell": 40589302500,
+  "count": 4,
+  "total_sell": 43844346000,
   "items": [
    {
     "code": "009830",
     "name": "한화솔루션",
-    "weight": 22.13,
+    "weight": 21.932,
     "cap_pct": 10.0,
-    "excess_pp": 12.13,
-    "sell_amount": 20651325000
+    "excess_pp": 11.932,
+    "sell_amount": 21799764000
    },
    {
     "code": "010060",
     "name": "OCI홀딩스",
-    "weight": 18.714,
+    "weight": 18.7,
     "cap_pct": 10.0,
-    "excess_pp": 8.714,
-    "sell_amount": 14835585000
+    "excess_pp": 8.7,
+    "sell_amount": 15894900000
    },
    {
     "code": "006400",
     "name": "삼성SDI",
-    "weight": 12.534,
+    "weight": 12.144,
     "cap_pct": 10.0,
-    "excess_pp": 2.534,
-    "sell_amount": 4314135000
+    "excess_pp": 2.144,
+    "sell_amount": 3917088000
    },
    {
     "code": "322000",
     "name": "HD현대에너지솔루션",
-    "weight": 10.454,
+    "weight": 11.222,
     "cap_pct": 10.0,
-    "excess_pp": 0.454,
-    "sell_amount": 772935000
-   },
-   {
-    "code": "373220",
-    "name": "LG에너지솔루션",
-    "weight": 10.009,
-    "cap_pct": 10.0,
-    "excess_pp": 0.009,
-    "sell_amount": 15322500
+    "excess_pp": 1.222,
+    "sell_amount": 2232594000
    }
   ]
  },
