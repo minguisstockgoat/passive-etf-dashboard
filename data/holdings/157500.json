@@ -3,96 +3,96 @@
  "name": "TIGER 증권",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-07",
- "total_weight": 100.0,
+ "asof": "2026-12-08",
+ "total_weight": 100.01,
  "count": 11,
  "holdings": [
   {
    "code": "071050",
    "name": "한국금융지주",
-   "weight": 25.82,
+   "weight": 25.26,
    "shares": 337.0,
-   "amount": 53077500.0,
+   "amount": 51561000.0,
    "over_cap": true
-  },
-  {
-   "code": "006800",
-   "name": "미래에셋증권",
-   "weight": 19.24,
-   "shares": 1542.0,
-   "amount": 39552300.0,
-   "over_cap": false
   },
   {
    "code": "016360",
    "name": "삼성증권",
-   "weight": 18.97,
+   "weight": 19.32,
    "shares": 496.0,
-   "amount": 38985600.0,
+   "amount": 39432000.0,
+   "over_cap": false
+  },
+  {
+   "code": "006800",
+   "name": "미래에셋증권",
+   "weight": 18.88,
+   "shares": 1542.0,
+   "amount": 38550000.0,
    "over_cap": false
   },
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 13.98,
+   "weight": 14.17,
    "shares": 1195.0,
-   "amount": 28739750.0,
+   "amount": 28919000.0,
    "over_cap": false
   },
   {
    "code": "039490",
    "name": "키움증권",
-   "weight": 13.42,
+   "weight": 13.61,
    "shares": 124.0,
-   "amount": 27590000.0,
+   "amount": 27776000.0,
    "over_cap": false
   },
   {
    "code": "003540",
    "name": "대신증권",
-   "weight": 2.18,
+   "weight": 2.22,
    "shares": 209.0,
-   "amount": 4483050.0,
+   "amount": 4535300.0,
    "over_cap": false
   },
   {
    "code": "001720",
    "name": "신영증권",
-   "weight": 2.1,
+   "weight": 2.12,
    "shares": 34.0,
-   "amount": 4307800.0,
+   "amount": 4318000.0,
    "over_cap": false
   },
   {
    "code": "003530",
    "name": "한화투자증권",
-   "weight": 1.6,
+   "weight": 1.65,
    "shares": 877.0,
-   "amount": 3288750.0,
+   "amount": 3372065.0,
    "over_cap": false
   },
   {
    "code": "001510",
    "name": "SK증권",
-   "weight": 1.24,
+   "weight": 1.27,
    "shares": 1418.0,
-   "amount": 2550982.0,
+   "amount": 2594940.0,
    "over_cap": false
   },
   {
    "code": "003470",
    "name": "유안타증권",
-   "weight": 1.19,
+   "weight": 1.23,
    "shares": 614.0,
-   "amount": 2446790.0,
+   "amount": 2514330.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 0.26,
-   "shares": 528444.0,
-   "amount": 528444.0,
+   "weight": 0.28,
+   "shares": 565207.0,
+   "amount": 565207.0,
    "over_cap": false
   }
  ],
@@ -100,15 +100,15 @@
   "cap_pct": 25.0,
   "verified": true,
   "count": 1,
-  "total_sell": 1155412800,
+  "total_sell": 362087440,
   "items": [
    {
     "code": "071050",
     "name": "한국금융지주",
-    "weight": 25.82,
+    "weight": 25.26,
     "cap_pct": 25.0,
-    "excess_pp": 0.82,
-    "sell_amount": 1155412800
+    "excess_pp": 0.26,
+    "sell_amount": 362087440
    }
   ]
  },

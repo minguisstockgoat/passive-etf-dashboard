@@ -3,115 +3,100 @@
  "name": "SOL K방산",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 25.12,
+   "weight": 24.97,
    "shares": 339.0,
-   "amount": 244419000.0,
-   "over_cap": true
+   "amount": 240351000.0,
+   "over_cap": false
   },
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 17.29,
+   "weight": 17.33,
    "shares": 1542.0,
-   "amount": 168232200.0,
+   "amount": 166844400.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 13.61,
+   "weight": 13.22,
    "shares": 293.0,
-   "amount": 132436000.0,
+   "amount": 127308500.0,
    "over_cap": false
   },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 12.1,
+   "weight": 12.26,
    "shares": 2416.0,
-   "amount": 117780000.0,
+   "amount": 118021600.0,
    "over_cap": false
   },
   {
    "code": "329180",
    "name": "HD현대중공업",
-   "weight": 9.67,
+   "weight": 9.71,
    "shares": 371.0,
-   "amount": 94048500.0,
+   "amount": 93492000.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 7.1,
+   "weight": 7.25,
    "shares": 1106.0,
-   "amount": 69125000.0,
+   "amount": 69788600.0,
    "over_cap": false
   },
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 5.32,
+   "weight": 5.4,
    "shares": 747.0,
-   "amount": 51767100.0,
+   "amount": 51991200.0,
    "over_cap": false
   },
   {
    "code": "099320",
    "name": "쎄트렉아이",
-   "weight": 3.8,
+   "weight": 3.72,
    "shares": 461.0,
-   "amount": 36972200.0,
+   "amount": 35773600.0,
    "over_cap": false
   },
   {
    "code": "189300",
    "name": "인텔리안테크",
-   "weight": 3.15,
+   "weight": 3.16,
    "shares": 508.0,
-   "amount": 30683200.0,
+   "amount": 30378400.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.94,
+   "weight": 3.06,
    "shares": 551.0,
-   "amount": 28596900.0,
+   "amount": 29423400.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
-   "weight": -0.1,
-   "shares": -1012785.0,
-   "amount": -1012785.0,
+   "weight": -0.08,
+   "shares": -728652.0,
+   "amount": -728652.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 25.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 60824400,
-  "items": [
-   {
-    "code": "012450",
-    "name": "한화에어로스페이스",
-    "weight": 25.12,
-    "cap_pct": 25.0,
-    "excess_pp": 0.12,
-    "sell_amount": 60824400
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.25,
   "index_exception": false,

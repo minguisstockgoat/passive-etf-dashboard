@@ -3,72 +3,80 @@
  "name": "RISE 2차전지TOP10",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-12-07",
- "total_weight": 98.98,
+ "asof": "2026-12-08",
+ "total_weight": 98.96,
  "count": 10,
  "holdings": [
   {
-   "code": "006400",
-   "name": "삼성SDI",
+   "code": "005490",
+   "name": "POSCO홀딩스",
    "weight": 15.05,
-   "shares": 77.0,
-   "amount": 34727000.0,
+   "shares": 129.0,
+   "amount": 34443000.0,
    "over_cap": true
   },
   {
-   "code": "005490",
-   "name": "POSCO홀딩스",
-   "weight": 14.56,
-   "shares": 129.0,
-   "amount": 33604500.0,
+   "code": "006400",
+   "name": "삼성SDI",
+   "weight": 14.85,
+   "shares": 77.0,
+   "amount": 33995500.0,
    "over_cap": false
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 14.4,
+   "weight": 14.12,
    "shares": 107.0,
-   "amount": 33223500.0,
+   "amount": 32314000.0,
    "over_cap": false
   },
   {
    "code": "096770",
    "name": "SK이노베이션",
-   "weight": 12.94,
+   "weight": 13.29,
    "shares": 314.0,
-   "amount": 29861400.0,
+   "amount": 30426600.0,
    "over_cap": false
   },
   {
    "code": "086520",
    "name": "에코프로",
-   "weight": 12.29,
+   "weight": 12.26,
    "shares": 405.0,
-   "amount": 28350000.0,
+   "amount": 28066500.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 11.22,
+   "weight": 10.93,
    "shares": 145.0,
-   "amount": 25882500.0,
+   "amount": 25012500.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 9.35,
+   "weight": 9.21,
    "shares": 242.0,
-   "amount": 21562200.0,
+   "amount": 21078200.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 3.55,
+   "weight": 3.59,
    "shares": 118.0,
-   "amount": 8189200.0,
+   "amount": 8224600.0,
+   "over_cap": false
+  },
+  {
+   "code": "014680",
+   "name": "한솔케미칼",
+   "weight": 2.84,
+   "shares": 34.0,
+   "amount": 6511000.0,
    "over_cap": false
   },
   {
@@ -76,15 +84,7 @@
    "name": "SKC",
    "weight": 2.82,
    "shares": 92.0,
-   "amount": 6504400.0,
-   "over_cap": false
-  },
-  {
-   "code": "014680",
-   "name": "한솔케미칼",
-   "weight": 2.8,
-   "shares": 34.0,
-   "amount": 6470200.0,
+   "amount": 6449200.0,
    "over_cap": false
   }
  ],
@@ -92,15 +92,15 @@
   "cap_pct": 15.0,
   "verified": true,
   "count": 1,
-  "total_sell": 28413000,
+  "total_sell": 28067812,
   "items": [
    {
-    "code": "006400",
-    "name": "삼성SDI",
+    "code": "005490",
+    "name": "POSCO홀딩스",
     "weight": 15.05,
     "cap_pct": 15.0,
     "excess_pp": 0.05,
-    "sell_amount": 28413000
+    "sell_amount": 28067812
    }
   ]
  },
