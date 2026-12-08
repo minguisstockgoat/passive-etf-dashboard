@@ -3,104 +3,112 @@
  "name": "ACE 포스코그룹포커스",
  "manager": "ACE",
  "source": "한국투자 ACE",
- "asof": "2026-12-08",
- "total_weight": 99.99,
+ "asof": "2026-12-09",
+ "total_weight": 99.98,
  "count": 10,
  "holdings": [
   {
    "code": "047050",
    "name": "포스코인터내셔널",
-   "weight": 25.59,
+   "weight": 25.04,
    "shares": 1342.0,
-   "amount": 71394400.0,
+   "amount": 74883600.0,
    "over_cap": true
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 24.6,
+   "weight": 25.02,
    "shares": 398.0,
-   "amount": 68655000.0,
-   "over_cap": false
+   "amount": 74824000.0,
+   "over_cap": true
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 21.73,
+   "weight": 21.97,
    "shares": 227.0,
-   "amount": 60609000.0,
+   "amount": 65716500.0,
    "over_cap": false
   },
   {
    "code": "022100",
    "name": "포스코DX",
-   "weight": 17.81,
+   "weight": 17.79,
    "shares": 2054.0,
-   "amount": 49706800.0,
+   "amount": 53198600.0,
    "over_cap": false
   },
   {
    "code": "009520",
    "name": "포스코엠텍",
-   "weight": 3.4,
+   "weight": 3.41,
    "shares": 835.0,
-   "amount": 9493950.0,
+   "amount": 10203700.0,
    "over_cap": false
   },
   {
    "code": "028050",
    "name": "삼성E&A",
-   "weight": 1.84,
+   "weight": 1.75,
    "shares": 76.0,
-   "amount": 5122400.0,
+   "amount": 5221200.0,
    "over_cap": false
   },
   {
    "code": "058430",
    "name": "포스코스틸리온",
-   "weight": 1.5,
+   "weight": 1.46,
    "shares": 1056.0,
-   "amount": 4202880.0,
-   "over_cap": false
-  },
-  {
-   "code": "001120",
-   "name": "LX인터내셔널",
-   "weight": 1.2,
-   "shares": 96.0,
-   "amount": 3374400.0,
-   "over_cap": false
-  },
-  {
-   "code": "373220",
-   "name": "LG에너지솔루션",
-   "weight": 1.18,
-   "shares": 11.0,
-   "amount": 3322000.0,
+   "amount": 4398240.0,
    "over_cap": false
   },
   {
    "code": "004020",
    "name": "현대제철",
-   "weight": 1.14,
+   "weight": 1.2,
    "shares": 114.0,
-   "amount": 3209100.0,
+   "amount": 3602400.0,
+   "over_cap": false
+  },
+  {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "weight": 1.19,
+   "shares": 11.0,
+   "amount": 3586000.0,
+   "over_cap": false
+  },
+  {
+   "code": "001120",
+   "name": "LX인터내셔널",
+   "weight": 1.15,
+   "shares": 96.0,
+   "amount": 3460800.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 641403750,
+  "count": 2,
+  "total_sell": 70028100,
   "items": [
    {
     "code": "047050",
     "name": "포스코인터내셔널",
-    "weight": 25.59,
+    "weight": 25.04,
     "cap_pct": 25.0,
-    "excess_pp": 0.59,
-    "sell_amount": 641403750
+    "excess_pp": 0.04,
+    "sell_amount": 46685400
+   },
+   {
+    "code": "003670",
+    "name": "포스코퓨처엠",
+    "weight": 25.02,
+    "cap_pct": 25.0,
+    "excess_pp": 0.02,
+    "sell_amount": 23342700
    }
   ]
  },

@@ -3,40 +3,48 @@
  "name": "KODEX 자동차",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-08",
- "total_weight": 100.0,
+ "asof": "2026-12-09",
+ "total_weight": 100.02,
  "count": 18,
  "holdings": [
   {
    "code": "000270",
    "name": "기아",
-   "weight": 19.27,
+   "weight": 19.07,
    "shares": 2146.0,
-   "amount": 214600000.0,
+   "amount": 215673000.0,
    "over_cap": false
   },
   {
    "code": "012330",
    "name": "현대모비스",
-   "weight": 17.86,
+   "weight": 17.69,
    "shares": 580.0,
-   "amount": 198940000.0,
+   "amount": 200100000.0,
    "over_cap": false
   },
   {
    "code": "161390",
    "name": "한국타이어앤테크놀로지",
-   "weight": 16.31,
+   "weight": 16.53,
    "shares": 3132.0,
-   "amount": 181656000.0,
+   "amount": 186980400.0,
    "over_cap": false
   },
   {
    "code": "005380",
    "name": "현대차",
-   "weight": 15.4,
+   "weight": 15.31,
    "shares": 640.0,
-   "amount": 171520000.0,
+   "amount": 173120000.0,
+   "over_cap": false
+  },
+  {
+   "code": "204320",
+   "name": "HL만도",
+   "weight": 4.83,
+   "shares": 1413.0,
+   "amount": 54612450.0,
    "over_cap": false
   },
   {
@@ -44,47 +52,39 @@
    "name": "한온시스템",
    "weight": 4.79,
    "shares": 15212.0,
-   "amount": 53394120.0,
-   "over_cap": false
-  },
-  {
-   "code": "204320",
-   "name": "HL만도",
-   "weight": 4.76,
-   "shares": 1413.0,
-   "amount": 53058150.0,
+   "amount": 54230780.0,
    "over_cap": false
   },
   {
    "code": "007340",
    "name": "DN오토모티브",
-   "weight": 3.46,
+   "weight": 3.48,
    "shares": 893.0,
-   "amount": 38577600.0,
+   "amount": 39381300.0,
    "over_cap": false
   },
   {
    "code": "011210",
    "name": "현대위아",
-   "weight": 3.08,
+   "weight": 3.09,
    "shares": 676.0,
-   "amount": 34340800.0,
+   "amount": 34949200.0,
    "over_cap": false
   },
   {
    "code": "005850",
    "name": "에스엘",
-   "weight": 2.72,
+   "weight": 2.71,
    "shares": 689.0,
-   "amount": 30316000.0,
+   "amount": 30694950.0,
    "over_cap": false
   },
   {
    "code": "437730",
    "name": "삼현",
-   "weight": 2.7,
+   "weight": 2.69,
    "shares": 498.0,
-   "amount": 30029400.0,
+   "amount": 30427800.0,
    "over_cap": false
   },
   {
@@ -92,23 +92,23 @@
    "name": "금호타이어",
    "weight": 2.2,
    "shares": 4884.0,
-   "amount": 24517680.0,
+   "amount": 24859560.0,
    "over_cap": false
   },
   {
    "code": "000240",
    "name": "한국앤컴퍼니",
-   "weight": 1.97,
+   "weight": 2.0,
    "shares": 1035.0,
-   "amount": 21890250.0,
+   "amount": 22614750.0,
    "over_cap": false
   },
   {
    "code": "004490",
    "name": "세방전지",
-   "weight": 1.4,
+   "weight": 1.45,
    "shares": 344.0,
-   "amount": 15583200.0,
+   "amount": 16357200.0,
    "over_cap": false
   },
   {
@@ -116,15 +116,23 @@
    "name": "SNT모티브",
    "weight": 1.09,
    "shares": 463.0,
-   "amount": 12153750.0,
+   "amount": 12315800.0,
    "over_cap": false
   },
   {
    "code": "015750",
    "name": "성우하이텍",
-   "weight": 0.94,
+   "weight": 0.96,
    "shares": 2023.0,
-   "amount": 10418450.0,
+   "amount": 10823050.0,
+   "over_cap": false
+  },
+  {
+   "code": "036530",
+   "name": "SNT홀딩스",
+   "weight": 0.73,
+   "shares": 199.0,
+   "amount": 8238600.0,
    "over_cap": false
   },
   {
@@ -132,23 +140,15 @@
    "name": "KG모빌리티",
    "weight": 0.7,
    "shares": 3882.0,
-   "amount": 7756236.0,
+   "amount": 7880460.0,
    "over_cap": false
   },
   {
    "code": "009900",
    "name": "명신산업",
-   "weight": 0.68,
+   "weight": 0.7,
    "shares": 1190.0,
-   "amount": 7568400.0,
-   "over_cap": false
-  },
-  {
-   "code": "036530",
-   "name": "SNT홀딩스",
-   "weight": 0.67,
-   "shares": 199.0,
-   "amount": 7482400.0,
+   "amount": 7865900.0,
    "over_cap": false
   }
  ],

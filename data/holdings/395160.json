@@ -3,56 +3,64 @@
  "name": "KODEX AI반도체TOP2플러스",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-08",
- "total_weight": 100.02,
+ "asof": "2026-12-09",
+ "total_weight": 99.98,
  "count": 15,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 25.99,
+   "weight": 25.83,
    "shares": 3945.0,
-   "amount": 731797500.0,
+   "amount": 737715000.0,
    "over_cap": true
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 24.89,
+   "weight": 25.26,
    "shares": 568.0,
-   "amount": 700912000.0,
-   "over_cap": false
+   "amount": 721360000.0,
+   "over_cap": true
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
-   "weight": 23.29,
+   "weight": 23.05,
    "shares": 855.0,
-   "amount": 655785000.0,
+   "amount": 658350000.0,
    "over_cap": false
   },
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 17.75,
+   "weight": 17.66,
    "shares": 521.0,
-   "amount": 499639000.0,
+   "amount": 504328000.0,
    "over_cap": false
   },
   {
    "code": "042700",
    "name": "한미반도체",
-   "weight": 2.39,
+   "weight": 2.4,
    "shares": 401.0,
-   "amount": 67167500.0,
+   "amount": 68571000.0,
    "over_cap": false
   },
   {
    "code": "007660",
    "name": "이수페타시스",
-   "weight": 1.4,
+   "weight": 1.45,
    "shares": 519.0,
-   "amount": 39495900.0,
+   "amount": 41520000.0,
+   "over_cap": false
+  },
+  {
+   "code": "058470",
+   "name": "리노공업",
+   "weight": 0.9,
+   "shares": 473.0,
+   "amount": 25636600.0,
    "over_cap": false
   },
   {
@@ -60,47 +68,39 @@
    "name": "HPSP",
    "weight": 0.89,
    "shares": 613.0,
-   "amount": 24949100.0,
-   "over_cap": false
-  },
-  {
-   "code": "058470",
-   "name": "리노공업",
-   "weight": 0.88,
-   "shares": 473.0,
-   "amount": 24737900.0,
+   "amount": 25500800.0,
    "over_cap": false
   },
   {
    "code": "000990",
    "name": "DB하이텍",
-   "weight": 0.78,
+   "weight": 0.79,
    "shares": 291.0,
-   "amount": 21825000.0,
+   "amount": 22698000.0,
    "over_cap": false
   },
   {
    "code": "319660",
    "name": "피에스케이",
-   "weight": 0.55,
+   "weight": 0.54,
    "shares": 185.0,
-   "amount": 15355000.0,
+   "amount": 15318000.0,
    "over_cap": false
   },
   {
    "code": "095340",
    "name": "ISC",
-   "weight": 0.41,
+   "weight": 0.4,
    "shares": 97.0,
-   "amount": 11446000.0,
+   "amount": 11543000.0,
    "over_cap": false
   },
   {
    "code": "131970",
    "name": "두산테스나",
-   "weight": 0.26,
+   "weight": 0.27,
    "shares": 111.0,
-   "amount": 7326000.0,
+   "amount": 7625700.0,
    "over_cap": false
   },
   {
@@ -108,7 +108,7 @@
    "name": "SFA반도체",
    "weight": 0.2,
    "shares": 707.0,
-   "amount": 5648930.0,
+   "amount": 5754980.0,
    "over_cap": false
   },
   {
@@ -116,7 +116,7 @@
    "name": "에스앤에스텍",
    "weight": 0.19,
    "shares": 153.0,
-   "amount": 5255550.0,
+   "amount": 5423850.0,
    "over_cap": false
   },
   {
@@ -124,23 +124,31 @@
    "name": "해성디에스",
    "weight": 0.15,
    "shares": 96.0,
-   "amount": 4272000.0,
+   "amount": 4406400.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 28811465100,
+  "count": 2,
+  "total_sell": 32093763800,
   "items": [
    {
     "code": "005930",
     "name": "삼성전자",
-    "weight": 25.99,
+    "weight": 25.83,
     "cap_pct": 25.0,
-    "excess_pp": 0.99,
-    "sell_amount": 28811465100
+    "excess_pp": 0.83,
+    "sell_amount": 24438370600
+   },
+   {
+    "code": "000660",
+    "name": "SK하이닉스",
+    "weight": 25.26,
+    "cap_pct": 25.0,
+    "excess_pp": 0.26,
+    "sell_amount": 7655393200
    }
   ]
  },
