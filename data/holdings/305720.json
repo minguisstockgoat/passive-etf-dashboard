@@ -3,54 +3,54 @@
  "name": "KODEX 2차전지산업",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "total_weight": 100.0,
  "count": 24,
  "holdings": [
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 21.01,
+   "weight": 21.4,
    "shares": 841.0,
-   "amount": 274166000.0,
+   "amount": 279632500.0,
    "over_cap": true
-  },
-  {
-   "code": "006400",
-   "name": "삼성SDI",
-   "weight": 14.95,
-   "shares": 411.0,
-   "amount": 195019500.0,
-   "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 14.91,
+   "weight": 14.76,
    "shares": 672.0,
-   "amount": 194544000.0,
+   "amount": 192864000.0,
+   "over_cap": false
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "weight": 14.56,
+   "shares": 411.0,
+   "amount": 190293000.0,
    "over_cap": false
   },
   {
    "code": "051910",
    "name": "LG화학",
-   "weight": 11.55,
+   "weight": 12.02,
    "shares": 609.0,
-   "amount": 150727500.0,
+   "amount": 157122000.0,
    "over_cap": false
   },
   {
    "code": "086520",
    "name": "에코프로",
-   "weight": 7.5,
+   "weight": 7.38,
    "shares": 1300.0,
-   "amount": 97890000.0,
+   "amount": 96460000.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 6.7,
+   "weight": 6.69,
    "shares": 898.0,
    "amount": 87465200.0,
    "over_cap": false
@@ -58,65 +58,57 @@
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 6.05,
+   "weight": 5.92,
    "shares": 420.0,
-   "amount": 78960000.0,
+   "amount": 77364000.0,
    "over_cap": false
   },
   {
    "code": "096770",
    "name": "SK이노베이션",
-   "weight": 5.14,
+   "weight": 5.16,
    "shares": 677.0,
-   "amount": 67090700.0,
+   "amount": 67429200.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 2.06,
+   "weight": 2.12,
    "shares": 351.0,
-   "amount": 26921700.0,
+   "amount": 27693900.0,
    "over_cap": false
   },
   {
    "code": "011790",
    "name": "SKC",
-   "weight": 1.49,
+   "weight": 1.47,
    "shares": 263.0,
-   "amount": 19488300.0,
+   "amount": 19172700.0,
    "over_cap": false
   },
   {
    "code": "121600",
    "name": "나노신소재",
-   "weight": 1.43,
+   "weight": 1.36,
    "shares": 253.0,
-   "amount": 18595500.0,
+   "amount": 17760600.0,
    "over_cap": false
   },
   {
    "code": "178320",
    "name": "서진시스템",
-   "weight": 1.2,
+   "weight": 1.18,
    "shares": 512.0,
-   "amount": 15667200.0,
+   "amount": 15360000.0,
    "over_cap": false
   },
   {
    "code": "020150",
    "name": "롯데에너지머티리얼즈",
-   "weight": 1.16,
+   "weight": 1.17,
    "shares": 331.0,
-   "amount": 15110150.0,
-   "over_cap": false
-  },
-  {
-   "code": "078600",
-   "name": "대주전자재료",
-   "weight": 0.94,
-   "shares": 117.0,
-   "amount": 12238200.0,
+   "amount": 15226000.0,
    "over_cap": false
   },
   {
@@ -124,15 +116,23 @@
    "name": "에코프로머티",
    "weight": 0.93,
    "shares": 390.0,
-   "amount": 12129000.0,
+   "amount": 12090000.0,
+   "over_cap": false
+  },
+  {
+   "code": "078600",
+   "name": "대주전자재료",
+   "weight": 0.92,
+   "shares": 117.0,
+   "amount": 12086100.0,
    "over_cap": false
   },
   {
    "code": "005070",
    "name": "코스모신소재",
-   "weight": 0.79,
+   "weight": 0.8,
    "shares": 288.0,
-   "amount": 10339200.0,
+   "amount": 10425600.0,
    "over_cap": false
   },
   {
@@ -140,7 +140,7 @@
    "name": "피엔티",
    "weight": 0.43,
    "shares": 209.0,
-   "amount": 5663900.0,
+   "amount": 5590750.0,
    "over_cap": false
   },
   {
@@ -148,7 +148,7 @@
    "name": "후성",
    "weight": 0.42,
    "shares": 584.0,
-   "amount": 5518800.0,
+   "amount": 5530480.0,
    "over_cap": false
   },
   {
@@ -164,7 +164,7 @@
    "name": "SFA넥셀",
    "weight": 0.32,
    "shares": 562.0,
-   "amount": 4175660.0,
+   "amount": 4130700.0,
    "over_cap": false
   },
   {
@@ -172,31 +172,31 @@
    "name": "코스모화학",
    "weight": 0.19,
    "shares": 292.0,
-   "amount": 2511200.0,
+   "amount": 2476160.0,
    "over_cap": false
   },
   {
    "code": "336370",
    "name": "솔루스첨단소재",
-   "weight": 0.19,
+   "weight": 0.18,
    "shares": 361.0,
-   "amount": 2418700.0,
+   "amount": 2386210.0,
    "over_cap": false
   },
   {
    "code": "107640",
    "name": "한중엔시에스",
-   "weight": 0.17,
+   "weight": 0.16,
    "shares": 64.0,
-   "amount": 2156800.0,
+   "amount": 2118400.0,
    "over_cap": false
   },
   {
    "code": "036830",
    "name": "솔브레인홀딩스",
-   "weight": 0.13,
+   "weight": 0.12,
    "shares": 44.0,
-   "amount": 1658800.0,
+   "amount": 1608200.0,
    "over_cap": false
   }
  ],
@@ -204,15 +204,15 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 1,
-  "total_sell": 16129498000,
+  "total_sell": 20760803000,
   "items": [
    {
     "code": "373220",
     "name": "LG에너지솔루션",
-    "weight": 21.01,
+    "weight": 21.4,
     "cap_pct": 20.0,
-    "excess_pp": 1.01,
-    "sell_amount": 16129498000
+    "excess_pp": 1.4,
+    "sell_amount": 20760803000
    }
   ]
  },
