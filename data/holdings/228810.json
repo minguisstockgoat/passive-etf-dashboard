@@ -3,160 +3,144 @@
  "name": "TIGER 미디어컨텐츠",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-10",
- "total_weight": 99.99,
+ "asof": "2026-12-11",
+ "total_weight": 100.01,
  "count": 12,
  "holdings": [
   {
    "code": "253450",
    "name": "스튜디오드래곤",
-   "weight": 12.39,
+   "weight": 12.59,
    "shares": 446.0,
-   "amount": 12599500.0,
+   "amount": 13067800.0,
    "over_cap": true
   },
   {
    "code": "035760",
    "name": "CJ ENM",
-   "weight": 12.35,
+   "weight": 12.18,
    "shares": 262.0,
-   "amount": 12549800.0,
+   "amount": 12641500.0,
    "over_cap": true
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 11.12,
+   "weight": 10.9,
    "shares": 239.0,
-   "amount": 11304700.0,
+   "amount": 11316650.0,
    "over_cap": true
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 10.26,
+   "weight": 10.16,
    "shares": 222.0,
-   "amount": 10434000.0,
-   "over_cap": true
-  },
-  {
-   "code": "376300",
-   "name": "디어유",
-   "weight": 10.17,
-   "shares": 489.0,
-   "amount": 10342350.0,
+   "amount": 10545000.0,
    "over_cap": true
   },
   {
    "code": "041510",
    "name": "에스엠",
-   "weight": 10.15,
+   "weight": 9.98,
    "shares": 117.0,
-   "amount": 10319400.0,
-   "over_cap": true
+   "amount": 10366200.0,
+   "over_cap": false
+  },
+  {
+   "code": "376300",
+   "name": "디어유",
+   "weight": 9.84,
+   "shares": 489.0,
+   "amount": 10220100.0,
+   "over_cap": false
   },
   {
    "code": "352820",
    "name": "하이브",
-   "weight": 9.41,
+   "weight": 9.39,
    "shares": 55.0,
-   "amount": 9570000.0,
-   "over_cap": false
-  },
-  {
-   "code": "473980",
-   "name": "노머스",
-   "weight": 7.64,
-   "shares": 630.0,
-   "amount": 7767900.0,
+   "amount": 9746000.0,
    "over_cap": false
   },
   {
    "code": "403850",
    "name": "더핑크퐁컴퍼니",
-   "weight": 6.82,
+   "weight": 7.98,
    "shares": 635.0,
-   "amount": 6934200.0,
+   "amount": 8286750.0,
+   "over_cap": false
+  },
+  {
+   "code": "473980",
+   "name": "노머스",
+   "weight": 7.42,
+   "shares": 630.0,
+   "amount": 7704900.0,
    "over_cap": false
   },
   {
    "code": "419530",
    "name": "SAMG엔터",
-   "weight": 6.1,
+   "weight": 6.06,
    "shares": 405.0,
-   "amount": 6196500.0,
+   "amount": 6289650.0,
    "over_cap": false
   },
   {
    "code": "086980",
    "name": "쇼박스",
-   "weight": 3.44,
+   "weight": 3.37,
    "shares": 2232.0,
-   "amount": 3493080.0,
+   "amount": 3495312.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.14,
-   "shares": 145104.0,
-   "amount": 145104.0,
+   "shares": 144400.0,
+   "amount": 144400.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 6,
-  "total_sell": 5204537520,
+  "count": 4,
+  "total_sell": 4792819680,
   "items": [
    {
     "code": "253450",
     "name": "스튜디오드래곤",
-    "weight": 12.39,
+    "weight": 12.59,
     "cap_pct": 10.0,
-    "excess_pp": 2.39,
-    "sell_amount": 1931497620
+    "excess_pp": 2.59,
+    "sell_amount": 2129228640
    },
    {
     "code": "035760",
     "name": "CJ ENM",
-    "weight": 12.35,
+    "weight": 12.18,
     "cap_pct": 10.0,
-    "excess_pp": 2.35,
-    "sell_amount": 1899171300
+    "excess_pp": 2.18,
+    "sell_amount": 1792169280
    },
    {
     "code": "035900",
     "name": "JYP Ent.",
-    "weight": 11.12,
+    "weight": 10.9,
     "cap_pct": 10.0,
-    "excess_pp": 1.12,
-    "sell_amount": 905136960
+    "excess_pp": 0.9,
+    "sell_amount": 739886400
    },
    {
     "code": "122870",
     "name": "와이지엔터테인먼트",
-    "weight": 10.26,
+    "weight": 10.16,
     "cap_pct": 10.0,
-    "excess_pp": 0.26,
-    "sell_amount": 210121080
-   },
-   {
-    "code": "376300",
-    "name": "디어유",
-    "weight": 10.17,
-    "cap_pct": 10.0,
-    "excess_pp": 0.17,
-    "sell_amount": 137386860
-   },
-   {
-    "code": "041510",
-    "name": "에스엠",
-    "weight": 10.15,
-    "cap_pct": 10.0,
-    "excess_pp": 0.15,
-    "sell_amount": 121223700
+    "excess_pp": 0.16,
+    "sell_amount": 131535360
    }
   ]
  },
