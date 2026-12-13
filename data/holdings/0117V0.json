@@ -3,120 +3,112 @@
  "name": "TIGER 코리아AI전력기기TOP3플러스",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-11",
+ "asof": "2026-12-14",
  "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "298040",
    "name": "효성중공업",
-   "weight": 25.79,
+   "weight": 25.76,
    "shares": 85.0,
-   "amount": 188615000.0,
+   "amount": 176800000.0,
    "over_cap": true
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 25.13,
+   "weight": 24.92,
    "shares": 1197.0,
-   "amount": 183739500.0,
-   "over_cap": true
+   "amount": 171051300.0,
+   "over_cap": false
   },
   {
    "code": "267260",
    "name": "HD현대일렉트릭",
-   "weight": 19.39,
+   "weight": 19.81,
    "shares": 266.0,
-   "amount": 141778000.0,
+   "amount": 135926000.0,
    "over_cap": false
   },
   {
    "code": "000500",
    "name": "가온전선",
-   "weight": 7.44,
+   "weight": 7.14,
    "shares": 205.0,
-   "amount": 54427500.0,
+   "amount": 48995000.0,
    "over_cap": false
   },
   {
    "code": "006260",
    "name": "LS",
-   "weight": 4.93,
+   "weight": 4.88,
    "shares": 156.0,
-   "amount": 36036000.0,
+   "amount": 33462000.0,
    "over_cap": false
   },
   {
    "code": "103590",
    "name": "일진전기",
-   "weight": 4.15,
+   "weight": 4.11,
    "shares": 485.0,
-   "amount": 30312500.0,
+   "amount": 28227000.0,
    "over_cap": false
   },
   {
    "code": "062040",
    "name": "산일전기",
-   "weight": 3.73,
+   "weight": 3.74,
    "shares": 198.0,
-   "amount": 27284400.0,
+   "amount": 25641000.0,
    "over_cap": false
   },
   {
    "code": "001440",
    "name": "대한전선",
-   "weight": 3.49,
+   "weight": 3.53,
    "shares": 1192.0,
-   "amount": 25508800.0,
+   "amount": 24257200.0,
    "over_cap": false
   },
   {
    "code": "033100",
    "name": "제룡전기",
-   "weight": 3.02,
+   "weight": 3.09,
    "shares": 557.0,
-   "amount": 22085050.0,
+   "amount": 21193850.0,
    "over_cap": false
   },
   {
    "code": "229640",
    "name": "LS에코에너지",
-   "weight": 2.63,
+   "weight": 2.7,
    "shares": 474.0,
-   "amount": 19244400.0,
+   "amount": 18557100.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 0.3,
-   "shares": 2222945.0,
-   "amount": 2222945.0,
+   "weight": 0.32,
+   "shares": 2199750.0,
+   "amount": 2199750.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 7093361000,
+  "count": 1,
+  "total_sell": 5529250800,
   "items": [
    {
     "code": "298040",
     "name": "효성중공업",
-    "weight": 25.79,
+    "weight": 25.76,
     "cap_pct": 25.0,
-    "excess_pp": 0.79,
-    "sell_amount": 6091038250
-   },
-   {
-    "code": "010120",
-    "name": "LS ELECTRIC",
-    "weight": 25.13,
-    "cap_pct": 25.0,
-    "excess_pp": 0.13,
-    "sell_amount": 1002322750
+    "excess_pp": 0.76,
+    "sell_amount": 5529250800
    }
   ]
  },

@@ -3,115 +3,92 @@
  "name": "KODEX 방산TOP10",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-11",
- "total_weight": 99.98,
+ "asof": "2026-12-14",
+ "total_weight": 100.0,
  "count": 10,
  "holdings": [
   {
-   "code": "047810",
-   "name": "한국항공우주",
-   "weight": 23.78,
-   "shares": 1627.0,
-   "amount": 172462000.0,
-   "over_cap": true
-  },
-  {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 22.7,
-   "shares": 228.0,
-   "amount": 164616000.0,
-   "over_cap": true
+   "weight": 20.0,
+   "shares": 200.0,
+   "amount": 140000000.0,
+   "over_cap": false
+  },
+  {
+   "code": "047810",
+   "name": "한국항공우주",
+   "weight": 19.7,
+   "shares": 1359.0,
+   "amount": 137938500.0,
+   "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 16.7,
-   "shares": 284.0,
-   "amount": 121126000.0,
-   "over_cap": false
-  },
-  {
-   "code": "272210",
-   "name": "한화시스템",
-   "weight": 16.67,
-   "shares": 1791.0,
-   "amount": 120892500.0,
+   "weight": 19.62,
+   "shares": 331.0,
+   "amount": 137365000.0,
    "over_cap": false
   },
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 11.54,
-   "shares": 1225.0,
-   "amount": 83667500.0,
+   "weight": 19.13,
+   "shares": 1975.0,
+   "amount": 133905000.0,
+   "over_cap": false
+  },
+  {
+   "code": "272210",
+   "name": "한화시스템",
+   "weight": 15.59,
+   "shares": 1676.0,
+   "amount": 109107600.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 5.26,
-   "shares": 685.0,
-   "amount": 38154500.0,
-   "over_cap": false
-  },
-  {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "weight": 1.36,
-   "shares": 152.0,
-   "amount": 9895200.0,
-   "over_cap": false
-  },
-  {
-   "code": "214430",
-   "name": "아이쓰리시스템",
-   "weight": 1.08,
-   "shares": 147.0,
-   "amount": 7820400.0,
-   "over_cap": false
-  },
-  {
-   "code": "484870",
-   "name": "엠앤씨솔루션",
-   "weight": 0.47,
-   "shares": 279.0,
-   "amount": 3406590.0,
+   "weight": 2.93,
+   "shares": 390.0,
+   "amount": 20514000.0,
    "over_cap": false
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 0.42,
-   "shares": 126.0,
-   "amount": 3055500.0,
+   "weight": 1.21,
+   "shares": 343.0,
+   "amount": 8489250.0,
+   "over_cap": false
+  },
+  {
+   "code": "189300",
+   "name": "인텔리안테크",
+   "weight": 1.05,
+   "shares": 117.0,
+   "amount": 7324200.0,
+   "over_cap": false
+  },
+  {
+   "code": "214430",
+   "name": "아이쓰리시스템",
+   "weight": 0.65,
+   "shares": 86.0,
+   "amount": 4532200.0,
+   "over_cap": false
+  },
+  {
+   "code": "010820",
+   "name": "퍼스텍",
+   "weight": 0.12,
+   "shares": 194.0,
+   "amount": 849720.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 2,
-  "total_sell": 16194556800,
-  "items": [
-   {
-    "code": "047810",
-    "name": "한국항공우주",
-    "weight": 23.78,
-    "cap_pct": 20.0,
-    "excess_pp": 3.78,
-    "sell_amount": 9446824800
-   },
-   {
-    "code": "012450",
-    "name": "한화에어로스페이스",
-    "weight": 22.7,
-    "cap_pct": 20.0,
-    "excess_pp": 2.7,
-    "sell_amount": 6747732000
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

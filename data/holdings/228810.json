@@ -3,144 +3,152 @@
  "name": "TIGER 미디어컨텐츠",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-11",
+ "asof": "2026-12-14",
  "total_weight": 100.01,
  "count": 12,
  "holdings": [
   {
    "code": "253450",
    "name": "스튜디오드래곤",
-   "weight": 12.59,
+   "weight": 12.52,
    "shares": 446.0,
-   "amount": 13067800.0,
+   "amount": 12777900.0,
    "over_cap": true
   },
   {
    "code": "035760",
    "name": "CJ ENM",
-   "weight": 12.18,
+   "weight": 11.86,
    "shares": 262.0,
-   "amount": 12641500.0,
+   "amount": 12104400.0,
    "over_cap": true
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 10.9,
+   "weight": 10.93,
    "shares": 239.0,
-   "amount": 11316650.0,
+   "amount": 11161300.0,
    "over_cap": true
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 10.16,
+   "weight": 10.35,
    "shares": 222.0,
-   "amount": 10545000.0,
+   "amount": 10567200.0,
    "over_cap": true
   },
   {
    "code": "041510",
    "name": "에스엠",
-   "weight": 9.98,
+   "weight": 10.17,
    "shares": 117.0,
-   "amount": 10366200.0,
-   "over_cap": false
+   "amount": 10377900.0,
+   "over_cap": true
   },
   {
    "code": "376300",
    "name": "디어유",
-   "weight": 9.84,
+   "weight": 9.63,
    "shares": 489.0,
-   "amount": 10220100.0,
+   "amount": 9828900.0,
    "over_cap": false
   },
   {
    "code": "352820",
    "name": "하이브",
-   "weight": 9.39,
+   "weight": 9.48,
    "shares": 55.0,
-   "amount": 9746000.0,
+   "amount": 9680000.0,
    "over_cap": false
   },
   {
    "code": "403850",
    "name": "더핑크퐁컴퍼니",
-   "weight": 7.98,
+   "weight": 8.19,
    "shares": 635.0,
-   "amount": 8286750.0,
+   "amount": 8362950.0,
    "over_cap": false
   },
   {
    "code": "473980",
    "name": "노머스",
-   "weight": 7.42,
+   "weight": 7.24,
    "shares": 630.0,
-   "amount": 7704900.0,
+   "amount": 7389900.0,
    "over_cap": false
   },
   {
    "code": "419530",
    "name": "SAMG엔터",
-   "weight": 6.06,
+   "weight": 6.19,
    "shares": 405.0,
-   "amount": 6289650.0,
+   "amount": 6318000.0,
    "over_cap": false
   },
   {
    "code": "086980",
    "name": "쇼박스",
-   "weight": 3.37,
+   "weight": 3.31,
    "shares": 2232.0,
-   "amount": 3495312.0,
+   "amount": 3374784.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.14,
-   "shares": 144400.0,
-   "amount": 144400.0,
+   "shares": 140619.0,
+   "amount": 140619.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 4,
-  "total_sell": 4792819680,
+  "count": 5,
+  "total_sell": 4701784230,
   "items": [
    {
     "code": "253450",
     "name": "스튜디오드래곤",
-    "weight": 12.59,
+    "weight": 12.52,
     "cap_pct": 10.0,
-    "excess_pp": 2.59,
-    "sell_amount": 2129228640
+    "excess_pp": 2.52,
+    "sell_amount": 2032332120
    },
    {
     "code": "035760",
     "name": "CJ ENM",
-    "weight": 12.18,
+    "weight": 11.86,
     "cap_pct": 10.0,
-    "excess_pp": 2.18,
-    "sell_amount": 1792169280
+    "excess_pp": 1.86,
+    "sell_amount": 1500054660
    },
    {
     "code": "035900",
     "name": "JYP Ent.",
-    "weight": 10.9,
+    "weight": 10.93,
     "cap_pct": 10.0,
-    "excess_pp": 0.9,
-    "sell_amount": 739886400
+    "excess_pp": 0.93,
+    "sell_amount": 750027330
    },
    {
     "code": "122870",
     "name": "와이지엔터테인먼트",
-    "weight": 10.16,
+    "weight": 10.35,
     "cap_pct": 10.0,
-    "excess_pp": 0.16,
-    "sell_amount": 131535360
+    "excess_pp": 0.35,
+    "sell_amount": 282268350
+   },
+   {
+    "code": "041510",
+    "name": "에스엠",
+    "weight": 10.17,
+    "cap_pct": 10.0,
+    "excess_pp": 0.17,
+    "sell_amount": 137101770
    }
   ]
  },

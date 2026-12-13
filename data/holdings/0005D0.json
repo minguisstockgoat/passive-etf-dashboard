@@ -3,100 +3,115 @@
  "name": "SOL 전고체배터리&실리콘음극재",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-11",
- "total_weight": 99.99,
+ "asof": "2026-12-14",
+ "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 18.91,
-   "shares": 416.0,
-   "amount": 141440000.0,
+   "weight": 20.02,
+   "shares": 436.0,
+   "amount": 143880000.0,
+   "over_cap": true
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "weight": 20.0,
+   "shares": 317.0,
+   "amount": 143759500.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 17.76,
-   "shares": 1342.0,
-   "amount": 132858000.0,
-   "over_cap": false
-  },
-  {
-   "code": "006400",
-   "name": "삼성SDI",
-   "weight": 17.01,
-   "shares": 269.0,
-   "amount": 127237000.0,
+   "weight": 19.59,
+   "shares": 1509.0,
+   "amount": 140789700.0,
    "over_cap": false
   },
   {
    "code": "457190",
    "name": "이수스페셜티케미컬",
-   "weight": 16.67,
-   "shares": 1412.0,
-   "amount": 124679600.0,
+   "weight": 13.57,
+   "shares": 1146.0,
+   "amount": 97524600.0,
    "over_cap": false
   },
   {
    "code": "020150",
    "name": "롯데에너지머티리얼즈",
-   "weight": 10.46,
-   "shares": 1682.0,
-   "amount": 78213000.0,
-   "over_cap": false
-  },
-  {
-   "code": "078600",
-   "name": "대주전자재료",
-   "weight": 7.8,
-   "shares": 570.0,
-   "amount": 58368000.0,
+   "weight": 8.5,
+   "shares": 1369.0,
+   "amount": 61125850.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 5.21,
-   "shares": 207.0,
-   "amount": 38998800.0,
+   "weight": 6.57,
+   "shares": 261.0,
+   "amount": 47241000.0,
+   "over_cap": false
+  },
+  {
+   "code": "078600",
+   "name": "대주전자재료",
+   "weight": 4.52,
+   "shares": 319.0,
+   "amount": 32506100.0,
+   "over_cap": false
+  },
+  {
+   "code": "121600",
+   "name": "나노신소재",
+   "weight": 3.06,
+   "shares": 309.0,
+   "amount": 22031700.0,
    "over_cap": false
   },
   {
    "code": "281740",
    "name": "레이크머티리얼즈",
-   "weight": 2.77,
-   "shares": 1602.0,
-   "amount": 20681820.0,
+   "weight": 2.25,
+   "shares": 1307.0,
+   "amount": 16167590.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 2.13,
-   "shares": 197.0,
-   "amount": 15897900.0,
-   "over_cap": false
-  },
-  {
-   "code": "222080",
-   "name": "SFA넥셀",
-   "weight": 1.18,
-   "shares": 1188.0,
-   "amount": 8814960.0,
+   "weight": 1.71,
+   "shares": 162.0,
+   "amount": 12279600.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
-   "weight": 0.09,
-   "shares": 678307.0,
-   "amount": 678307.0,
+   "weight": 0.21,
+   "shares": 1542441.0,
+   "amount": 1542441.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 20.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 33062500,
+  "items": [
+   {
+    "code": "373220",
+    "name": "LG에너지솔루션",
+    "weight": 20.02,
+    "cap_pct": 20.0,
+    "excess_pp": 0.02,
+    "sell_amount": 33062500
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

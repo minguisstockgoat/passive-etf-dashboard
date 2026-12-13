@@ -3,115 +3,100 @@
  "name": "SOL 반도체전공정",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-11",
- "total_weight": 100.01,
+ "asof": "2026-12-14",
+ "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "036930",
    "name": "주성엔지니어링",
-   "weight": 23.19,
-   "shares": 1206.0,
-   "amount": 182347200.0,
-   "over_cap": true
+   "weight": 19.22,
+   "shares": 1031.0,
+   "amount": 141350100.0,
+   "over_cap": false
   },
   {
    "code": "403870",
    "name": "HPSP",
-   "weight": 15.42,
-   "shares": 2950.0,
-   "amount": 121245000.0,
+   "weight": 16.8,
+   "shares": 3156.0,
+   "amount": 123557400.0,
    "over_cap": false
   },
   {
    "code": "240810",
    "name": "원익IPS",
-   "weight": 13.22,
-   "shares": 1466.0,
-   "amount": 103939400.0,
+   "weight": 14.43,
+   "shares": 1568.0,
+   "amount": 106153600.0,
    "over_cap": false
   },
   {
    "code": "014680",
    "name": "한솔케미칼",
-   "weight": 10.05,
-   "shares": 408.0,
-   "amount": 78988800.0,
+   "weight": 10.31,
+   "shares": 414.0,
+   "amount": 75844800.0,
    "over_cap": false
   },
   {
    "code": "319660",
    "name": "피에스케이",
-   "weight": 9.38,
-   "shares": 892.0,
-   "amount": 73768400.0,
-   "over_cap": false
-  },
-  {
-   "code": "084370",
-   "name": "유진테크",
-   "weight": 6.21,
-   "shares": 632.0,
-   "amount": 48790400.0,
-   "over_cap": false
-  },
-  {
-   "code": "357780",
-   "name": "솔브레인",
-   "weight": 6.08,
-   "shares": 193.0,
-   "amount": 47767500.0,
+   "weight": 10.13,
+   "shares": 954.0,
+   "amount": 74507400.0,
    "over_cap": false
   },
   {
    "code": "095610",
    "name": "테스",
-   "weight": 6.03,
-   "shares": 525.0,
-   "amount": 47407500.0,
+   "weight": 7.2,
+   "shares": 628.0,
+   "amount": 52940400.0,
+   "over_cap": false
+  },
+  {
+   "code": "084370",
+   "name": "유진테크",
+   "weight": 6.63,
+   "shares": 676.0,
+   "amount": 48739600.0,
+   "over_cap": false
+  },
+  {
+   "code": "357780",
+   "name": "솔브레인",
+   "weight": 6.44,
+   "shares": 206.0,
+   "amount": 47380000.0,
    "over_cap": false
   },
   {
    "code": "064760",
    "name": "티씨케이",
-   "weight": 5.24,
-   "shares": 231.0,
-   "amount": 41210400.0,
+   "weight": 5.6,
+   "shares": 247.0,
+   "amount": 41150200.0,
    "over_cap": false
   },
   {
-   "code": "089970",
-   "name": "브이엠",
-   "weight": 4.66,
-   "shares": 1025.0,
-   "amount": 36643750.0,
+   "code": "183300",
+   "name": "코미코",
+   "weight": 3.01,
+   "shares": 1414.0,
+   "amount": 22129100.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
-   "weight": 0.53,
-   "shares": 4142148.0,
-   "amount": 4142148.0,
+   "weight": 0.23,
+   "shares": 1686673.0,
+   "amount": 1686673.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 7517235000,
-  "items": [
-   {
-    "code": "036930",
-    "name": "주성엔지니어링",
-    "weight": 23.19,
-    "cap_pct": 20.0,
-    "excess_pp": 3.19,
-    "sell_amount": 7517235000
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,
