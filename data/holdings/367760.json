@@ -3,120 +3,120 @@
  "name": "RISE 네트워크인프라",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "total_weight": 99.89,
  "count": 19,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 20.02,
+   "weight": 19.67,
    "shares": 2310.0,
-   "amount": 406329000.0,
-   "over_cap": true
-  },
-  {
-   "code": "009150",
-   "name": "삼성전기",
-   "weight": 19.53,
-   "shares": 443.0,
-   "amount": 396485000.0,
+   "amount": 405405000.0,
    "over_cap": false
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 19.51,
+   "weight": 19.64,
    "shares": 340.0,
-   "amount": 396100000.0,
+   "amount": 404940000.0,
+   "over_cap": false
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "weight": 19.64,
+   "shares": 443.0,
+   "amount": 404902000.0,
    "over_cap": false
   },
   {
    "code": "011070",
    "name": "LG이노텍",
-   "weight": 12.88,
+   "weight": 12.87,
    "shares": 825.0,
-   "amount": 261525000.0,
+   "amount": 265237500.0,
    "over_cap": false
   },
   {
    "code": "007660",
    "name": "이수페타시스",
-   "weight": 11.7,
+   "weight": 11.68,
    "shares": 3210.0,
-   "amount": 237540000.0,
+   "amount": 240750000.0,
    "over_cap": false
   },
   {
    "code": "080220",
    "name": "제주반도체",
-   "weight": 4.31,
+   "weight": 4.32,
    "shares": 1730.0,
-   "amount": 87538000.0,
+   "amount": 89095000.0,
    "over_cap": false
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 3.39,
+   "weight": 3.46,
    "shares": 974.0,
-   "amount": 68861800.0,
+   "amount": 71296800.0,
    "over_cap": false
   },
   {
    "code": "032500",
    "name": "케이엠더블유",
-   "weight": 1.9,
+   "weight": 1.99,
    "shares": 1695.0,
-   "amount": 38646000.0,
+   "amount": 40934250.0,
    "over_cap": false
   },
   {
    "code": "050890",
    "name": "쏠리드",
-   "weight": 1.59,
+   "weight": 1.61,
    "shares": 3195.0,
-   "amount": 32269500.0,
+   "amount": 33196050.0,
    "over_cap": false
   },
   {
    "code": "090460",
    "name": "비에이치",
-   "weight": 1.22,
+   "weight": 1.2,
    "shares": 1534.0,
-   "amount": 24666720.0,
+   "amount": 24789440.0,
    "over_cap": false
   },
   {
    "code": "290550",
    "name": "디케이티",
-   "weight": 0.85,
+   "weight": 0.83,
    "shares": 567.0,
-   "amount": 17321850.0,
+   "amount": 17095050.0,
    "over_cap": false
   },
   {
    "code": "138080",
    "name": "오이솔루션",
-   "weight": 0.65,
+   "weight": 0.68,
    "shares": 512.0,
-   "amount": 13286400.0,
+   "amount": 14003200.0,
    "over_cap": false
   },
   {
    "code": "008060",
    "name": "대덕",
-   "weight": 0.63,
+   "weight": 0.61,
    "shares": 961.0,
-   "amount": 12790910.0,
+   "amount": 12550660.0,
    "over_cap": false
   },
   {
    "code": "077500",
    "name": "유니퀘스트",
-   "weight": 0.38,
+   "weight": 0.39,
    "shares": 676.0,
-   "amount": 7645560.0,
+   "amount": 7990320.0,
    "over_cap": false
   },
   {
@@ -124,23 +124,23 @@
    "name": "파트론",
    "weight": 0.38,
    "shares": 2009.0,
-   "amount": 7614110.0,
+   "amount": 7794920.0,
    "over_cap": false
   },
   {
    "code": "122990",
    "name": "와이솔",
-   "weight": 0.31,
+   "weight": 0.3,
    "shares": 940.0,
-   "amount": 6213400.0,
+   "amount": 6251000.0,
    "over_cap": false
   },
   {
    "code": "115440",
    "name": "우리넷",
-   "weight": 0.27,
+   "weight": 0.26,
    "shares": 446.0,
-   "amount": 5396600.0,
+   "amount": 5316320.0,
    "over_cap": false
   },
   {
@@ -148,34 +148,19 @@
    "name": "다산네트웍스",
    "weight": 0.25,
    "shares": 1774.0,
-   "amount": 5055900.0,
+   "amount": 5082510.0,
    "over_cap": false
   },
   {
    "code": "100590",
    "name": "머큐리",
-   "weight": 0.12,
+   "weight": 0.11,
    "shares": 506.0,
-   "amount": 2342780.0,
+   "amount": 2352900.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 88705950,
-  "items": [
-   {
-    "code": "005930",
-    "name": "삼성전자",
-    "weight": 20.02,
-    "cap_pct": 20.0,
-    "excess_pp": 0.02,
-    "sell_amount": 88705950
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

@@ -3,72 +3,72 @@
  "name": "SOL 자동차TOP3플러스",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "total_weight": 100.01,
  "count": 14,
  "holdings": [
   {
-   "code": "000270",
-   "name": "기아",
-   "weight": 25.05,
-   "shares": 2443.0,
-   "amount": 237948200.0,
+   "code": "012330",
+   "name": "현대모비스",
+   "weight": 25.57,
+   "shares": 636.0,
+   "amount": 247722000.0,
    "over_cap": true
   },
   {
-   "code": "012330",
-   "name": "현대모비스",
-   "weight": 25.04,
-   "shares": 636.0,
-   "amount": 237864000.0,
+   "code": "000270",
+   "name": "기아",
+   "weight": 25.06,
+   "shares": 2443.0,
+   "amount": 242834200.0,
    "over_cap": true
   },
   {
    "code": "005380",
    "name": "현대차",
-   "weight": 24.93,
+   "weight": 24.39,
    "shares": 872.0,
-   "amount": 236748000.0,
+   "amount": 236312000.0,
    "over_cap": false
   },
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 9.52,
+   "weight": 9.53,
    "shares": 101.0,
-   "amount": 90395000.0,
+   "amount": 92314000.0,
    "over_cap": false
   },
   {
    "code": "066570",
    "name": "LG전자",
-   "weight": 5.55,
+   "weight": 5.66,
    "shares": 362.0,
-   "amount": 52743400.0,
+   "amount": 54879200.0,
    "over_cap": false
   },
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 4.87,
+   "weight": 4.76,
    "shares": 263.0,
-   "amount": 46261700.0,
+   "amount": 46156500.0,
    "over_cap": false
   },
   {
    "code": "011070",
    "name": "LG이노텍",
-   "weight": 1.57,
+   "weight": 1.56,
    "shares": 47.0,
-   "amount": 14899000.0,
+   "amount": 15110500.0,
    "over_cap": false
   },
   {
    "code": "307950",
    "name": "현대오토에버",
-   "weight": 0.9,
+   "weight": 0.89,
    "shares": 20.0,
-   "amount": 8510000.0,
+   "amount": 8630000.0,
    "over_cap": false
   },
   {
@@ -76,31 +76,31 @@
    "name": "한온시스템",
    "weight": 0.61,
    "shares": 1658.0,
-   "amount": 5819580.0,
+   "amount": 5877610.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
-   "weight": 0.53,
-   "shares": 5007568.0,
-   "amount": 5007568.0,
+   "weight": 0.52,
+   "shares": 4999353.0,
+   "amount": 4999353.0,
    "over_cap": false
   },
   {
    "code": "204320",
    "name": "HL만도",
-   "weight": 0.45,
+   "weight": 0.44,
    "shares": 107.0,
-   "amount": 4247900.0,
+   "amount": 4253250.0,
    "over_cap": false
   },
   {
    "code": "078600",
    "name": "대주전자재료",
-   "weight": 0.39,
+   "weight": 0.41,
    "shares": 36.0,
-   "amount": 3668400.0,
+   "amount": 3956400.0,
    "over_cap": false
   },
   {
@@ -108,15 +108,15 @@
    "name": "삼현",
    "weight": 0.33,
    "shares": 39.0,
-   "amount": 3174600.0,
+   "amount": 3198000.0,
    "over_cap": false
   },
   {
    "code": "005850",
    "name": "에스엘",
-   "weight": 0.27,
+   "weight": 0.28,
    "shares": 52.0,
-   "amount": 2519400.0,
+   "amount": 2730000.0,
    "over_cap": false
   }
  ],
@@ -124,23 +124,23 @@
   "cap_pct": 25.0,
   "verified": true,
   "count": 2,
-  "total_sell": 120237750,
+  "total_sell": 775096875,
   "items": [
-   {
-    "code": "000270",
-    "name": "기아",
-    "weight": 25.05,
-    "cap_pct": 25.0,
-    "excess_pp": 0.05,
-    "sell_amount": 66798750
-   },
    {
     "code": "012330",
     "name": "현대모비스",
-    "weight": 25.04,
+    "weight": 25.57,
     "cap_pct": 25.0,
-    "excess_pp": 0.04,
-    "sell_amount": 53439000
+    "excess_pp": 0.57,
+    "sell_amount": 701278125
+   },
+   {
+    "code": "000270",
+    "name": "기아",
+    "weight": 25.06,
+    "cap_pct": 25.0,
+    "excess_pp": 0.06,
+    "sell_amount": 73818750
    }
   ]
  },

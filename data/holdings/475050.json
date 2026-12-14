@@ -3,104 +3,112 @@
  "name": "ACE KPOP포커스",
  "manager": "ACE",
  "source": "한국투자 ACE",
- "asof": "2026-12-14",
- "total_weight": 99.98,
+ "asof": "2026-12-15",
+ "total_weight": 99.99,
  "count": 10,
  "holdings": [
   {
-   "code": "041510",
-   "name": "에스엠",
-   "weight": 25.13,
-   "shares": 1087.0,
-   "amount": 96416900.0,
+   "code": "352820",
+   "name": "하이브",
+   "weight": 25.57,
+   "shares": 544.0,
+   "amount": 103958400.0,
    "over_cap": true
   },
   {
-   "code": "352820",
-   "name": "하이브",
-   "weight": 24.95,
-   "shares": 544.0,
-   "amount": 95744000.0,
-   "over_cap": false
+   "code": "041510",
+   "name": "에스엠",
+   "weight": 25.19,
+   "shares": 1087.0,
+   "amount": 102395400.0,
+   "over_cap": true
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 24.77,
+   "weight": 24.46,
    "shares": 2035.0,
-   "amount": 95034500.0,
+   "amount": 99409750.0,
    "over_cap": false
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 20.13,
+   "weight": 19.89,
    "shares": 1623.0,
-   "amount": 77254800.0,
+   "amount": 80825400.0,
    "over_cap": false
   },
   {
    "code": "060570",
    "name": "드림어스컴퍼니",
-   "weight": 0.97,
+   "weight": 0.87,
    "shares": 860.0,
-   "amount": 3766800.0,
-   "over_cap": false
-  },
-  {
-   "code": "037270",
-   "name": "YG PLUS",
-   "weight": 0.82,
-   "shares": 997.0,
-   "amount": 3155505.0,
-   "over_cap": false
-  },
-  {
-   "code": "182360",
-   "name": "큐브엔터",
-   "weight": 0.81,
-   "shares": 452.0,
-   "amount": 3127840.0,
-   "over_cap": false
-  },
-  {
-   "code": "035760",
-   "name": "CJ ENM",
-   "weight": 0.8,
-   "shares": 67.0,
-   "amount": 3095400.0,
-   "over_cap": false
-  },
-  {
-   "code": "376300",
-   "name": "디어유",
-   "weight": 0.8,
-   "shares": 154.0,
-   "amount": 3095400.0,
+   "amount": 3556100.0,
    "over_cap": false
   },
   {
    "code": "473980",
    "name": "노머스",
-   "weight": 0.8,
+   "weight": 0.83,
    "shares": 263.0,
-   "amount": 3084990.0,
+   "amount": 3416370.0,
+   "over_cap": false
+  },
+  {
+   "code": "376300",
+   "name": "디어유",
+   "weight": 0.82,
+   "shares": 154.0,
+   "amount": 3349500.0,
+   "over_cap": false
+  },
+  {
+   "code": "037270",
+   "name": "YG PLUS",
+   "weight": 0.81,
+   "shares": 997.0,
+   "amount": 3324995.0,
+   "over_cap": false
+  },
+  {
+   "code": "182360",
+   "name": "큐브엔터",
+   "weight": 0.79,
+   "shares": 452.0,
+   "amount": 3240840.0,
+   "over_cap": false
+  },
+  {
+   "code": "035760",
+   "name": "CJ ENM",
+   "weight": 0.76,
+   "shares": 67.0,
+   "amount": 3108800.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 155655500,
+  "count": 2,
+  "total_sell": 960495600,
   "items": [
+   {
+    "code": "352820",
+    "name": "하이브",
+    "weight": 25.57,
+    "cap_pct": 25.0,
+    "excess_pp": 0.57,
+    "sell_amount": 720371700
+   },
    {
     "code": "041510",
     "name": "에스엠",
-    "weight": 25.13,
+    "weight": 25.19,
     "cap_pct": 25.0,
-    "excess_pp": 0.13,
-    "sell_amount": 155655500
+    "excess_pp": 0.19,
+    "sell_amount": 240123900
    }
   ]
  },

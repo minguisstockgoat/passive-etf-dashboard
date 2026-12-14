@@ -3,80 +3,88 @@
  "name": "KODEX 배당가치",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-14",
- "total_weight": 100.0,
+ "asof": "2026-12-15",
+ "total_weight": 100.01,
  "count": 150,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 20.37,
+   "weight": 20.24,
    "shares": 2876.0,
-   "amount": 505888400.0,
+   "amount": 504738000.0,
    "over_cap": false
   },
   {
    "code": "000270",
    "name": "기아",
-   "weight": 7.19,
+   "weight": 7.3,
    "shares": 1833.0,
-   "amount": 178534200.0,
+   "amount": 182200200.0,
    "over_cap": false
   },
   {
    "code": "005380",
    "name": "현대차",
-   "weight": 7.08,
+   "weight": 7.04,
    "shares": 648.0,
-   "amount": 175932000.0,
+   "amount": 175608000.0,
    "over_cap": false
   },
   {
    "code": "316140",
    "name": "우리금융지주",
-   "weight": 5.24,
+   "weight": 5.17,
    "shares": 4231.0,
-   "amount": 130103250.0,
+   "amount": 128833950.0,
    "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 4.6,
+   "weight": 4.58,
    "shares": 412.0,
-   "amount": 114124000.0,
+   "amount": 114330000.0,
    "over_cap": false
   },
   {
    "code": "000810",
    "name": "삼성화재",
-   "weight": 4.15,
+   "weight": 3.99,
    "shares": 188.0,
-   "amount": 103024000.0,
+   "amount": 99640000.0,
    "over_cap": false
   },
   {
    "code": "011200",
    "name": "HMM",
-   "weight": 3.84,
+   "weight": 3.73,
    "shares": 4006.0,
-   "amount": 95342800.0,
+   "amount": 92939200.0,
    "over_cap": false
   },
   {
    "code": "009540",
    "name": "HD한국조선해양",
-   "weight": 2.94,
+   "weight": 3.03,
    "shares": 289.0,
-   "amount": 72972500.0,
+   "amount": 75573500.0,
    "over_cap": false
   },
   {
    "code": "003550",
    "name": "LG",
-   "weight": 2.2,
+   "weight": 2.16,
    "shares": 517.0,
-   "amount": 54698600.0,
+   "amount": 53871400.0,
+   "over_cap": false
+  },
+  {
+   "code": "015760",
+   "name": "한국전력",
+   "weight": 2.15,
+   "shares": 1895.0,
+   "amount": 53628500.0,
    "over_cap": false
   },
   {
@@ -84,39 +92,39 @@
    "name": "현대글로비스",
    "weight": 2.06,
    "shares": 240.0,
-   "amount": 51120000.0,
-   "over_cap": false
-  },
-  {
-   "code": "015760",
-   "name": "한국전력",
-   "weight": 2.02,
-   "shares": 1895.0,
-   "amount": 50217500.0,
+   "amount": 51480000.0,
    "over_cap": false
   },
   {
    "code": "278470",
    "name": "에이피알",
-   "weight": 1.82,
+   "weight": 1.87,
    "shares": 154.0,
-   "amount": 45199000.0,
+   "amount": 46662000.0,
    "over_cap": false
   },
   {
    "code": "267250",
    "name": "HD현대",
-   "weight": 1.72,
+   "weight": 1.74,
    "shares": 276.0,
-   "amount": 42614400.0,
+   "amount": 43387200.0,
    "over_cap": false
   },
   {
    "code": "005830",
    "name": "DB손해보험",
-   "weight": 1.71,
+   "weight": 1.66,
    "shares": 261.0,
-   "amount": 42412500.0,
+   "amount": 41472900.0,
+   "over_cap": false
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "weight": 1.53,
+   "shares": 832.0,
+   "amount": 38188800.0,
    "over_cap": false
   },
   {
@@ -124,23 +132,15 @@
    "name": "한국금융지주",
    "weight": 1.52,
    "shares": 262.0,
-   "amount": 37832800.0,
-   "over_cap": false
-  },
-  {
-   "code": "030200",
-   "name": "KT",
-   "weight": 1.52,
-   "shares": 832.0,
-   "amount": 37689600.0,
+   "amount": 37859000.0,
    "over_cap": false
   },
   {
    "code": "016360",
    "name": "삼성증권",
-   "weight": 1.22,
+   "weight": 1.23,
    "shares": 387.0,
-   "amount": 30418200.0,
+   "amount": 30573000.0,
    "over_cap": false
   },
   {
@@ -148,23 +148,23 @@
    "name": "기업은행",
    "weight": 1.19,
    "shares": 1608.0,
-   "amount": 29538960.0,
+   "amount": 29780160.0,
    "over_cap": false
   },
   {
    "code": "047050",
    "name": "포스코인터내셔널",
-   "weight": 1.15,
+   "weight": 1.16,
    "shares": 528.0,
-   "amount": 28617600.0,
+   "amount": 29040000.0,
    "over_cap": false
   },
   {
    "code": "161390",
    "name": "한국타이어앤테크놀로지",
-   "weight": 1.05,
+   "weight": 1.09,
    "shares": 436.0,
-   "amount": 26116400.0,
+   "amount": 27293600.0,
    "over_cap": false
   },
   {
@@ -172,55 +172,55 @@
    "name": "LG유플러스",
    "weight": 1.03,
    "shares": 1671.0,
-   "amount": 25633140.0,
-   "over_cap": false
-  },
-  {
-   "code": "078930",
-   "name": "GS",
-   "weight": 0.96,
-   "shares": 283.0,
-   "amount": 23913500.0,
+   "amount": 25616430.0,
    "over_cap": false
   },
   {
    "code": "443060",
    "name": "HD현대마린솔루션",
-   "weight": 0.96,
+   "weight": 0.98,
    "shares": 123.0,
-   "amount": 23825100.0,
+   "amount": 24341700.0,
+   "over_cap": false
+  },
+  {
+   "code": "078930",
+   "name": "GS",
+   "weight": 0.94,
+   "shares": 283.0,
+   "amount": 23404100.0,
    "over_cap": false
   },
   {
    "code": "175330",
    "name": "JB금융지주",
-   "weight": 0.93,
+   "weight": 0.92,
    "shares": 980.0,
-   "amount": 22981000.0,
+   "amount": 22932000.0,
    "over_cap": false
   },
   {
    "code": "039490",
    "name": "키움증권",
-   "weight": 0.88,
+   "weight": 0.89,
    "shares": 97.0,
-   "amount": 21922000.0,
+   "amount": 22310000.0,
    "over_cap": false
   },
   {
    "code": "138930",
    "name": "BNK금융지주",
-   "weight": 0.85,
+   "weight": 0.87,
    "shares": 1615.0,
-   "amount": 21011150.0,
+   "amount": 21624850.0,
    "over_cap": false
   },
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 0.81,
+   "weight": 0.83,
    "shares": 829.0,
-   "amount": 20020350.0,
+   "amount": 20807900.0,
    "over_cap": false
   },
   {
@@ -228,31 +228,31 @@
    "name": "오리온",
    "weight": 0.68,
    "shares": 143.0,
-   "amount": 16931200.0,
-   "over_cap": false
-  },
-  {
-   "code": "012750",
-   "name": "에스원",
-   "weight": 0.64,
-   "shares": 153.0,
-   "amount": 15850800.0,
+   "amount": 16902600.0,
    "over_cap": false
   },
   {
    "code": "004020",
    "name": "현대제철",
-   "weight": 0.64,
+   "weight": 0.65,
    "shares": 536.0,
-   "amount": 15785200.0,
+   "amount": 16214000.0,
    "over_cap": false
   },
   {
    "code": "241560",
    "name": "두산밥캣",
-   "weight": 0.62,
+   "weight": 0.64,
    "shares": 333.0,
-   "amount": 15451200.0,
+   "amount": 16000650.0,
+   "over_cap": false
+  },
+  {
+   "code": "012750",
+   "name": "에스원",
+   "weight": 0.56,
+   "shares": 136.0,
+   "amount": 13967200.0,
    "over_cap": false
   },
   {
@@ -260,7 +260,23 @@
    "name": "iM금융지주",
    "weight": 0.53,
    "shares": 849.0,
-   "amount": 13159500.0,
+   "amount": 13125540.0,
+   "over_cap": false
+  },
+  {
+   "code": "002380",
+   "name": "KCC",
+   "weight": 0.48,
+   "shares": 26.0,
+   "amount": 11921000.0,
+   "over_cap": false
+  },
+  {
+   "code": "001040",
+   "name": "CJ",
+   "weight": 0.47,
+   "shares": 86.0,
+   "amount": 11653000.0,
    "over_cap": false
   },
   {
@@ -268,23 +284,7 @@
    "name": "현대엘리베이터",
    "weight": 0.47,
    "shares": 161.0,
-   "amount": 11753000.0,
-   "over_cap": false
-  },
-  {
-   "code": "001040",
-   "name": "CJ",
-   "weight": 0.46,
-   "shares": 86.0,
-   "amount": 11481000.0,
-   "over_cap": false
-  },
-  {
-   "code": "002380",
-   "name": "KCC",
-   "weight": 0.46,
-   "shares": 26.0,
-   "amount": 11453000.0,
+   "amount": 11624200.0,
    "over_cap": false
   },
   {
@@ -292,15 +292,15 @@
    "name": "강원랜드",
    "weight": 0.45,
    "shares": 809.0,
-   "amount": 11164200.0,
+   "amount": 11277460.0,
    "over_cap": false
   },
   {
    "code": "003690",
    "name": "코리안리",
-   "weight": 0.43,
+   "weight": 0.42,
    "shares": 857.0,
-   "amount": 10703930.0,
+   "amount": 10378270.0,
    "over_cap": false
   },
   {
@@ -308,7 +308,7 @@
    "name": "CJ제일제당",
    "weight": 0.39,
    "shares": 51.0,
-   "amount": 9608400.0,
+   "amount": 9644100.0,
    "over_cap": false
   },
   {
@@ -316,7 +316,7 @@
    "name": "영원무역",
    "weight": 0.38,
    "shares": 133.0,
-   "amount": 9509500.0,
+   "amount": 9469600.0,
    "over_cap": false
   },
   {
@@ -324,7 +324,7 @@
    "name": "한국가스공사",
    "weight": 0.38,
    "shares": 258.0,
-   "amount": 9468600.0,
+   "amount": 9442800.0,
    "over_cap": false
   },
   {
@@ -332,15 +332,7 @@
    "name": "이마트",
    "weight": 0.37,
    "shares": 124.0,
-   "amount": 9089200.0,
-   "over_cap": false
-  },
-  {
-   "code": "028670",
-   "name": "팬오션",
-   "weight": 0.34,
-   "shares": 1529.0,
-   "amount": 8348340.0,
+   "amount": 9238000.0,
    "over_cap": false
   },
   {
@@ -348,7 +340,15 @@
    "name": "제일기획",
    "weight": 0.34,
    "shares": 440.0,
-   "amount": 8346800.0,
+   "amount": 8531600.0,
+   "over_cap": false
+  },
+  {
+   "code": "028670",
+   "name": "팬오션",
+   "weight": 0.33,
+   "shares": 1529.0,
+   "amount": 8164860.0,
    "over_cap": false
   },
   {
@@ -356,15 +356,15 @@
    "name": "HL만도",
    "weight": 0.32,
    "shares": 201.0,
-   "amount": 7979700.0,
+   "amount": 7989750.0,
    "over_cap": false
   },
   {
    "code": "282330",
    "name": "BGF리테일",
-   "weight": 0.3,
+   "weight": 0.31,
    "shares": 55.0,
-   "amount": 7546000.0,
+   "amount": 7667000.0,
    "over_cap": false
   },
   {
@@ -372,7 +372,7 @@
    "name": "한국앤컴퍼니",
    "weight": 0.28,
    "shares": 322.0,
-   "amount": 6987400.0,
+   "amount": 6923000.0,
    "over_cap": false
   },
   {
@@ -380,7 +380,7 @@
    "name": "미스토홀딩스",
    "weight": 0.26,
    "shares": 194.0,
-   "amount": 6557200.0,
+   "amount": 6421400.0,
    "over_cap": false
   },
   {
@@ -388,15 +388,7 @@
    "name": "삼성카드",
    "weight": 0.25,
    "shares": 150.0,
-   "amount": 6277500.0,
-   "over_cap": false
-  },
-  {
-   "code": "001120",
-   "name": "LX인터내셔널",
-   "weight": 0.24,
-   "shares": 169.0,
-   "amount": 5923450.0,
+   "amount": 6345000.0,
    "over_cap": false
   },
   {
@@ -404,7 +396,23 @@
    "name": "효성",
    "weight": 0.24,
    "shares": 41.0,
-   "amount": 5891700.0,
+   "amount": 5965500.0,
+   "over_cap": false
+  },
+  {
+   "code": "001120",
+   "name": "LX인터내셔널",
+   "weight": 0.24,
+   "shares": 169.0,
+   "amount": 5957250.0,
+   "over_cap": false
+  },
+  {
+   "code": "383220",
+   "name": "F&F",
+   "weight": 0.23,
+   "shares": 88.0,
+   "amount": 5772800.0,
    "over_cap": false
   },
   {
@@ -412,23 +420,15 @@
    "name": "IPARK현대산업개발",
    "weight": 0.23,
    "shares": 229.0,
-   "amount": 5725000.0,
+   "amount": 5736450.0,
    "over_cap": false
   },
   {
-   "code": "383220",
-   "name": "F&F",
+   "code": "007340",
+   "name": "DN오토모티브",
    "weight": 0.22,
-   "shares": 88.0,
-   "amount": 5535200.0,
-   "over_cap": false
-  },
-  {
-   "code": "004990",
-   "name": "롯데지주",
-   "weight": 0.22,
-   "shares": 200.0,
-   "amount": 5410000.0,
+   "shares": 125.0,
+   "amount": 5575000.0,
    "over_cap": false
   },
   {
@@ -436,7 +436,15 @@
    "name": "롯데쇼핑",
    "weight": 0.22,
    "shares": 68.0,
-   "amount": 5392400.0,
+   "amount": 5467200.0,
+   "over_cap": false
+  },
+  {
+   "code": "004990",
+   "name": "롯데지주",
+   "weight": 0.22,
+   "shares": 200.0,
+   "amount": 5430000.0,
    "over_cap": false
   },
   {
@@ -444,23 +452,31 @@
    "name": "영원무역홀딩스",
    "weight": 0.21,
    "shares": 31.0,
-   "amount": 5226600.0,
+   "amount": 5319600.0,
    "over_cap": false
   },
   {
-   "code": "007340",
-   "name": "DN오토모티브",
+   "code": "051600",
+   "name": "한전KPS",
    "weight": 0.21,
-   "shares": 125.0,
-   "amount": 5187500.0,
+   "shares": 140.0,
+   "amount": 5159000.0,
+   "over_cap": false
+  },
+  {
+   "code": "005850",
+   "name": "에스엘",
+   "weight": 0.21,
+   "shares": 98.0,
+   "amount": 5145000.0,
    "over_cap": false
   },
   {
    "code": "011210",
    "name": "현대위아",
-   "weight": 0.2,
+   "weight": 0.21,
    "shares": 99.0,
-   "amount": 5019300.0,
+   "amount": 5128200.0,
    "over_cap": false
   },
   {
@@ -468,7 +484,15 @@
    "name": "CJ대한통운",
    "weight": 0.2,
    "shares": 69.0,
-   "amount": 5009400.0,
+   "amount": 5106000.0,
+   "over_cap": false
+  },
+  {
+   "code": "096530",
+   "name": "씨젠",
+   "weight": 0.2,
+   "shares": 193.0,
+   "amount": 5046950.0,
    "over_cap": false
   },
   {
@@ -480,19 +504,11 @@
    "over_cap": false
   },
   {
-   "code": "051600",
-   "name": "한전KPS",
-   "weight": 0.2,
-   "shares": 140.0,
-   "amount": 4949000.0,
-   "over_cap": false
-  },
-  {
-   "code": "096530",
-   "name": "씨젠",
-   "weight": 0.2,
-   "shares": 193.0,
-   "amount": 4853950.0,
+   "code": "120110",
+   "name": "코오롱인더",
+   "weight": 0.19,
+   "shares": 129.0,
+   "amount": 4818150.0,
    "over_cap": false
   },
   {
@@ -500,15 +516,7 @@
    "name": "다우기술",
    "weight": 0.19,
    "shares": 139.0,
-   "amount": 4767700.0,
-   "over_cap": false
-  },
-  {
-   "code": "005850",
-   "name": "에스엘",
-   "weight": 0.19,
-   "shares": 98.0,
-   "amount": 4748100.0,
+   "amount": 4795500.0,
    "over_cap": false
   },
   {
@@ -516,15 +524,23 @@
    "name": "GS리테일",
    "weight": 0.19,
    "shares": 215.0,
-   "amount": 4665500.0,
+   "amount": 4794500.0,
    "over_cap": false
   },
   {
-   "code": "120110",
-   "name": "코오롱인더",
-   "weight": 0.19,
-   "shares": 129.0,
-   "amount": 4650450.0,
+   "code": "214150",
+   "name": "클래시스",
+   "weight": 0.18,
+   "shares": 167.0,
+   "amount": 4442200.0,
+   "over_cap": false
+  },
+  {
+   "code": "298020",
+   "name": "효성티앤씨",
+   "weight": 0.17,
+   "shares": 15.0,
+   "amount": 4215000.0,
    "over_cap": false
   },
   {
@@ -532,15 +548,7 @@
    "name": "대신증권",
    "weight": 0.16,
    "shares": 175.0,
-   "amount": 4033750.0,
-   "over_cap": false
-  },
-  {
-   "code": "298020",
-   "name": "효성티앤씨",
-   "weight": 0.16,
-   "shares": 15.0,
-   "amount": 3922500.0,
+   "amount": 3893750.0,
    "over_cap": false
   },
   {
@@ -548,23 +556,15 @@
    "name": "하림지주",
    "weight": 0.15,
    "shares": 302.0,
-   "amount": 3838420.0,
-   "over_cap": false
-  },
-  {
-   "code": "214150",
-   "name": "클래시스",
-   "weight": 0.15,
-   "shares": 167.0,
-   "amount": 3674000.0,
+   "amount": 3856540.0,
    "over_cap": false
   },
   {
    "code": "030190",
    "name": "NICE평가정보",
-   "weight": 0.14,
+   "weight": 0.15,
    "shares": 204.0,
-   "amount": 3576120.0,
+   "amount": 3700560.0,
    "over_cap": false
   },
   {
@@ -572,31 +572,23 @@
    "name": "신영증권",
    "weight": 0.14,
    "shares": 26.0,
-   "amount": 3419000.0,
-   "over_cap": false
-  },
-  {
-   "code": "000080",
-   "name": "하이트진로",
-   "weight": 0.13,
-   "shares": 201.0,
-   "amount": 3340620.0,
+   "amount": 3421600.0,
    "over_cap": false
   },
   {
    "code": "001740",
    "name": "SK네트웍스",
-   "weight": 0.13,
+   "weight": 0.14,
    "shares": 579.0,
-   "amount": 3317670.0,
+   "amount": 3404520.0,
    "over_cap": false
   },
   {
-   "code": "031210",
-   "name": "서울보증보험",
-   "weight": 0.13,
-   "shares": 90.0,
-   "amount": 3312000.0,
+   "code": "000080",
+   "name": "하이트진로",
+   "weight": 0.14,
+   "shares": 201.0,
+   "amount": 3398910.0,
    "over_cap": false
   },
   {
@@ -608,19 +600,27 @@
    "over_cap": false
   },
   {
+   "code": "031210",
+   "name": "서울보증보험",
+   "weight": 0.13,
+   "shares": 90.0,
+   "amount": 3280500.0,
+   "over_cap": false
+  },
+  {
    "code": "001800",
    "name": "오리온홀딩스",
    "weight": 0.13,
    "shares": 124.0,
-   "amount": 3174400.0,
+   "amount": 3186800.0,
    "over_cap": false
   },
   {
    "code": "214320",
    "name": "이노션",
-   "weight": 0.12,
+   "weight": 0.13,
    "shares": 180.0,
-   "amount": 3103200.0,
+   "amount": 3123000.0,
    "over_cap": false
   },
   {
@@ -628,7 +628,7 @@
    "name": "현대지에프홀딩스",
    "weight": 0.12,
    "shares": 247.0,
-   "amount": 3057860.0,
+   "amount": 3013400.0,
    "over_cap": false
   },
   {
@@ -640,11 +640,11 @@
    "over_cap": false
   },
   {
-   "code": "018670",
-   "name": "SK가스",
+   "code": "006120",
+   "name": "SK디스커버리",
    "weight": 0.12,
-   "shares": 14.0,
-   "amount": 2933000.0,
+   "shares": 47.0,
+   "amount": 2984500.0,
    "over_cap": false
   },
   {
@@ -652,7 +652,15 @@
    "name": "롯데정밀화학",
    "weight": 0.12,
    "shares": 92.0,
-   "amount": 2856600.0,
+   "amount": 2953200.0,
+   "over_cap": false
+  },
+  {
+   "code": "018670",
+   "name": "SK가스",
+   "weight": 0.12,
+   "shares": 14.0,
+   "amount": 2919000.0,
    "over_cap": false
   },
   {
@@ -660,15 +668,7 @@
    "name": "오뚜기",
    "weight": 0.11,
    "shares": 9.0,
-   "amount": 2754000.0,
-   "over_cap": false
-  },
-  {
-   "code": "006120",
-   "name": "SK디스커버리",
-   "weight": 0.11,
-   "shares": 47.0,
-   "amount": 2716600.0,
+   "amount": 2808000.0,
    "over_cap": false
   },
   {
@@ -676,7 +676,7 @@
    "name": "SK케미칼",
    "weight": 0.11,
    "shares": 61.0,
-   "amount": 2650450.0,
+   "amount": 2802950.0,
    "over_cap": false
   },
   {
@@ -684,15 +684,7 @@
    "name": "비에이치",
    "weight": 0.1,
    "shares": 162.0,
-   "amount": 2604960.0,
-   "over_cap": false
-  },
-  {
-   "code": "005300",
-   "name": "롯데칠성",
-   "weight": 0.1,
-   "shares": 24.0,
-   "amount": 2546400.0,
+   "amount": 2617920.0,
    "over_cap": false
   },
   {
@@ -700,7 +692,15 @@
    "name": "빙그레",
    "weight": 0.1,
    "shares": 31.0,
-   "amount": 2532700.0,
+   "amount": 2604000.0,
+   "over_cap": false
+  },
+  {
+   "code": "005300",
+   "name": "롯데칠성",
+   "weight": 0.1,
+   "shares": 24.0,
+   "amount": 2575200.0,
    "over_cap": false
   },
   {
@@ -708,7 +708,7 @@
    "name": "제룡전기",
    "weight": 0.1,
    "shares": 64.0,
-   "amount": 2435200.0,
+   "amount": 2496000.0,
    "over_cap": false
   },
   {
@@ -716,7 +716,7 @@
    "name": "SFA",
    "weight": 0.09,
    "shares": 82.0,
-   "amount": 2312400.0,
+   "amount": 2320600.0,
    "over_cap": false
   },
   {
@@ -724,15 +724,15 @@
    "name": "세방전지",
    "weight": 0.09,
    "shares": 48.0,
-   "amount": 2246400.0,
+   "amount": 2292000.0,
    "over_cap": false
   },
   {
-   "code": "300720",
-   "name": "한일시멘트",
+   "code": "025540",
+   "name": "한국단자",
    "weight": 0.09,
-   "shares": 138.0,
-   "amount": 2205240.0,
+   "shares": 40.0,
+   "amount": 2276000.0,
    "over_cap": false
   },
   {
@@ -740,7 +740,23 @@
    "name": "동아제약",
    "weight": 0.09,
    "shares": 21.0,
-   "amount": 2173500.0,
+   "amount": 2253300.0,
+   "over_cap": false
+  },
+  {
+   "code": "300720",
+   "name": "한일시멘트",
+   "weight": 0.09,
+   "shares": 138.0,
+   "amount": 2219040.0,
+   "over_cap": false
+  },
+  {
+   "code": "006040",
+   "name": "동원산업",
+   "weight": 0.09,
+   "shares": 60.0,
+   "amount": 2217000.0,
    "over_cap": false
   },
   {
@@ -748,31 +764,23 @@
    "name": "SNT다이내믹스",
    "weight": 0.09,
    "shares": 69.0,
-   "amount": 2159700.0,
-   "over_cap": false
-  },
-  {
-   "code": "280360",
-   "name": "롯데웰푸드",
-   "weight": 0.09,
-   "shares": 14.0,
-   "amount": 2112600.0,
+   "amount": 2132100.0,
    "over_cap": false
   },
   {
    "code": "001680",
    "name": "대상",
-   "weight": 0.08,
+   "weight": 0.09,
    "shares": 126.0,
-   "amount": 2090340.0,
+   "amount": 2126880.0,
    "over_cap": false
   },
   {
-   "code": "006040",
-   "name": "동원산업",
+   "code": "280360",
+   "name": "롯데웰푸드",
    "weight": 0.08,
-   "shares": 60.0,
-   "amount": 2049000.0,
+   "shares": 14.0,
+   "amount": 2098600.0,
    "over_cap": false
   },
   {
@@ -780,31 +788,7 @@
    "name": "LX홀딩스",
    "weight": 0.08,
    "shares": 268.0,
-   "amount": 2047520.0,
-   "over_cap": false
-  },
-  {
-   "code": "025540",
-   "name": "한국단자",
-   "weight": 0.08,
-   "shares": 40.0,
-   "amount": 2008000.0,
-   "over_cap": false
-  },
-  {
-   "code": "460860",
-   "name": "동국제강",
-   "weight": 0.08,
-   "shares": 209.0,
-   "amount": 1979230.0,
-   "over_cap": false
-  },
-  {
-   "code": "003470",
-   "name": "유안타증권",
-   "weight": 0.08,
-   "shares": 482.0,
-   "amount": 1973790.0,
+   "amount": 2071640.0,
    "over_cap": false
   },
   {
@@ -812,15 +796,23 @@
    "name": "하나투어",
    "weight": 0.08,
    "shares": 64.0,
-   "amount": 1971200.0,
+   "amount": 2028800.0,
    "over_cap": false
   },
   {
-   "code": "064960",
-   "name": "SNT모티브",
+   "code": "460860",
+   "name": "동국제강",
    "weight": 0.08,
-   "shares": 73.0,
-   "amount": 1941800.0,
+   "shares": 209.0,
+   "amount": 1995950.0,
+   "over_cap": false
+  },
+  {
+   "code": "003470",
+   "name": "유안타증권",
+   "weight": 0.08,
+   "shares": 482.0,
+   "amount": 1985840.0,
    "over_cap": false
   },
   {
@@ -828,7 +820,15 @@
    "name": "JW중외제약",
    "weight": 0.08,
    "shares": 80.0,
-   "amount": 1916000.0,
+   "amount": 1980000.0,
+   "over_cap": false
+  },
+  {
+   "code": "064960",
+   "name": "SNT모티브",
+   "weight": 0.08,
+   "shares": 73.0,
+   "amount": 1952750.0,
    "over_cap": false
   },
   {
@@ -836,23 +836,15 @@
    "name": "현대그린푸드",
    "weight": 0.08,
    "shares": 92.0,
-   "amount": 1895200.0,
-   "over_cap": false
-  },
-  {
-   "code": "004690",
-   "name": "삼천리",
-   "weight": 0.07,
-   "shares": 12.0,
-   "amount": 1812000.0,
+   "amount": 1913600.0,
    "over_cap": false
   },
   {
    "code": "006650",
    "name": "대한유화",
-   "weight": 0.07,
+   "weight": 0.08,
    "shares": 21.0,
-   "amount": 1776600.0,
+   "amount": 1873200.0,
    "over_cap": false
   },
   {
@@ -860,7 +852,15 @@
    "name": "SOOP",
    "weight": 0.07,
    "shares": 50.0,
-   "amount": 1755000.0,
+   "amount": 1825000.0,
+   "over_cap": false
+  },
+  {
+   "code": "004690",
+   "name": "삼천리",
+   "weight": 0.07,
+   "shares": 12.0,
+   "amount": 1816800.0,
    "over_cap": false
   },
   {
@@ -868,15 +868,7 @@
    "name": "한국쉘석유",
    "weight": 0.07,
    "shares": 4.0,
-   "amount": 1716000.0,
-   "over_cap": false
-  },
-  {
-   "code": "215200",
-   "name": "메가스터디교육",
-   "weight": 0.07,
-   "shares": 39.0,
-   "amount": 1632150.0,
+   "amount": 1740000.0,
    "over_cap": false
   },
   {
@@ -884,7 +876,15 @@
    "name": "티앤엘",
    "weight": 0.07,
    "shares": 56.0,
-   "amount": 1629600.0,
+   "amount": 1688400.0,
+   "over_cap": false
+  },
+  {
+   "code": "215200",
+   "name": "메가스터디교육",
+   "weight": 0.07,
+   "shares": 39.0,
+   "amount": 1659450.0,
    "over_cap": false
   },
   {
@@ -892,23 +892,15 @@
    "name": "풍산홀딩스",
    "weight": 0.07,
    "shares": 45.0,
-   "amount": 1629000.0,
+   "amount": 1633500.0,
    "over_cap": false
   },
   {
    "code": "001500",
    "name": "현대차증권",
-   "weight": 0.07,
+   "weight": 0.06,
    "shares": 215.0,
-   "amount": 1623250.0,
-   "over_cap": false
-  },
-  {
-   "code": "093050",
-   "name": "LF",
-   "weight": 0.07,
-   "shares": 64.0,
-   "amount": 1616000.0,
+   "amount": 1595300.0,
    "over_cap": false
   },
   {
@@ -916,7 +908,7 @@
    "name": "다우데이타",
    "weight": 0.06,
    "shares": 81.0,
-   "amount": 1543860.0,
+   "amount": 1559250.0,
    "over_cap": false
   },
   {
@@ -924,7 +916,15 @@
    "name": "성우하이텍",
    "weight": 0.06,
    "shares": 282.0,
-   "amount": 1525620.0,
+   "amount": 1548180.0,
+   "over_cap": false
+  },
+  {
+   "code": "093050",
+   "name": "LF",
+   "weight": 0.06,
+   "shares": 64.0,
+   "amount": 1545600.0,
    "over_cap": false
   },
   {
@@ -932,15 +932,7 @@
    "name": "KG스틸",
    "weight": 0.06,
    "shares": 336.0,
-   "amount": 1468320.0,
-   "over_cap": false
-  },
-  {
-   "code": "069080",
-   "name": "웹젠",
-   "weight": 0.06,
-   "shares": 115.0,
-   "amount": 1455900.0,
+   "amount": 1466640.0,
    "over_cap": false
   },
   {
@@ -948,55 +940,15 @@
    "name": "TKG휴켐스",
    "weight": 0.06,
    "shares": 132.0,
-   "amount": 1409760.0,
+   "amount": 1430880.0,
    "over_cap": false
   },
   {
-   "code": "008060",
-   "name": "대덕",
+   "code": "069080",
+   "name": "웹젠",
    "weight": 0.06,
-   "shares": 103.0,
-   "amount": 1370930.0,
-   "over_cap": false
-  },
-  {
-   "code": "000070",
-   "name": "삼양홀딩스",
-   "weight": 0.06,
-   "shares": 23.0,
-   "amount": 1370800.0,
-   "over_cap": false
-  },
-  {
-   "code": "005250",
-   "name": "녹십자홀딩스",
-   "weight": 0.05,
-   "shares": 136.0,
-   "amount": 1361360.0,
-   "over_cap": false
-  },
-  {
-   "code": "034310",
-   "name": "NICE",
-   "weight": 0.05,
-   "shares": 107.0,
-   "amount": 1346060.0,
-   "over_cap": false
-  },
-  {
-   "code": "114090",
-   "name": "GKL",
-   "weight": 0.05,
-   "shares": 195.0,
-   "amount": 1339650.0,
-   "over_cap": false
-  },
-  {
-   "code": "020000",
-   "name": "한섬",
-   "weight": 0.05,
-   "shares": 74.0,
-   "amount": 1339400.0,
+   "shares": 115.0,
+   "amount": 1424850.0,
    "over_cap": false
   },
   {
@@ -1004,7 +956,47 @@
    "name": "SNT에너지",
    "weight": 0.05,
    "shares": 53.0,
-   "amount": 1327650.0,
+   "amount": 1367400.0,
+   "over_cap": false
+  },
+  {
+   "code": "000070",
+   "name": "삼양홀딩스",
+   "weight": 0.05,
+   "shares": 23.0,
+   "amount": 1366200.0,
+   "over_cap": false
+  },
+  {
+   "code": "005250",
+   "name": "녹십자홀딩스",
+   "weight": 0.05,
+   "shares": 136.0,
+   "amount": 1362720.0,
+   "over_cap": false
+  },
+  {
+   "code": "114090",
+   "name": "GKL",
+   "weight": 0.05,
+   "shares": 195.0,
+   "amount": 1353300.0,
+   "over_cap": false
+  },
+  {
+   "code": "008060",
+   "name": "대덕",
+   "weight": 0.05,
+   "shares": 103.0,
+   "amount": 1345180.0,
+   "over_cap": false
+  },
+  {
+   "code": "020000",
+   "name": "한섬",
+   "weight": 0.05,
+   "shares": 74.0,
+   "amount": 1325340.0,
    "over_cap": false
   },
   {
@@ -1012,15 +1004,15 @@
    "name": "E1",
    "weight": 0.05,
    "shares": 17.0,
-   "amount": 1303900.0,
+   "amount": 1310700.0,
    "over_cap": false
   },
   {
-   "code": "192400",
-   "name": "쿠쿠홀딩스",
+   "code": "034310",
+   "name": "NICE",
    "weight": 0.05,
-   "shares": 46.0,
-   "amount": 1223600.0,
+   "shares": 107.0,
+   "amount": 1289350.0,
    "over_cap": false
   },
   {
@@ -1028,15 +1020,15 @@
    "name": "PI첨단소재",
    "weight": 0.05,
    "shares": 86.0,
-   "amount": 1197980.0,
+   "amount": 1263340.0,
    "over_cap": false
   },
   {
-   "code": "005090",
-   "name": "SGC에너지",
+   "code": "192400",
+   "name": "쿠쿠홀딩스",
    "weight": 0.05,
-   "shares": 37.0,
-   "amount": 1171050.0,
+   "shares": 46.0,
+   "amount": 1225900.0,
    "over_cap": false
   },
   {
@@ -1044,15 +1036,15 @@
    "name": "아이에스동서",
    "weight": 0.05,
    "shares": 83.0,
-   "amount": 1156190.0,
+   "amount": 1145400.0,
    "over_cap": false
   },
   {
-   "code": "003300",
-   "name": "한일홀딩스",
-   "weight": 0.04,
-   "shares": 62.0,
-   "amount": 1098640.0,
+   "code": "005090",
+   "name": "SGC에너지",
+   "weight": 0.05,
+   "shares": 37.0,
+   "amount": 1135900.0,
    "over_cap": false
   },
   {
@@ -1060,15 +1052,15 @@
    "name": "넥센타이어",
    "weight": 0.04,
    "shares": 202.0,
-   "amount": 1062520.0,
+   "amount": 1084740.0,
    "over_cap": false
   },
   {
-   "code": "071320",
-   "name": "지역난방공사",
+   "code": "003300",
+   "name": "한일홀딩스",
    "weight": 0.04,
-   "shares": 15.0,
-   "amount": 982500.0,
+   "shares": 62.0,
+   "amount": 1075080.0,
    "over_cap": false
   },
   {
@@ -1076,15 +1068,15 @@
    "name": "전진건설로봇",
    "weight": 0.04,
    "shares": 25.0,
-   "amount": 966250.0,
+   "amount": 1013750.0,
    "over_cap": false
   },
   {
-   "code": "036530",
-   "name": "SNT홀딩스",
+   "code": "071320",
+   "name": "지역난방공사",
    "weight": 0.04,
-   "shares": 24.0,
-   "amount": 963600.0,
+   "shares": 15.0,
+   "amount": 994500.0,
    "over_cap": false
   },
   {
@@ -1092,7 +1084,15 @@
    "name": "명인제약",
    "weight": 0.04,
    "shares": 22.0,
-   "amount": 931700.0,
+   "amount": 948200.0,
+   "over_cap": false
+  },
+  {
+   "code": "036530",
+   "name": "SNT홀딩스",
+   "weight": 0.04,
+   "shares": 24.0,
+   "amount": 948000.0,
    "over_cap": false
   },
   {
@@ -1100,15 +1100,15 @@
    "name": "농심홀딩스",
    "weight": 0.04,
    "shares": 10.0,
-   "amount": 923000.0,
+   "amount": 930000.0,
    "over_cap": false
   },
   {
-   "code": "002030",
-   "name": "아세아",
+   "code": "002240",
+   "name": "고려제강",
    "weight": 0.04,
-   "shares": 5.0,
-   "amount": 889500.0,
+   "shares": 56.0,
+   "amount": 896560.0,
    "over_cap": false
   },
   {
@@ -1116,23 +1116,15 @@
    "name": "쿠쿠홈시스",
    "weight": 0.04,
    "shares": 39.0,
-   "amount": 887250.0,
+   "amount": 875550.0,
    "over_cap": false
   },
   {
-   "code": "002240",
-   "name": "고려제강",
-   "weight": 0.03,
-   "shares": 56.0,
-   "amount": 860160.0,
-   "over_cap": false
-  },
-  {
-   "code": "001270",
-   "name": "부국증권",
-   "weight": 0.03,
-   "shares": 17.0,
-   "amount": 831300.0,
+   "code": "002030",
+   "name": "아세아",
+   "weight": 0.04,
+   "shares": 5.0,
+   "amount": 875500.0,
    "over_cap": false
   },
   {
@@ -1140,15 +1132,15 @@
    "name": "삼양사",
    "weight": 0.03,
    "shares": 19.0,
-   "amount": 812250.0,
+   "amount": 826500.0,
    "over_cap": false
   },
   {
-   "code": "058650",
-   "name": "세아홀딩스",
+   "code": "001270",
+   "name": "부국증권",
    "weight": 0.03,
-   "shares": 6.0,
-   "amount": 789600.0,
+   "shares": 17.0,
+   "amount": 821100.0,
    "over_cap": false
   },
   {
@@ -1156,15 +1148,15 @@
    "name": "교보증권",
    "weight": 0.03,
    "shares": 102.0,
-   "amount": 781320.0,
+   "amount": 780300.0,
    "over_cap": false
   },
   {
-   "code": "001940",
-   "name": "KISCO홀딩스",
+   "code": "058650",
+   "name": "세아홀딩스",
    "weight": 0.03,
-   "shares": 27.0,
-   "amount": 758700.0,
+   "shares": 6.0,
+   "amount": 774600.0,
    "over_cap": false
   },
   {
@@ -1172,7 +1164,15 @@
    "name": "바이오노트",
    "weight": 0.03,
    "shares": 172.0,
-   "amount": 740460.0,
+   "amount": 751640.0,
+   "over_cap": false
+  },
+  {
+   "code": "001940",
+   "name": "KISCO홀딩스",
+   "weight": 0.03,
+   "shares": 27.0,
+   "amount": 735750.0,
    "over_cap": false
   },
   {
@@ -1180,7 +1180,7 @@
    "name": "한국기업평가",
    "weight": 0.03,
    "shares": 7.0,
-   "amount": 693000.0,
+   "amount": 687400.0,
    "over_cap": false
   },
   {
@@ -1188,7 +1188,7 @@
    "name": "미원에스씨",
    "weight": 0.03,
    "shares": 5.0,
-   "amount": 654500.0,
+   "amount": 663500.0,
    "over_cap": false
   },
   {
@@ -1196,7 +1196,7 @@
    "name": "동원시스템즈",
    "weight": 0.03,
    "shares": 30.0,
-   "amount": 642000.0,
+   "amount": 657000.0,
    "over_cap": false
   },
   {
@@ -1204,7 +1204,7 @@
    "name": "서희건설",
    "weight": 0.02,
    "shares": 315.0,
-   "amount": 571725.0,
+   "amount": 570150.0,
    "over_cap": false
   }
  ],

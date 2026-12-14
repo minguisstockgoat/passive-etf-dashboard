@@ -3,115 +3,100 @@
  "name": "TIGER 은행고배당플러스TOP10",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
-   "code": "316140",
-   "name": "우리금융지주",
-   "weight": 15.03,
-   "shares": 5450.0,
-   "amount": 167587500.0,
-   "over_cap": true
+   "code": "055550",
+   "name": "신한지주",
+   "weight": 14.97,
+   "shares": 1941.0,
+   "amount": 167896500.0,
+   "over_cap": false
   },
   {
    "code": "105560",
    "name": "KB금융",
-   "weight": 14.94,
-   "shares": 1162.0,
-   "amount": 166630800.0,
+   "weight": 14.93,
+   "shares": 1160.0,
+   "amount": 167388000.0,
    "over_cap": false
   },
   {
    "code": "024110",
    "name": "기업은행",
-   "weight": 14.9,
-   "shares": 9043.0,
-   "amount": 166119910.0,
+   "weight": 14.91,
+   "shares": 9026.0,
+   "amount": 167161520.0,
    "over_cap": false
   },
   {
-   "code": "055550",
-   "name": "신한지주",
-   "weight": 14.74,
-   "shares": 1927.0,
-   "amount": 164373100.0,
+   "code": "316140",
+   "name": "우리금융지주",
+   "weight": 14.77,
+   "shares": 5441.0,
+   "amount": 165678450.0,
    "over_cap": false
   },
   {
    "code": "086790",
    "name": "하나금융지주",
-   "weight": 14.5,
-   "shares": 1418.0,
-   "amount": 161652000.0,
+   "weight": 14.45,
+   "shares": 1415.0,
+   "amount": 162017500.0,
    "over_cap": false
   },
   {
    "code": "175330",
    "name": "JB금융지주",
-   "weight": 6.64,
-   "shares": 3159.0,
-   "amount": 74078550.0,
+   "weight": 6.58,
+   "shares": 3153.0,
+   "amount": 73780200.0,
    "over_cap": false
   },
   {
    "code": "138930",
    "name": "BNK금융지주",
-   "weight": 5.98,
-   "shares": 5125.0,
-   "amount": 66676250.0,
+   "weight": 6.11,
+   "shares": 5115.0,
+   "amount": 68489850.0,
    "over_cap": false
   },
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 5.15,
-   "shares": 2377.0,
-   "amount": 57404550.0,
+   "weight": 5.31,
+   "shares": 2373.0,
+   "amount": 59562300.0,
    "over_cap": false
   },
   {
    "code": "005830",
    "name": "DB손해보험",
-   "weight": 5.1,
+   "weight": 4.96,
    "shares": 350.0,
-   "amount": 56875000.0,
+   "amount": 55615000.0,
    "over_cap": false
   },
   {
    "code": "139130",
    "name": "iM금융지주",
-   "weight": 2.68,
-   "shares": 1927.0,
-   "amount": 29868500.0,
+   "weight": 2.65,
+   "shares": 1924.0,
+   "amount": 29745040.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 0.34,
-   "shares": 3821879.0,
-   "amount": 3821879.0,
+   "weight": 0.36,
+   "shares": 4091984.0,
+   "amount": 4091984.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 15.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 215328000,
-  "items": [
-   {
-    "code": "316140",
-    "name": "우리금융지주",
-    "weight": 15.03,
-    "cap_pct": 15.0,
-    "excess_pp": 0.03,
-    "sell_amount": 215328000
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.15,
   "index_exception": false,

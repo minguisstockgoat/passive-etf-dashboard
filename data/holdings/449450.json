@@ -3,38 +3,38 @@
  "name": "PLUS K방산",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-14",
- "total_weight": 100.25,
- "count": 12,
+ "asof": "2026-12-15",
+ "total_weight": 100.07,
+ "count": 11,
  "holdings": [
-  {
-   "code": "012450",
-   "name": "한화에어로스페이스",
-   "weight": 20.008,
-   "shares": 196.0,
-   "amount": 0.0,
-   "over_cap": true
-  },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 19.7491,
-   "shares": 2687.0,
+   "weight": 19.823,
+   "shares": 2685.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "weight": 19.6123,
+   "shares": 196.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 17.3034,
-   "shares": 1169.0,
+   "weight": 16.9807,
+   "shares": 1167.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 13.4959,
+   "weight": 13.4587,
    "shares": 223.0,
    "amount": 0.0,
    "over_cap": false
@@ -42,23 +42,23 @@
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 11.8549,
-   "shares": 1199.0,
+   "weight": 12.3138,
+   "shares": 1198.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 11.3449,
-   "shares": 1195.0,
+   "weight": 11.4169,
+   "shares": 1194.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 2.825,
+   "weight": 2.8753,
    "shares": 274.0,
    "amount": 0.0,
    "over_cap": false
@@ -66,7 +66,7 @@
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.2168,
+   "weight": 2.2538,
    "shares": 289.0,
    "amount": 0.0,
    "over_cap": false
@@ -74,52 +74,29 @@
   {
    "code": "003570",
    "name": "SNT다이내믹스",
-   "weight": 0.8353,
-   "shares": 183.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "077970",
-   "name": "STX엔진",
-   "weight": 0.4252,
-   "shares": 194.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "484870",
-   "name": "엠앤씨솔루션",
-   "weight": 0.0962,
-   "shares": 58.0,
+   "weight": 0.8062,
+   "shares": 182.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "484590",
    "name": "삼양컴텍",
-   "weight": 0.0948,
-   "shares": 121.0,
+   "weight": 0.2883,
+   "shares": 363.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "077970",
+   "name": "STX엔진",
+   "weight": 0.2368,
+   "shares": 106.0,
    "amount": 0.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 50462160,
-  "items": [
-   {
-    "code": "012450",
-    "name": "한화에어로스페이스",
-    "weight": 20.008,
-    "cap_pct": 20.0,
-    "excess_pp": 0.008,
-    "sell_amount": 50462160
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

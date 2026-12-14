@@ -3,126 +3,126 @@
  "name": "TIGER 여행레저",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-14",
- "total_weight": 99.99,
+ "asof": "2026-12-15",
+ "total_weight": 100.02,
  "count": 16,
  "holdings": [
   {
    "code": "003490",
    "name": "대한항공",
-   "weight": 10.1,
+   "weight": 10.25,
    "shares": 245.0,
-   "amount": 7668500.0,
+   "amount": 8060500.0,
    "over_cap": true
   },
   {
    "code": "035250",
    "name": "강원랜드",
-   "weight": 10.02,
+   "weight": 9.77,
    "shares": 551.0,
-   "amount": 7603800.0,
-   "over_cap": true
+   "amount": 7680940.0,
+   "over_cap": false
   },
   {
    "code": "008770",
    "name": "호텔신라",
-   "weight": 9.37,
+   "weight": 9.35,
    "shares": 200.0,
-   "amount": 7110000.0,
+   "amount": 7350000.0,
    "over_cap": false
   },
   {
    "code": "034230",
    "name": "파라다이스",
-   "weight": 8.67,
+   "weight": 8.4,
    "shares": 688.0,
-   "amount": 6584160.0,
+   "amount": 6604800.0,
    "over_cap": false
   },
   {
    "code": "089590",
    "name": "제주항공",
-   "weight": 7.4,
+   "weight": 7.74,
    "shares": 574.0,
-   "amount": 5619460.0,
+   "amount": 6090140.0,
    "over_cap": false
   },
   {
    "code": "032350",
    "name": "롯데관광개발",
-   "weight": 7.37,
+   "weight": 7.18,
    "shares": 680.0,
-   "amount": 5596400.0,
+   "amount": 5644000.0,
    "over_cap": false
   },
   {
    "code": "039130",
    "name": "하나투어",
-   "weight": 6.61,
+   "weight": 6.57,
    "shares": 163.0,
-   "amount": 5020400.0,
+   "amount": 5167100.0,
    "over_cap": false
   },
   {
    "code": "006730",
    "name": "서부T&D",
-   "weight": 5.57,
+   "weight": 5.77,
    "shares": 477.0,
-   "amount": 4226220.0,
+   "amount": 4541040.0,
    "over_cap": false
   },
   {
    "code": "025980",
    "name": "아난티",
-   "weight": 4.73,
+   "weight": 4.52,
    "shares": 1024.0,
-   "amount": 3589120.0,
+   "amount": 3558400.0,
    "over_cap": false
   },
   {
    "code": "499790",
    "name": "GS피앤엘",
-   "weight": 4.39,
+   "weight": 4.5,
    "shares": 123.0,
-   "amount": 3333300.0,
-   "over_cap": false
-  },
-  {
-   "code": "114090",
-   "name": "GKL",
-   "weight": 4.24,
-   "shares": 469.0,
-   "amount": 3222030.0,
+   "amount": 3536250.0,
    "over_cap": false
   },
   {
    "code": "298690",
    "name": "에어부산",
-   "weight": 3.81,
+   "weight": 4.29,
    "shares": 1387.0,
-   "amount": 2891895.0,
+   "amount": 3370410.0,
+   "over_cap": false
+  },
+  {
+   "code": "114090",
+   "name": "GKL",
+   "weight": 4.14,
+   "shares": 469.0,
+   "amount": 3254860.0,
    "over_cap": false
   },
   {
    "code": "272450",
    "name": "진에어",
-   "weight": 3.69,
+   "weight": 3.95,
    "shares": 323.0,
-   "amount": 2800410.0,
+   "amount": 3104030.0,
    "over_cap": false
   },
   {
    "code": "080160",
    "name": "모두투어",
-   "weight": 2.83,
+   "weight": 2.78,
    "shares": 228.0,
-   "amount": 2147760.0,
+   "amount": 2186520.0,
    "over_cap": false
   },
   {
    "code": "038390",
    "name": "레드캡투어",
-   "weight": 0.7,
+   "weight": 0.68,
    "shares": 54.0,
    "amount": 535140.0,
    "over_cap": false
@@ -130,41 +130,33 @@
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 10.49,
-   "shares": 7967219.0,
-   "amount": 7967219.0,
+   "weight": 10.13,
+   "shares": 7966226.0,
+   "amount": 7966226.0,
    "over_cap": true
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 3,
-  "total_sell": 387680925,
+  "count": 2,
+  "total_sell": 249219960,
   "items": [
-   {
-    "code": "KRD010010001",
-    "name": "원화예금",
-    "weight": 10.49,
-    "cap_pct": 10.0,
-    "excess_pp": 0.49,
-    "sell_amount": 311415825
-   },
    {
     "code": "003490",
     "name": "대한항공",
-    "weight": 10.1,
+    "weight": 10.25,
     "cap_pct": 10.0,
-    "excess_pp": 0.1,
-    "sell_amount": 63554250
+    "excess_pp": 0.25,
+    "sell_amount": 163960500
    },
    {
-    "code": "035250",
-    "name": "강원랜드",
-    "weight": 10.02,
+    "code": "KRD010010001",
+    "name": "원화예금",
+    "weight": 10.13,
     "cap_pct": 10.0,
-    "excess_pp": 0.02,
-    "sell_amount": 12710850
+    "excess_pp": 0.13,
+    "sell_amount": 85259460
    }
   ]
  },
