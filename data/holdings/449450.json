@@ -3,22 +3,22 @@
  "name": "PLUS K방산",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-16",
- "total_weight": 99.83,
+ "asof": "2026-12-17",
+ "total_weight": 99.82,
  "count": 10,
  "holdings": [
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 19.9352,
+   "weight": 20.4746,
    "shares": 2685.0,
    "amount": 0.0,
-   "over_cap": false
+   "over_cap": true
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 19.2604,
+   "weight": 18.899,
    "shares": 196.0,
    "amount": 0.0,
    "over_cap": false
@@ -26,7 +26,7 @@
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 16.9214,
+   "weight": 16.836,
    "shares": 1167.0,
    "amount": 0.0,
    "over_cap": false
@@ -34,7 +34,7 @@
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 13.3592,
+   "weight": 13.1313,
    "shares": 223.0,
    "amount": 0.0,
    "over_cap": false
@@ -42,7 +42,7 @@
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 12.0341,
+   "weight": 12.0101,
    "shares": 1198.0,
    "amount": 0.0,
    "over_cap": false
@@ -50,7 +50,7 @@
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 11.8548,
+   "weight": 11.9876,
    "shares": 1194.0,
    "amount": 0.0,
    "over_cap": false
@@ -58,7 +58,7 @@
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 3.1353,
+   "weight": 3.1865,
    "shares": 274.0,
    "amount": 0.0,
    "over_cap": false
@@ -66,7 +66,7 @@
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.2257,
+   "weight": 2.2166,
    "shares": 289.0,
    "amount": 0.0,
    "over_cap": false
@@ -74,7 +74,7 @@
   {
    "code": "003570",
    "name": "SNT다이내믹스",
-   "weight": 0.8055,
+   "weight": 0.7917,
    "shares": 182.0,
    "amount": 0.0,
    "over_cap": false
@@ -82,13 +82,28 @@
   {
    "code": "484590",
    "name": "삼양컴텍",
-   "weight": 0.3007,
+   "weight": 0.2891,
    "shares": 363.0,
    "amount": 0.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 20.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 2968237950,
+  "items": [
+   {
+    "code": "042660",
+    "name": "한화오션",
+    "weight": 20.475,
+    "cap_pct": 20.0,
+    "excess_pp": 0.475,
+    "sell_amount": 2968237950
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

@@ -3,80 +3,80 @@
  "name": "TIGER Fn신재생에너지",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "total_weight": 99.99,
  "count": 18,
  "holdings": [
   {
    "code": "010060",
    "name": "OCI홀딩스",
-   "weight": 10.56,
+   "weight": 10.51,
    "shares": 486.0,
-   "amount": 91562400.0,
+   "amount": 92291400.0,
+   "over_cap": true
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "weight": 10.06,
+   "shares": 167.0,
+   "amount": 88343000.0,
    "over_cap": true
   },
   {
    "code": "009830",
    "name": "한화솔루션",
-   "weight": 9.98,
+   "weight": 9.88,
    "shares": 3828.0,
-   "amount": 86512800.0,
+   "amount": 86704200.0,
    "over_cap": false
   },
   {
    "code": "034020",
    "name": "두산에너빌리티",
-   "weight": 9.85,
+   "weight": 9.83,
    "shares": 1786.0,
-   "amount": 85370800.0,
-   "over_cap": false
-  },
-  {
-   "code": "267260",
-   "name": "HD현대일렉트릭",
-   "weight": 9.77,
-   "shares": 167.0,
-   "amount": 84669000.0,
+   "amount": 86263800.0,
    "over_cap": false
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 9.76,
+   "weight": 9.74,
    "shares": 581.0,
-   "amount": 84593600.0,
+   "amount": 85523200.0,
    "over_cap": false
   },
   {
    "code": "062040",
    "name": "산일전기",
-   "weight": 9.76,
+   "weight": 9.7,
    "shares": 647.0,
-   "amount": 84562900.0,
+   "amount": 85145200.0,
    "over_cap": false
   },
   {
    "code": "298040",
    "name": "효성중공업",
-   "weight": 9.59,
+   "weight": 9.69,
    "shares": 40.0,
-   "amount": 83120000.0,
+   "amount": 85080000.0,
    "over_cap": false
   },
   {
    "code": "336260",
    "name": "두산퓨얼셀",
-   "weight": 6.58,
+   "weight": 6.43,
    "shares": 2023.0,
-   "amount": 57048600.0,
+   "amount": 56441700.0,
    "over_cap": false
   },
   {
    "code": "112610",
    "name": "씨에스윈드",
-   "weight": 5.71,
+   "weight": 5.65,
    "shares": 1196.0,
-   "amount": 49514400.0,
+   "amount": 49574200.0,
    "over_cap": false
   },
   {
@@ -84,39 +84,39 @@
    "name": "SK이터닉스",
    "weight": 3.57,
    "shares": 966.0,
-   "amount": 30912000.0,
-   "over_cap": false
-  },
-  {
-   "code": "126340",
-   "name": "비나텍",
-   "weight": 2.89,
-   "shares": 240.0,
-   "amount": 25032000.0,
+   "amount": 31298400.0,
    "over_cap": false
   },
   {
    "code": "059090",
    "name": "미코",
-   "weight": 2.73,
+   "weight": 2.96,
    "shares": 1218.0,
-   "amount": 23665740.0,
+   "amount": 26004300.0,
+   "over_cap": false
+  },
+  {
+   "code": "126340",
+   "name": "비나텍",
+   "weight": 2.85,
+   "shares": 240.0,
+   "amount": 25008000.0,
    "over_cap": false
   },
   {
    "code": "322000",
    "name": "HD현대에너지솔루션",
-   "weight": 2.65,
+   "weight": 2.61,
    "shares": 255.0,
-   "amount": 23001000.0,
+   "amount": 22873500.0,
    "over_cap": false
   },
   {
    "code": "100090",
    "name": "SK오션플랜트",
-   "weight": 2.21,
+   "weight": 2.12,
    "shares": 1961.0,
-   "amount": 19158970.0,
+   "amount": 18609890.0,
    "over_cap": false
   },
   {
@@ -124,47 +124,55 @@
    "name": "지엔씨에너지",
    "weight": 1.84,
    "shares": 533.0,
-   "amount": 15936700.0,
+   "amount": 16123250.0,
    "over_cap": false
   },
   {
    "code": "107640",
    "name": "한중엔시에스",
-   "weight": 1.2,
+   "weight": 1.19,
    "shares": 287.0,
-   "amount": 10403750.0,
+   "amount": 10475500.0,
    "over_cap": false
   },
   {
    "code": "044490",
    "name": "태웅",
-   "weight": 1.0,
+   "weight": 1.03,
    "shares": 466.0,
-   "amount": 8676920.0,
+   "amount": 9045060.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
-   "weight": 0.34,
-   "shares": 2940444.0,
-   "amount": 2940444.0,
+   "weight": 0.33,
+   "shares": 2928111.0,
+   "amount": 2928111.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 466905600,
+  "count": 2,
+  "total_sell": 480031200,
   "items": [
    {
     "code": "010060",
     "name": "OCI홀딩스",
-    "weight": 10.56,
+    "weight": 10.51,
     "cap_pct": 10.0,
-    "excess_pp": 0.56,
-    "sell_amount": 466905600
+    "excess_pp": 0.51,
+    "sell_amount": 429501600
+   },
+   {
+    "code": "267260",
+    "name": "HD현대일렉트릭",
+    "weight": 10.06,
+    "cap_pct": 10.0,
+    "excess_pp": 0.06,
+    "sell_amount": 50529600
    }
   ]
  },

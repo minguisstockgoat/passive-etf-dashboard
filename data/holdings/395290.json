@@ -3,64 +3,64 @@
  "name": "HANARO Fn K-POP&미디어",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-15",
- "total_weight": 99.5,
+ "asof": "2026-12-16",
+ "total_weight": 99.49,
  "count": 12,
  "holdings": [
   {
    "code": "352820",
    "name": "하이브",
-   "weight": 25.09,
+   "weight": 24.54,
    "shares": 382.0,
-   "amount": 72236200.0,
-   "over_cap": true
+   "amount": 67996000.0,
+   "over_cap": false
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 20.41,
+   "weight": 20.68,
    "shares": 1235.0,
-   "amount": 58786000.0,
+   "amount": 57304000.0,
    "over_cap": false
   },
   {
    "code": "041510",
    "name": "에스엠",
-   "weight": 19.59,
+   "weight": 19.29,
    "shares": 599.0,
-   "amount": 56425800.0,
+   "amount": 53430800.0,
    "over_cap": false
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 10.56,
+   "weight": 10.67,
    "shares": 624.0,
-   "amount": 30420000.0,
+   "amount": 29546400.0,
    "over_cap": false
   },
   {
    "code": "035760",
    "name": "CJ ENM",
-   "weight": 7.83,
+   "weight": 7.93,
    "shares": 515.0,
-   "amount": 22557000.0,
+   "amount": 21964750.0,
    "over_cap": false
   },
   {
    "code": "253450",
    "name": "스튜디오드래곤",
-   "weight": 6.05,
+   "weight": 6.08,
    "shares": 611.0,
-   "amount": 17413500.0,
+   "amount": 16833050.0,
    "over_cap": false
   },
   {
    "code": "034120",
    "name": "SBS",
-   "weight": 2.29,
+   "weight": 2.38,
    "shares": 502.0,
-   "amount": 6606320.0,
+   "amount": 6601300.0,
    "over_cap": false
   },
   {
@@ -68,58 +68,43 @@
    "name": "YG PLUS",
    "weight": 2.15,
    "shares": 1897.0,
-   "amount": 6203190.0,
+   "amount": 5956580.0,
    "over_cap": false
   },
   {
    "code": "419530",
    "name": "SAMG엔터",
-   "weight": 2.0,
+   "weight": 2.02,
    "shares": 346.0,
-   "amount": 5764360.0,
-   "over_cap": false
-  },
-  {
-   "code": "473980",
-   "name": "노머스",
-   "weight": 1.51,
-   "shares": 334.0,
-   "amount": 4345340.0,
+   "amount": 5608660.0,
    "over_cap": false
   },
   {
    "code": "310200",
    "name": "애니플러스",
-   "weight": 1.33,
+   "weight": 1.53,
    "shares": 1389.0,
-   "amount": 3819750.0,
+   "amount": 4250340.0,
+   "over_cap": false
+  },
+  {
+   "code": "473980",
+   "name": "노머스",
+   "weight": 1.52,
+   "shares": 334.0,
+   "amount": 4208400.0,
    "over_cap": false
   },
   {
    "code": "182360",
    "name": "큐브엔터",
-   "weight": 0.69,
+   "weight": 0.7,
    "shares": 274.0,
-   "amount": 1991980.0,
+   "amount": 1945400.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 25.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 32568750,
-  "items": [
-   {
-    "code": "352820",
-    "name": "하이브",
-    "weight": 25.09,
-    "cap_pct": 25.0,
-    "excess_pp": 0.09,
-    "sell_amount": 32568750
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.25,
   "index_exception": false,

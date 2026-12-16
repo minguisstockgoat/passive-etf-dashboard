@@ -3,128 +3,128 @@
  "name": "RISE 네트워크인프라",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-12-16",
- "total_weight": 99.84,
+ "asof": "2026-12-17",
+ "total_weight": 99.9,
  "count": 19,
  "holdings": [
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 19.74,
+   "weight": 20.26,
    "shares": 443.0,
-   "amount": 402687000.0,
-   "over_cap": false
+   "amount": 419078000.0,
+   "over_cap": true
   },
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 19.45,
+   "weight": 19.43,
    "shares": 2310.0,
-   "amount": 396627000.0,
+   "amount": 401940000.0,
    "over_cap": false
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 19.25,
+   "weight": 19.33,
    "shares": 340.0,
-   "amount": 392700000.0,
+   "amount": 399840000.0,
    "over_cap": false
   },
   {
    "code": "011070",
    "name": "LG이노텍",
-   "weight": 12.76,
+   "weight": 12.53,
    "shares": 825.0,
-   "amount": 260287500.0,
+   "amount": 259050000.0,
    "over_cap": false
   },
   {
    "code": "007660",
    "name": "이수페타시스",
-   "weight": 11.98,
+   "weight": 11.89,
    "shares": 3210.0,
-   "amount": 244281000.0,
+   "amount": 245886000.0,
    "over_cap": false
   },
   {
    "code": "080220",
    "name": "제주반도체",
-   "weight": 4.32,
+   "weight": 4.39,
    "shares": 1730.0,
-   "amount": 88057000.0,
+   "amount": 90825000.0,
    "over_cap": false
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 3.75,
+   "weight": 3.72,
    "shares": 974.0,
-   "amount": 76556400.0,
+   "amount": 76946000.0,
    "over_cap": false
   },
   {
    "code": "032500",
    "name": "케이엠더블유",
-   "weight": 2.0,
+   "weight": 1.89,
    "shares": 1695.0,
-   "amount": 40849500.0,
+   "amount": 39069750.0,
    "over_cap": false
   },
   {
    "code": "050890",
    "name": "쏠리드",
-   "weight": 1.59,
+   "weight": 1.54,
    "shares": 3195.0,
-   "amount": 32429250.0,
+   "amount": 31758300.0,
    "over_cap": false
   },
   {
    "code": "090460",
    "name": "비에이치",
-   "weight": 1.22,
+   "weight": 1.17,
    "shares": 1534.0,
-   "amount": 24896820.0,
+   "amount": 24298560.0,
    "over_cap": false
   },
   {
    "code": "290550",
    "name": "디케이티",
-   "weight": 0.84,
+   "weight": 0.79,
    "shares": 567.0,
-   "amount": 17151750.0,
+   "amount": 16414650.0,
    "over_cap": false
   },
   {
    "code": "138080",
    "name": "오이솔루션",
-   "weight": 0.67,
+   "weight": 0.64,
    "shares": 512.0,
-   "amount": 13670400.0,
+   "amount": 13235200.0,
    "over_cap": false
   },
   {
    "code": "008060",
    "name": "대덕",
-   "weight": 0.61,
+   "weight": 0.6,
    "shares": 961.0,
-   "amount": 12464170.0,
+   "amount": 12435340.0,
    "over_cap": false
   },
   {
    "code": "077500",
    "name": "유니퀘스트",
-   "weight": 0.38,
+   "weight": 0.44,
    "shares": 676.0,
-   "amount": 7834840.0,
+   "amount": 9024600.0,
    "over_cap": false
   },
   {
    "code": "091700",
    "name": "파트론",
-   "weight": 0.37,
+   "weight": 0.38,
    "shares": 2009.0,
-   "amount": 7573930.0,
+   "amount": 7895370.0,
    "over_cap": false
   },
   {
@@ -132,7 +132,7 @@
    "name": "와이솔",
    "weight": 0.3,
    "shares": 940.0,
-   "amount": 6194600.0,
+   "amount": 6128800.0,
    "over_cap": false
   },
   {
@@ -140,7 +140,7 @@
    "name": "우리넷",
    "weight": 0.25,
    "shares": 446.0,
-   "amount": 5146840.0,
+   "amount": 5084400.0,
    "over_cap": false
   },
   {
@@ -148,19 +148,34 @@
    "name": "다산네트웍스",
    "weight": 0.24,
    "shares": 1774.0,
-   "amount": 4967200.0,
+   "amount": 4913980.0,
    "over_cap": false
   },
   {
    "code": "100590",
    "name": "머큐리",
-   "weight": 0.12,
+   "weight": 0.11,
    "shares": 506.0,
-   "amount": 2350370.0,
+   "amount": 2309890.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 20.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 1178942700,
+  "items": [
+   {
+    "code": "009150",
+    "name": "삼성전기",
+    "weight": 20.26,
+    "cap_pct": 20.0,
+    "excess_pp": 0.26,
+    "sell_amount": 1178942700
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,
