@@ -3,56 +3,56 @@
  "name": "TIGER 2차전지TOP10",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 27.88,
+   "weight": 28.07,
    "shares": 358.0,
-   "amount": 128701000.0,
+   "amount": 128343000.0,
    "over_cap": true
   },
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 25.03,
+   "weight": 24.7,
    "shares": 238.0,
-   "amount": 115549000.0,
-   "over_cap": true
+   "amount": 112931000.0,
+   "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 22.83,
+   "weight": 22.79,
    "shares": 386.0,
-   "amount": 105378000.0,
+   "amount": 104220000.0,
    "over_cap": false
   },
   {
    "code": "051910",
    "name": "LG화학",
-   "weight": 6.55,
+   "weight": 6.56,
    "shares": 113.0,
-   "amount": 30227500.0,
+   "amount": 30001500.0,
    "over_cap": false
   },
   {
    "code": "086520",
    "name": "에코프로",
-   "weight": 4.13,
+   "weight": 4.14,
    "shares": 263.0,
-   "amount": 19067500.0,
+   "amount": 18909700.0,
    "over_cap": false
   },
   {
    "code": "096770",
    "name": "SK이노베이션",
-   "weight": 3.86,
+   "weight": 3.93,
    "shares": 196.0,
-   "amount": 17816400.0,
+   "amount": 17953600.0,
    "over_cap": false
   },
   {
@@ -60,15 +60,15 @@
    "name": "포스코퓨처엠",
    "weight": 3.78,
    "shares": 94.0,
-   "amount": 17446400.0,
+   "amount": 17305400.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 3.41,
+   "weight": 3.49,
    "shares": 161.0,
-   "amount": 15745800.0,
+   "amount": 15939000.0,
    "over_cap": false
   },
   {
@@ -76,13 +76,13 @@
    "name": "엘앤에프",
    "weight": 1.36,
    "shares": 85.0,
-   "amount": 6298500.0,
+   "amount": 6213500.0,
    "over_cap": false
   },
   {
    "code": "011790",
    "name": "SKC",
-   "weight": 1.01,
+   "weight": 1.02,
    "shares": 68.0,
    "amount": 4678400.0,
    "over_cap": false
@@ -91,32 +91,24 @@
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.16,
-   "shares": 753648.0,
-   "amount": 753648.0,
+   "shares": 747742.0,
+   "amount": 747742.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 19326495825,
+  "count": 1,
+  "total_sell": 20177981775,
   "items": [
    {
     "code": "373220",
     "name": "LG에너지솔루션",
-    "weight": 27.88,
+    "weight": 28.07,
     "cap_pct": 25.0,
-    "excess_pp": 2.88,
-    "sell_amount": 19127253600
-   },
-   {
-    "code": "006400",
-    "name": "삼성SDI",
-    "weight": 25.03,
-    "cap_pct": 25.0,
-    "excess_pp": 0.03,
-    "sell_amount": 199242225
+    "excess_pp": 3.07,
+    "sell_amount": 20177981775
    }
   ]
  },

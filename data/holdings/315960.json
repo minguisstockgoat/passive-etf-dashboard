@@ -3,92 +3,107 @@
  "name": "RISE 대형고배당10TR",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-12-17",
- "total_weight": 99.27,
+ "asof": "2026-12-18",
+ "total_weight": 99.3,
  "count": 10,
  "holdings": [
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 24.85,
+   "weight": 25.27,
    "shares": 596.0,
-   "amount": 700896000.0,
-   "over_cap": false
+   "amount": 729504000.0,
+   "over_cap": true
   },
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 24.71,
+   "weight": 24.85,
    "shares": 4007.0,
-   "amount": 697218000.0,
+   "amount": 717253000.0,
    "over_cap": false
   },
   {
    "code": "005380",
    "name": "현대차",
-   "weight": 8.97,
+   "weight": 8.73,
    "shares": 951.0,
-   "amount": 252966000.0,
-   "over_cap": false
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "weight": 8.33,
-   "shares": 1732.0,
-   "amount": 235032400.0,
+   "amount": 252015000.0,
    "over_cap": false
   },
   {
    "code": "032830",
    "name": "삼성생명",
-   "weight": 8.08,
+   "weight": 8.43,
    "shares": 929.0,
-   "amount": 228069500.0,
+   "amount": 243398000.0,
+   "over_cap": false
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "weight": 8.24,
+   "shares": 1732.0,
+   "amount": 237803600.0,
    "over_cap": false
   },
   {
    "code": "055550",
    "name": "신한지주",
-   "weight": 6.33,
+   "weight": 6.26,
    "shares": 2205.0,
-   "amount": 178605000.0,
+   "amount": 180810000.0,
    "over_cap": false
   },
   {
    "code": "000270",
    "name": "기아",
-   "weight": 6.18,
+   "weight": 5.98,
    "shares": 1813.0,
-   "amount": 174229300.0,
+   "amount": 172597600.0,
    "over_cap": false
   },
   {
    "code": "086790",
    "name": "하나금융지주",
-   "weight": 4.8,
+   "weight": 4.72,
    "shares": 1274.0,
-   "amount": 135426200.0,
+   "amount": 136190600.0,
    "over_cap": false
   },
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 3.56,
+   "weight": 3.44,
    "shares": 368.0,
-   "amount": 100464000.0,
+   "amount": 99360000.0,
    "over_cap": false
   },
   {
    "code": "316140",
    "name": "우리금융지주",
-   "weight": 3.46,
+   "weight": 3.38,
    "shares": 3382.0,
-   "amount": 97739800.0,
+   "amount": 97570700.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 25.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 997574400,
+  "items": [
+   {
+    "code": "000660",
+    "name": "SK하이닉스",
+    "weight": 25.27,
+    "cap_pct": 25.0,
+    "excess_pp": 0.27,
+    "sell_amount": 997574400
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.25,
   "index_exception": false,

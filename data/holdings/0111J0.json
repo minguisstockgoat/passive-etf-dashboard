@@ -3,104 +3,112 @@
  "name": "HANARO 증권고배당TOP3플러스",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-16",
- "total_weight": 99.48,
+ "asof": "2026-12-17",
+ "total_weight": 99.49,
  "count": 10,
  "holdings": [
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 20.57,
+   "weight": 20.14,
    "shares": 4262.0,
-   "amount": 100370100.0,
+   "amount": 100796300.0,
    "over_cap": true
   },
   {
    "code": "006800",
    "name": "미래에셋증권",
-   "weight": 19.45,
+   "weight": 20.11,
    "shares": 4074.0,
-   "amount": 94924200.0,
-   "over_cap": false
+   "amount": 100627800.0,
+   "over_cap": true
   },
   {
    "code": "071050",
    "name": "한국금융지주",
-   "weight": 19.03,
+   "weight": 18.75,
    "shares": 686.0,
-   "amount": 92884400.0,
+   "amount": 93844800.0,
    "over_cap": false
   },
   {
    "code": "016360",
    "name": "삼성증권",
-   "weight": 14.89,
+   "weight": 14.85,
    "shares": 969.0,
-   "amount": 72675000.0,
+   "amount": 74322300.0,
    "over_cap": false
   },
   {
    "code": "039490",
    "name": "키움증권",
-   "weight": 14.14,
+   "weight": 14.31,
    "shares": 308.0,
-   "amount": 68992000.0,
+   "amount": 71610000.0,
    "over_cap": false
   },
   {
    "code": "001720",
    "name": "신영증권",
-   "weight": 5.16,
+   "weight": 5.08,
    "shares": 193.0,
-   "amount": 25167200.0,
+   "amount": 25418100.0,
    "over_cap": false
   },
   {
    "code": "003540",
    "name": "대신증권",
-   "weight": 2.41,
+   "weight": 2.4,
    "shares": 542.0,
-   "amount": 11761400.0,
+   "amount": 12032400.0,
    "over_cap": false
   },
   {
    "code": "003470",
    "name": "유안타증권",
-   "weight": 1.87,
+   "weight": 1.86,
    "shares": 2263.0,
-   "amount": 9131205.0,
+   "amount": 9323560.0,
    "over_cap": false
   },
   {
    "code": "001500",
    "name": "현대차증권",
-   "weight": 1.07,
+   "weight": 1.09,
    "shares": 726.0,
-   "amount": 5234460.0,
+   "amount": 5430480.0,
    "over_cap": false
   },
   {
    "code": "016610",
    "name": "DB증권",
-   "weight": 0.89,
+   "weight": 0.9,
    "shares": 499.0,
-   "amount": 4351280.0,
+   "amount": 4486010.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 20.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 245784000,
+  "count": 2,
+  "total_sell": 108315000,
   "items": [
    {
     "code": "005940",
     "name": "NH투자증권",
-    "weight": 20.57,
+    "weight": 20.14,
     "cap_pct": 20.0,
-    "excess_pp": 0.57,
-    "sell_amount": 245784000
+    "excess_pp": 0.14,
+    "sell_amount": 60656400
+   },
+   {
+    "code": "006800",
+    "name": "미래에셋증권",
+    "weight": 20.11,
+    "cap_pct": 20.0,
+    "excess_pp": 0.11,
+    "sell_amount": 47658600
    }
   ]
  },
