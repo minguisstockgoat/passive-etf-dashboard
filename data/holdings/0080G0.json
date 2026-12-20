@@ -3,80 +3,80 @@
  "name": "KODEX 방산TOP10",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "total_weight": 100.0,
  "count": 10,
  "holdings": [
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 20.04,
+   "weight": 19.82,
    "shares": 1975.0,
-   "amount": 135485000.0,
-   "over_cap": true
+   "amount": 133510000.0,
+   "over_cap": false
   },
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 19.49,
+   "weight": 19.45,
    "shares": 1359.0,
-   "amount": 131823000.0,
+   "amount": 131007600.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 19.24,
+   "weight": 19.17,
    "shares": 331.0,
-   "amount": 130083000.0,
+   "amount": 129090000.0,
    "over_cap": false
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 18.75,
+   "weight": 18.62,
    "shares": 200.0,
-   "amount": 126800000.0,
+   "amount": 125400000.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 16.26,
+   "weight": 16.67,
    "shares": 1676.0,
-   "amount": 109945600.0,
+   "amount": 112292000.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.99,
+   "weight": 3.03,
    "shares": 390.0,
-   "amount": 20241000.0,
+   "amount": 20436000.0,
    "over_cap": false
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 1.36,
+   "weight": 1.38,
    "shares": 343.0,
-   "amount": 9209550.0,
+   "amount": 9261000.0,
    "over_cap": false
   },
   {
    "code": "189300",
    "name": "인텔리안테크",
-   "weight": 1.05,
+   "weight": 1.06,
    "shares": 117.0,
-   "amount": 7090200.0,
+   "amount": 7137000.0,
    "over_cap": false
   },
   {
    "code": "214430",
    "name": "아이쓰리시스템",
-   "weight": 0.7,
+   "weight": 0.68,
    "shares": 86.0,
-   "amount": 4712800.0,
+   "amount": 4558000.0,
    "over_cap": false
   },
   {
@@ -84,26 +84,11 @@
    "name": "퍼스텍",
    "weight": 0.12,
    "shares": 194.0,
-   "amount": 839050.0,
+   "amount": 831290.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 92070000,
-  "items": [
-   {
-    "code": "064350",
-    "name": "현대로템",
-    "weight": 20.04,
-    "cap_pct": 20.0,
-    "excess_pp": 0.04,
-    "sell_amount": 92070000
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,
