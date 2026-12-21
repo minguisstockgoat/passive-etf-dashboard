@@ -3,8 +3,8 @@
  "name": "ACE KPOP포커스",
  "manager": "ACE",
  "source": "한국투자 ACE",
- "asof": "2026-12-21",
- "total_weight": 99.99,
+ "asof": "2026-12-22",
+ "total_weight": 99.98,
  "count": 10,
  "holdings": [
   {
@@ -12,87 +12,87 @@
    "name": "에스엠",
    "weight": 25.2,
    "shares": 1087.0,
-   "amount": 93916800.0,
+   "amount": 94569000.0,
    "over_cap": true
   },
   {
    "code": "035900",
    "name": "JYP Ent.",
-   "weight": 24.99,
+   "weight": 25.02,
    "shares": 2035.0,
-   "amount": 93101250.0,
-   "over_cap": false
+   "amount": 93915250.0,
+   "over_cap": true
   },
   {
    "code": "352820",
    "name": "하이브",
-   "weight": 24.79,
+   "weight": 24.66,
    "shares": 544.0,
-   "amount": 92371200.0,
+   "amount": 92534400.0,
    "over_cap": false
   },
   {
    "code": "122870",
    "name": "와이지엔터테인먼트",
-   "weight": 20.03,
+   "weight": 20.11,
    "shares": 1623.0,
-   "amount": 74658000.0,
+   "amount": 75469500.0,
    "over_cap": false
   },
   {
    "code": "060570",
    "name": "드림어스컴퍼니",
-   "weight": 0.92,
+   "weight": 0.94,
    "shares": 860.0,
-   "amount": 3470100.0,
-   "over_cap": false
-  },
-  {
-   "code": "473980",
-   "name": "노머스",
-   "weight": 0.83,
-   "shares": 263.0,
-   "amount": 3134960.0,
+   "amount": 3569000.0,
    "over_cap": false
   },
   {
    "code": "037270",
    "name": "YG PLUS",
-   "weight": 0.82,
+   "weight": 0.84,
    "shares": 997.0,
-   "amount": 3095685.0,
+   "amount": 3160490.0,
    "over_cap": false
   },
   {
    "code": "376300",
    "name": "디어유",
-   "weight": 0.82,
+   "weight": 0.83,
    "shares": 154.0,
-   "amount": 3095400.0,
+   "amount": 3133900.0,
    "over_cap": false
   },
   {
-   "code": "182360",
-   "name": "큐브엔터",
+   "code": "473980",
+   "name": "노머스",
    "weight": 0.82,
-   "shares": 452.0,
-   "amount": 3073600.0,
+   "shares": 263.0,
+   "amount": 3092880.0,
    "over_cap": false
   },
   {
    "code": "035760",
    "name": "CJ ENM",
-   "weight": 0.77,
+   "weight": 0.78,
    "shares": 67.0,
-   "amount": 2894400.0,
+   "amount": 2958050.0,
+   "over_cap": false
+  },
+  {
+   "code": "182360",
+   "name": "큐브엔터",
+   "weight": 0.78,
+   "shares": 452.0,
+   "amount": 2956080.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 232752000,
+  "count": 2,
+  "total_sell": 259085750,
   "items": [
    {
     "code": "041510",
@@ -100,7 +100,15 @@
     "weight": 25.2,
     "cap_pct": 25.0,
     "excess_pp": 0.2,
-    "sell_amount": 232752000
+    "sell_amount": 235532500
+   },
+   {
+    "code": "035900",
+    "name": "JYP Ent.",
+    "weight": 25.02,
+    "cap_pct": 25.0,
+    "excess_pp": 0.02,
+    "sell_amount": 23553250
    }
   ]
  },

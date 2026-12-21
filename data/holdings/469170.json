@@ -3,88 +3,88 @@
  "name": "ACE 포스코그룹포커스",
  "manager": "ACE",
  "source": "한국투자 ACE",
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "total_weight": 99.99,
  "count": 10,
  "holdings": [
   {
-   "code": "003670",
-   "name": "포스코퓨처엠",
-   "weight": 25.72,
-   "shares": 396.0,
-   "amount": 72586800.0,
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "weight": 25.74,
+   "shares": 261.0,
+   "amount": 71383500.0,
    "over_cap": true
   },
   {
-   "code": "005490",
-   "name": "POSCO홀딩스",
-   "weight": 25.34,
-   "shares": 261.0,
-   "amount": 71514000.0,
+   "code": "003670",
+   "name": "포스코퓨처엠",
+   "weight": 25.1,
+   "shares": 396.0,
+   "amount": 69616800.0,
    "over_cap": true
   },
   {
    "code": "047050",
    "name": "포스코인터내셔널",
-   "weight": 23.87,
+   "weight": 24.0,
    "shares": 1349.0,
-   "amount": 67382550.0,
+   "amount": 66573150.0,
    "over_cap": false
   },
   {
    "code": "022100",
    "name": "포스코DX",
-   "weight": 16.77,
+   "weight": 16.68,
    "shares": 1929.0,
-   "amount": 47356950.0,
+   "amount": 46296000.0,
    "over_cap": false
   },
   {
    "code": "009520",
    "name": "포스코엠텍",
-   "weight": 2.15,
+   "weight": 2.19,
    "shares": 518.0,
-   "amount": 6070960.0,
+   "amount": 6086500.0,
    "over_cap": false
   },
   {
    "code": "028050",
    "name": "삼성E&A",
-   "weight": 1.42,
+   "weight": 1.45,
    "shares": 56.0,
-   "amount": 4020800.0,
+   "amount": 4043200.0,
    "over_cap": false
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 1.37,
+   "weight": 1.39,
    "shares": 11.0,
-   "amount": 3877500.0,
+   "amount": 3872000.0,
    "over_cap": false
   },
   {
    "code": "004020",
    "name": "현대제철",
-   "weight": 1.25,
+   "weight": 1.29,
    "shares": 120.0,
-   "amount": 3564000.0,
+   "amount": 3612000.0,
    "over_cap": false
   },
   {
    "code": "001120",
    "name": "LX인터내셔널",
-   "weight": 1.19,
+   "weight": 1.23,
    "shares": 104.0,
-   "amount": 3380000.0,
+   "amount": 3447600.0,
    "over_cap": false
   },
   {
    "code": "058430",
    "name": "포스코스틸리온",
-   "weight": 0.91,
+   "weight": 0.92,
    "shares": 655.0,
-   "amount": 2600350.0,
+   "amount": 2561050.0,
    "over_cap": false
   }
  ],
@@ -92,23 +92,23 @@
   "cap_pct": 25.0,
   "verified": true,
   "count": 2,
-  "total_sell": 1128926500,
+  "total_sell": 880370400,
   "items": [
-   {
-    "code": "003670",
-    "name": "포스코퓨처엠",
-    "weight": 25.72,
-    "cap_pct": 25.0,
-    "excess_pp": 0.72,
-    "sell_amount": 766818000
-   },
    {
     "code": "005490",
     "name": "POSCO홀딩스",
-    "weight": 25.34,
+    "weight": 25.74,
     "cap_pct": 25.0,
-    "excess_pp": 0.34,
-    "sell_amount": 362108500
+    "excess_pp": 0.74,
+    "sell_amount": 775564400
+   },
+   {
+    "code": "003670",
+    "name": "포스코퓨처엠",
+    "weight": 25.1,
+    "cap_pct": 25.0,
+    "excess_pp": 0.1,
+    "sell_amount": 104806000
    }
   ]
  },
