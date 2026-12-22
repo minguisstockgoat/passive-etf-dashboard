@@ -3,24 +3,24 @@
  "name": "TIGER 화장품",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-22",
- "total_weight": 100.0,
+ "asof": "2026-12-23",
+ "total_weight": 100.01,
  "count": 19,
  "holdings": [
   {
    "code": "192820",
    "name": "코스맥스",
-   "weight": 12.76,
+   "weight": 12.98,
    "shares": 42.0,
-   "amount": 14469000.0,
+   "amount": 14721000.0,
    "over_cap": true
   },
   {
    "code": "090430",
    "name": "아모레퍼시픽",
-   "weight": 10.98,
+   "weight": 11.21,
    "shares": 93.0,
-   "amount": 12452700.0,
+   "amount": 12703800.0,
    "over_cap": true
   },
   {
@@ -40,91 +40,91 @@
    "over_cap": false
   },
   {
-   "code": "257720",
-   "name": "실리콘투",
-   "weight": 8.73,
-   "shares": 342.0,
-   "amount": 9900900.0,
-   "over_cap": false
-  },
-  {
    "code": "241710",
    "name": "코스메카코리아",
-   "weight": 8.64,
+   "weight": 8.59,
    "shares": 86.0,
-   "amount": 9795400.0,
-   "over_cap": false
-  },
-  {
-   "code": "214450",
-   "name": "파마리서치",
-   "weight": 8.58,
-   "shares": 42.0,
-   "amount": 9723000.0,
+   "amount": 9743800.0,
    "over_cap": false
   },
   {
    "code": "483650",
    "name": "달바글로벌",
-   "weight": 8.56,
+   "weight": 8.58,
    "shares": 70.0,
-   "amount": 9702000.0,
+   "amount": 9723000.0,
+   "over_cap": false
+  },
+  {
+   "code": "257720",
+   "name": "실리콘투",
+   "weight": 8.57,
+   "shares": 342.0,
+   "amount": 9712800.0,
    "over_cap": false
   },
   {
    "code": "278470",
    "name": "에이피알",
-   "weight": 8.53,
+   "weight": 8.49,
    "shares": 34.0,
-   "amount": 9673000.0,
+   "amount": 9622000.0,
+   "over_cap": false
+  },
+  {
+   "code": "214450",
+   "name": "파마리서치",
+   "weight": 8.47,
+   "shares": 42.0,
+   "amount": 9597000.0,
    "over_cap": false
   },
   {
    "code": "251970",
    "name": "펌텍코리아",
-   "weight": 3.94,
+   "weight": 4.01,
    "shares": 61.0,
-   "amount": 4465200.0,
+   "amount": 4550600.0,
    "over_cap": false
   },
   {
    "code": "018290",
    "name": "브이티",
-   "weight": 2.95,
+   "weight": 2.88,
    "shares": 277.0,
-   "amount": 3348930.0,
+   "amount": 3265830.0,
    "over_cap": false
   },
   {
    "code": "439090",
    "name": "마녀공장",
-   "weight": 1.53,
+   "weight": 1.48,
    "shares": 103.0,
-   "amount": 1732460.0,
+   "amount": 1678900.0,
    "over_cap": false
   },
   {
    "code": "123330",
    "name": "제닉",
-   "weight": 1.16,
+   "weight": 1.14,
    "shares": 70.0,
-   "amount": 1314600.0,
+   "amount": 1289400.0,
    "over_cap": false
   },
   {
    "code": "114840",
    "name": "아이패밀리에스씨",
-   "weight": 0.93,
+   "weight": 0.92,
    "shares": 121.0,
-   "amount": 1055120.0,
+   "amount": 1043020.0,
    "over_cap": false
   },
   {
    "code": "237880",
    "name": "클리오",
-   "weight": 0.84,
+   "weight": 0.83,
    "shares": 87.0,
-   "amount": 947430.0,
+   "amount": 940470.0,
    "over_cap": false
   },
   {
@@ -132,15 +132,7 @@
    "name": "씨앤씨인터내셔널",
    "weight": 0.65,
    "shares": 47.0,
-   "amount": 740250.0,
-   "over_cap": false
-  },
-  {
-   "code": "226320",
-   "name": "잇츠한불",
-   "weight": 0.58,
-   "shares": 57.0,
-   "amount": 660630.0,
+   "amount": 734140.0,
    "over_cap": false
   },
   {
@@ -148,15 +140,23 @@
    "name": "토니모리",
    "weight": 0.57,
    "shares": 151.0,
-   "amount": 650810.0,
+   "amount": 649300.0,
+   "over_cap": false
+  },
+  {
+   "code": "226320",
+   "name": "잇츠한불",
+   "weight": 0.57,
+   "shares": 57.0,
+   "amount": 648660.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.08,
-   "shares": 89432.0,
-   "amount": 89432.0,
+   "shares": 87979.0,
+   "amount": 87979.0,
    "over_cap": false
   }
  ],
@@ -164,23 +164,23 @@
   "cap_pct": 10.0,
   "verified": true,
   "count": 3,
-  "total_sell": 8124577650,
+  "total_sell": 8991859140,
   "items": [
    {
     "code": "192820",
     "name": "코스맥스",
-    "weight": 12.76,
+    "weight": 12.98,
     "cap_pct": 10.0,
-    "excess_pp": 2.76,
-    "sell_amount": 5620008600
+    "excess_pp": 2.98,
+    "sell_amount": 6035076630
    },
    {
     "code": "090430",
     "name": "아모레퍼시픽",
-    "weight": 10.98,
+    "weight": 11.21,
     "cap_pct": 10.0,
-    "excess_pp": 0.98,
-    "sell_amount": 1995510300
+    "excess_pp": 1.21,
+    "sell_amount": 2450484135
    },
    {
     "code": "161890",
@@ -188,7 +188,7 @@
     "weight": 10.25,
     "cap_pct": 10.0,
     "excess_pp": 0.25,
-    "sell_amount": 509058750
+    "sell_amount": 506298375
    }
   ]
  },

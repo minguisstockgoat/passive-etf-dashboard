@@ -3,14 +3,14 @@
  "name": "SOL 한국원자력SMR",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-22",
- "total_weight": 100.0,
+ "asof": "2026-12-23",
+ "total_weight": 99.99,
  "count": 11,
  "holdings": [
   {
    "code": "034020",
    "name": "두산에너빌리티",
-   "weight": 20.16,
+   "weight": 20.1,
    "shares": 2114.0,
    "amount": 109716600.0,
    "over_cap": true
@@ -18,7 +18,7 @@
   {
    "code": "000720",
    "name": "현대건설",
-   "weight": 17.19,
+   "weight": 17.13,
    "shares": 1111.0,
    "amount": 93546200.0,
    "over_cap": false
@@ -26,73 +26,73 @@
   {
    "code": "083650",
    "name": "비에이치아이",
-   "weight": 12.36,
+   "weight": 13.27,
    "shares": 1632.0,
-   "amount": 67238400.0,
+   "amount": 72460800.0,
    "over_cap": false
   },
   {
    "code": "052690",
    "name": "한전기술",
-   "weight": 9.82,
+   "weight": 9.64,
    "shares": 691.0,
-   "amount": 53414300.0,
+   "amount": 52654200.0,
    "over_cap": false
   },
   {
    "code": "015760",
    "name": "한국전력",
-   "weight": 9.81,
+   "weight": 9.45,
    "shares": 1966.0,
-   "amount": 53376900.0,
+   "amount": 51607500.0,
    "over_cap": false
   },
   {
    "code": "028260",
    "name": "삼성물산",
-   "weight": 8.13,
+   "weight": 8.04,
    "shares": 140.0,
-   "amount": 44240000.0,
-   "over_cap": false
-  },
-  {
-   "code": "047040",
-   "name": "대우건설",
-   "weight": 7.2,
-   "shares": 3369.0,
-   "amount": 39181470.0,
+   "amount": 43890000.0,
    "over_cap": false
   },
   {
    "code": "375500",
    "name": "DL이앤씨",
-   "weight": 6.98,
+   "weight": 7.12,
    "shares": 773.0,
-   "amount": 37954300.0,
+   "amount": 38881900.0,
+   "over_cap": false
+  },
+  {
+   "code": "047040",
+   "name": "대우건설",
+   "weight": 6.99,
+   "shares": 3369.0,
+   "amount": 38170770.0,
    "over_cap": false
   },
   {
    "code": "051600",
    "name": "한전KPS",
-   "weight": 5.27,
+   "weight": 5.28,
    "shares": 786.0,
-   "amount": 28689000.0,
+   "amount": 28806900.0,
    "over_cap": false
   },
   {
    "code": "032820",
    "name": "우리기술",
-   "weight": 3.04,
+   "weight": 2.93,
    "shares": 2009.0,
-   "amount": 16513980.0,
+   "amount": 15991640.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
    "weight": 0.04,
-   "shares": 226076.0,
-   "amount": 226076.0,
+   "shares": 218816.0,
+   "amount": 218816.0,
    "over_cap": false
   }
  ],
@@ -100,15 +100,15 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 1,
-  "total_sell": 135907200,
+  "total_sell": 85254000,
   "items": [
    {
     "code": "034020",
     "name": "두산에너빌리티",
-    "weight": 20.16,
+    "weight": 20.1,
     "cap_pct": 20.0,
-    "excess_pp": 0.16,
-    "sell_amount": 135907200
+    "excess_pp": 0.1,
+    "sell_amount": 85254000
    }
   ]
  },

@@ -3,14 +3,14 @@
  "name": "TIGER 코리아원자력",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-22",
- "total_weight": 99.99,
+ "asof": "2026-12-23",
+ "total_weight": 100.01,
  "count": 17,
  "holdings": [
   {
    "code": "000720",
    "name": "현대건설",
-   "weight": 27.17,
+   "weight": 27.22,
    "shares": 1861.0,
    "amount": 156696200.0,
    "over_cap": true
@@ -18,7 +18,7 @@
   {
    "code": "034020",
    "name": "두산에너빌리티",
-   "weight": 23.08,
+   "weight": 23.11,
    "shares": 2564.0,
    "amount": 133071600.0,
    "over_cap": false
@@ -26,57 +26,57 @@
   {
    "code": "047040",
    "name": "대우건설",
-   "weight": 12.63,
+   "weight": 12.32,
    "shares": 6262.0,
-   "amount": 72827060.0,
-   "over_cap": false
-  },
-  {
-   "code": "052690",
-   "name": "한전기술",
-   "weight": 7.64,
-   "shares": 570.0,
-   "amount": 44061000.0,
+   "amount": 70948460.0,
    "over_cap": false
   },
   {
    "code": "375500",
    "name": "DL이앤씨",
-   "weight": 7.64,
+   "weight": 7.84,
    "shares": 897.0,
-   "amount": 44042700.0,
+   "amount": 45119100.0,
+   "over_cap": false
+  },
+  {
+   "code": "052690",
+   "name": "한전기술",
+   "weight": 7.54,
+   "shares": 570.0,
+   "amount": 43434000.0,
    "over_cap": false
   },
   {
    "code": "032820",
    "name": "우리기술",
-   "weight": 7.19,
+   "weight": 6.98,
    "shares": 5046.0,
-   "amount": 41478120.0,
-   "over_cap": false
-  },
-  {
-   "code": "051600",
-   "name": "한전KPS",
-   "weight": 4.34,
-   "shares": 686.0,
-   "amount": 25039000.0,
+   "amount": 40166160.0,
    "over_cap": false
   },
   {
    "code": "083650",
    "name": "비에이치아이",
-   "weight": 4.21,
+   "weight": 4.54,
    "shares": 589.0,
-   "amount": 24266800.0,
+   "amount": 26151600.0,
+   "over_cap": false
+  },
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "weight": 4.37,
+   "shares": 686.0,
+   "amount": 25141900.0,
    "over_cap": false
   },
   {
    "code": "130660",
    "name": "한전산업",
-   "weight": 1.21,
+   "weight": 1.19,
    "shares": 714.0,
-   "amount": 6982920.0,
+   "amount": 6832980.0,
    "over_cap": false
   },
   {
@@ -84,7 +84,7 @@
    "name": "SNT에너지",
    "weight": 1.09,
    "shares": 232.0,
-   "amount": 6310400.0,
+   "amount": 6287200.0,
    "over_cap": false
   },
   {
@@ -92,23 +92,23 @@
    "name": "한미글로벌",
    "weight": 0.82,
    "shares": 268.0,
-   "amount": 4732880.0,
+   "amount": 4716800.0,
    "over_cap": false
   },
   {
    "code": "105840",
    "name": "우진",
-   "weight": 0.71,
+   "weight": 0.72,
    "shares": 423.0,
-   "amount": 4120020.0,
+   "amount": 4141170.0,
    "over_cap": false
   },
   {
    "code": "036190",
    "name": "금화피에스시",
-   "weight": 0.65,
+   "weight": 0.66,
    "shares": 114.0,
-   "amount": 3773400.0,
+   "amount": 3796200.0,
    "over_cap": false
   },
   {
@@ -116,7 +116,7 @@
    "name": "일진파워",
    "weight": 0.52,
    "shares": 297.0,
-   "amount": 2993760.0,
+   "amount": 2967030.0,
    "over_cap": false
   },
   {
@@ -124,7 +124,7 @@
    "name": "수산인더스트리",
    "weight": 0.43,
    "shares": 127.0,
-   "amount": 2459990.0,
+   "amount": 2487930.0,
    "over_cap": false
   },
   {
@@ -132,15 +132,15 @@
    "name": "우진엔텍",
    "weight": 0.24,
    "shares": 179.0,
-   "amount": 1403360.0,
+   "amount": 1406940.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.42,
-   "shares": 2411424.0,
-   "amount": 2411424.0,
+   "shares": 2402989.0,
+   "amount": 2402989.0,
    "over_cap": false
   }
  ],
@@ -148,15 +148,15 @@
   "cap_pct": 25.0,
   "verified": true,
   "count": 1,
-  "total_sell": 11023166000,
+  "total_sell": 11208780000,
   "items": [
    {
     "code": "000720",
     "name": "현대건설",
-    "weight": 27.17,
+    "weight": 27.22,
     "cap_pct": 25.0,
-    "excess_pp": 2.17,
-    "sell_amount": 11023166000
+    "excess_pp": 2.22,
+    "sell_amount": 11208780000
    }
   ]
  },

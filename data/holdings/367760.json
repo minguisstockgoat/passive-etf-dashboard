@@ -3,64 +3,64 @@
  "name": "RISE 네트워크인프라",
  "manager": "RISE",
  "source": "KB RISE",
- "asof": "2026-12-22",
- "total_weight": 99.88,
+ "asof": "2026-12-23",
+ "total_weight": 99.89,
  "count": 19,
  "holdings": [
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 20.18,
+   "weight": 19.9,
    "shares": 443.0,
-   "amount": 443000000.0,
-   "over_cap": true
+   "amount": 417749000.0,
+   "over_cap": false
   },
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 19.53,
+   "weight": 19.68,
    "shares": 2310.0,
-   "amount": 428736000.0,
+   "amount": 413259000.0,
    "over_cap": false
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 19.32,
+   "weight": 19.14,
    "shares": 340.0,
-   "amount": 423980000.0,
+   "amount": 401880000.0,
    "over_cap": false
   },
   {
    "code": "011070",
    "name": "LG이노텍",
-   "weight": 12.78,
+   "weight": 13.2,
    "shares": 825.0,
-   "amount": 280500000.0,
+   "amount": 277200000.0,
    "over_cap": false
   },
   {
    "code": "007660",
    "name": "이수페타시스",
-   "weight": 11.57,
+   "weight": 11.42,
    "shares": 3210.0,
-   "amount": 253911000.0,
+   "amount": 239787000.0,
    "over_cap": false
   },
   {
    "code": "080220",
    "name": "제주반도체",
-   "weight": 4.29,
+   "weight": 4.15,
    "shares": 1730.0,
-   "amount": 94112000.0,
+   "amount": 87192000.0,
    "over_cap": false
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 3.72,
+   "weight": 3.76,
    "shares": 974.0,
-   "amount": 81718600.0,
+   "amount": 78991400.0,
    "over_cap": false
   },
   {
@@ -68,23 +68,23 @@
    "name": "케이엠더블유",
    "weight": 1.98,
    "shares": 1695.0,
-   "amount": 43561500.0,
+   "amount": 41612250.0,
    "over_cap": false
   },
   {
    "code": "050890",
    "name": "쏠리드",
-   "weight": 1.62,
+   "weight": 1.67,
    "shares": 3195.0,
-   "amount": 35464500.0,
+   "amount": 34985250.0,
    "over_cap": false
   },
   {
    "code": "090460",
    "name": "비에이치",
-   "weight": 1.17,
+   "weight": 1.2,
    "shares": 1534.0,
-   "amount": 25740520.0,
+   "amount": 25157600.0,
    "over_cap": false
   },
   {
@@ -92,55 +92,55 @@
    "name": "디케이티",
    "weight": 0.77,
    "shares": 567.0,
-   "amount": 16981650.0,
+   "amount": 16159500.0,
    "over_cap": false
   },
   {
    "code": "138080",
    "name": "오이솔루션",
-   "weight": 0.65,
+   "weight": 0.64,
    "shares": 512.0,
-   "amount": 14259200.0,
+   "amount": 13542400.0,
    "over_cap": false
   },
   {
    "code": "008060",
    "name": "대덕",
-   "weight": 0.58,
+   "weight": 0.59,
    "shares": 961.0,
-   "amount": 12733250.0,
+   "amount": 12483390.0,
    "over_cap": false
   },
   {
    "code": "077500",
    "name": "유니퀘스트",
-   "weight": 0.41,
+   "weight": 0.42,
    "shares": 676.0,
-   "amount": 8970520.0,
+   "amount": 8720400.0,
    "over_cap": false
   },
   {
    "code": "091700",
    "name": "파트론",
-   "weight": 0.37,
+   "weight": 0.39,
    "shares": 2009.0,
-   "amount": 8126405.0,
+   "amount": 8116360.0,
    "over_cap": false
   },
   {
    "code": "115440",
    "name": "우리넷",
-   "weight": 0.31,
+   "weight": 0.33,
    "shares": 446.0,
-   "amount": 6832720.0,
+   "amount": 6890700.0,
    "over_cap": false
   },
   {
    "code": "122990",
    "name": "와이솔",
-   "weight": 0.28,
+   "weight": 0.3,
    "shares": 940.0,
-   "amount": 6232200.0,
+   "amount": 6204000.0,
    "over_cap": false
   },
   {
@@ -148,7 +148,7 @@
    "name": "다산네트웍스",
    "weight": 0.24,
    "shares": 1774.0,
-   "amount": 5242170.0,
+   "amount": 5091380.0,
    "over_cap": false
   },
   {
@@ -156,26 +156,11 @@
    "name": "머큐리",
    "weight": 0.11,
    "shares": 506.0,
-   "amount": 2418680.0,
+   "amount": 2332660.0,
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 20.0,
-  "verified": true,
-  "count": 1,
-  "total_sell": 864283500,
-  "items": [
-   {
-    "code": "009150",
-    "name": "삼성전기",
-    "weight": 20.18,
-    "cap_pct": 20.0,
-    "excess_pp": 0.18,
-    "sell_amount": 864283500
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

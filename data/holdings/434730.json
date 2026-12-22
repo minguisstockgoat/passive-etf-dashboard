@@ -3,54 +3,54 @@
  "name": "HANARO 원자력iSelect",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-21",
- "total_weight": 99.48,
+ "asof": "2026-12-22",
+ "total_weight": 99.49,
  "count": 15,
  "holdings": [
   {
    "code": "034020",
    "name": "두산에너빌리티",
-   "weight": 24.99,
+   "weight": 25.33,
    "shares": 10277.0,
    "amount": 533376300.0,
-   "over_cap": false
+   "over_cap": true
   },
   {
    "code": "267260",
    "name": "HD현대일렉트릭",
-   "weight": 15.68,
+   "weight": 15.42,
    "shares": 586.0,
-   "amount": 334606000.0,
+   "amount": 324644000.0,
    "over_cap": false
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 14.49,
+   "weight": 14.43,
    "shares": 1973.0,
-   "amount": 309169100.0,
+   "amount": 303842000.0,
    "over_cap": false
   },
   {
    "code": "298040",
    "name": "효성중공업",
-   "weight": 14.07,
+   "weight": 14.15,
    "shares": 135.0,
-   "amount": 300240000.0,
+   "amount": 297945000.0,
    "over_cap": false
   },
   {
    "code": "015760",
    "name": "한국전력",
-   "weight": 10.11,
+   "weight": 9.91,
    "shares": 7946.0,
-   "amount": 215733900.0,
+   "amount": 208582500.0,
    "over_cap": false
   },
   {
    "code": "000720",
    "name": "현대건설",
-   "weight": 7.48,
+   "weight": 7.58,
    "shares": 1895.0,
    "amount": 159559000.0,
    "over_cap": false
@@ -58,17 +58,17 @@
   {
    "code": "047040",
    "name": "대우건설",
-   "weight": 2.77,
+   "weight": 2.74,
    "shares": 5086.0,
-   "amount": 59150180.0,
+   "amount": 57624380.0,
    "over_cap": false
   },
   {
    "code": "062040",
    "name": "산일전기",
-   "weight": 2.27,
+   "weight": 2.23,
    "shares": 340.0,
-   "amount": 48450000.0,
+   "amount": 47022000.0,
    "over_cap": false
   },
   {
@@ -76,7 +76,7 @@
    "name": "일진전기",
    "weight": 1.82,
    "shares": 615.0,
-   "amount": 38929500.0,
+   "amount": 38376000.0,
    "over_cap": false
   },
   {
@@ -84,31 +84,31 @@
    "name": "한전기술",
    "weight": 1.68,
    "shares": 463.0,
-   "amount": 35789900.0,
+   "amount": 35280600.0,
    "over_cap": false
   },
   {
    "code": "032820",
    "name": "우리기술",
-   "weight": 1.6,
+   "weight": 1.57,
    "shares": 4156.0,
-   "amount": 34162320.0,
-   "over_cap": false
-  },
-  {
-   "code": "051600",
-   "name": "한전KPS",
-   "weight": 0.95,
-   "shares": 557.0,
-   "amount": 20330500.0,
+   "amount": 33081760.0,
    "over_cap": false
   },
   {
    "code": "083650",
    "name": "비에이치아이",
-   "weight": 0.92,
+   "weight": 1.01,
    "shares": 479.0,
-   "amount": 19734800.0,
+   "amount": 21267600.0,
+   "over_cap": false
+  },
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "weight": 0.97,
+   "shares": 557.0,
+   "amount": 20414050.0,
    "over_cap": false
   },
   {
@@ -116,7 +116,7 @@
    "name": "태광",
    "weight": 0.41,
    "shares": 341.0,
-   "amount": 8763700.0,
+   "amount": 8661400.0,
    "over_cap": false
   },
   {
@@ -124,11 +124,26 @@
    "name": "SNT에너지",
    "weight": 0.24,
    "shares": 189.0,
-   "amount": 5140800.0,
+   "amount": 5121900.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 25.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 1516224600,
+  "items": [
+   {
+    "code": "034020",
+    "name": "두산에너빌리티",
+    "weight": 25.33,
+    "cap_pct": 25.0,
+    "excess_pp": 0.33,
+    "sell_amount": 1516224600
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.25,
   "index_exception": false,
