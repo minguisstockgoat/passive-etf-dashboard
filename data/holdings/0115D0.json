@@ -3,72 +3,72 @@
  "name": "KODEX 조선TOP10",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-23",
- "total_weight": 100.0,
+ "asof": "2026-12-24",
+ "total_weight": 99.99,
  "count": 10,
  "holdings": [
   {
    "code": "009540",
    "name": "HD한국조선해양",
-   "weight": 21.82,
+   "weight": 22.12,
    "shares": 215.0,
-   "amount": 57297500.0,
-   "over_cap": false
+   "amount": 58802500.0,
+   "over_cap": true
   },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 21.78,
+   "weight": 21.85,
    "shares": 1100.0,
-   "amount": 57200000.0,
+   "amount": 58080000.0,
    "over_cap": false
   },
   {
    "code": "329180",
    "name": "HD현대중공업",
-   "weight": 21.43,
+   "weight": 21.36,
    "shares": 201.0,
-   "amount": 56280000.0,
+   "amount": 56782500.0,
    "over_cap": false
   },
   {
    "code": "010140",
    "name": "삼성중공업",
-   "weight": 19.32,
+   "weight": 19.17,
    "shares": 3159.0,
-   "amount": 50733540.0,
+   "amount": 50954670.0,
    "over_cap": false
   },
   {
    "code": "082740",
    "name": "한화엔진",
-   "weight": 5.97,
+   "weight": 5.79,
    "shares": 510.0,
-   "amount": 15682500.0,
+   "amount": 15402000.0,
    "over_cap": false
   },
   {
    "code": "071970",
    "name": "HD현대마린엔진",
-   "weight": 4.02,
+   "weight": 3.97,
    "shares": 267.0,
-   "amount": 10546500.0,
+   "amount": 10559850.0,
    "over_cap": false
   },
   {
    "code": "443060",
    "name": "HD현대마린솔루션",
-   "weight": 2.08,
+   "weight": 2.1,
    "shares": 27.0,
-   "amount": 5454000.0,
+   "amount": 5589000.0,
    "over_cap": false
   },
   {
    "code": "097230",
    "name": "HJ중공업",
-   "weight": 1.85,
+   "weight": 1.9,
    "shares": 399.0,
-   "amount": 4847850.0,
+   "amount": 5063310.0,
    "over_cap": false
   },
   {
@@ -76,7 +76,7 @@
    "name": "대한조선",
    "weight": 1.27,
    "shares": 83.0,
-   "amount": 3332450.0,
+   "amount": 3373950.0,
    "over_cap": false
   },
   {
@@ -84,11 +84,26 @@
    "name": "한국카본",
    "weight": 0.46,
    "shares": 89.0,
-   "amount": 1195270.0,
+   "amount": 1221970.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 22.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 169653900,
+  "items": [
+   {
+    "code": "009540",
+    "name": "HD한국조선해양",
+    "weight": 22.12,
+    "cap_pct": 22.0,
+    "excess_pp": 0.12,
+    "sell_amount": 169653900
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.22,
   "index_exception": false,

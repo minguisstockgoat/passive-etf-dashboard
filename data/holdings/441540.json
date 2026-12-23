@@ -3,80 +3,80 @@
  "name": "HANARO Fn조선해운",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-22",
- "total_weight": 99.73,
+ "asof": "2026-12-23",
+ "total_weight": 99.74,
  "count": 15,
  "holdings": [
   {
    "code": "329180",
    "name": "HD현대중공업",
-   "weight": 15.29,
+   "weight": 15.2,
    "shares": 588.0,
-   "amount": 164640000.0,
-   "over_cap": true
-  },
-  {
-   "code": "010140",
-   "name": "삼성중공업",
-   "weight": 15.02,
-   "shares": 10073.0,
-   "amount": 161772380.0,
+   "amount": 166110000.0,
    "over_cap": true
   },
   {
    "code": "009540",
    "name": "HD한국조선해양",
-   "weight": 14.9,
+   "weight": 15.07,
    "shares": 602.0,
-   "amount": 160433000.0,
-   "over_cap": false
+   "amount": 164647000.0,
+   "over_cap": true
   },
   {
    "code": "011200",
    "name": "HMM",
-   "weight": 14.89,
+   "weight": 14.93,
    "shares": 6782.0,
-   "amount": 160394300.0,
+   "amount": 163107100.0,
+   "over_cap": false
+  },
+  {
+   "code": "010140",
+   "name": "삼성중공업",
+   "weight": 14.87,
+   "shares": 10073.0,
+   "amount": 162477490.0,
    "over_cap": false
   },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 14.75,
+   "weight": 14.76,
    "shares": 3055.0,
-   "amount": 158860000.0,
+   "amount": 161304000.0,
    "over_cap": false
   },
   {
    "code": "443060",
    "name": "HD현대마린솔루션",
-   "weight": 9.45,
+   "weight": 9.55,
    "shares": 504.0,
-   "amount": 101808000.0,
+   "amount": 104328000.0,
    "over_cap": false
   },
   {
    "code": "082740",
    "name": "한화엔진",
-   "weight": 4.11,
+   "weight": 3.98,
    "shares": 1440.0,
-   "amount": 44280000.0,
+   "amount": 43488000.0,
    "over_cap": false
   },
   {
    "code": "028670",
    "name": "팬오션",
-   "weight": 3.05,
+   "weight": 3.09,
    "shares": 6290.0,
-   "amount": 32833800.0,
+   "amount": 33714400.0,
    "over_cap": false
   },
   {
    "code": "071970",
    "name": "HD현대마린엔진",
-   "weight": 2.12,
+   "weight": 2.09,
    "shares": 577.0,
-   "amount": 22791500.0,
+   "amount": 22820350.0,
    "over_cap": false
   },
   {
@@ -84,31 +84,31 @@
    "name": "대한조선",
    "weight": 1.89,
    "shares": 508.0,
-   "amount": 20396200.0,
+   "amount": 20650200.0,
    "over_cap": false
   },
   {
    "code": "097230",
    "name": "HJ중공업",
-   "weight": 1.36,
+   "weight": 1.4,
    "shares": 1204.0,
-   "amount": 14628600.0,
+   "amount": 15278760.0,
    "over_cap": false
   },
   {
    "code": "017960",
    "name": "한국카본",
-   "weight": 1.03,
+   "weight": 1.04,
    "shares": 824.0,
-   "amount": 11066320.0,
+   "amount": 11313520.0,
    "over_cap": false
   },
   {
    "code": "005880",
    "name": "대한해운",
-   "weight": 0.73,
+   "weight": 0.74,
    "shares": 4050.0,
-   "amount": 7836750.0,
+   "amount": 8120250.0,
    "over_cap": false
   },
   {
@@ -116,15 +116,15 @@
    "name": "STX엔진",
    "weight": 0.57,
    "shares": 399.0,
-   "amount": 6140610.0,
+   "amount": 6224400.0,
    "over_cap": false
   },
   {
    "code": "460930",
    "name": "현대힘스",
-   "weight": 0.57,
+   "weight": 0.56,
    "shares": 594.0,
-   "amount": 6088500.0,
+   "amount": 6136020.0,
    "over_cap": false
   }
  ],
@@ -132,23 +132,23 @@
   "cap_pct": 15.0,
   "verified": true,
   "count": 2,
-  "total_sell": 166237500,
+  "total_sell": 147150000,
   "items": [
    {
     "code": "329180",
     "name": "HD현대중공업",
-    "weight": 15.29,
+    "weight": 15.2,
     "cap_pct": 15.0,
-    "excess_pp": 0.29,
-    "sell_amount": 155512500
+    "excess_pp": 0.2,
+    "sell_amount": 109000000
    },
    {
-    "code": "010140",
-    "name": "삼성중공업",
-    "weight": 15.02,
+    "code": "009540",
+    "name": "HD한국조선해양",
+    "weight": 15.07,
     "cap_pct": 15.0,
-    "excess_pp": 0.02,
-    "sell_amount": 10725000
+    "excess_pp": 0.07,
+    "sell_amount": 38150000
    }
   ]
  },

@@ -3,62 +3,62 @@
  "name": "HANARO 전력설비투자",
  "manager": "HANARO",
  "source": "NH아문디 HANARO",
- "asof": "2026-12-22",
- "total_weight": 99.45,
+ "asof": "2026-12-23",
+ "total_weight": 99.41,
  "count": 13,
  "holdings": [
   {
    "code": "267260",
    "name": "HD현대일렉트릭",
-   "weight": 20.81,
+   "weight": 20.39,
    "shares": 619.0,
-   "amount": 342926000.0,
+   "amount": 340450000.0,
    "over_cap": true
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 20.1,
+   "weight": 20.05,
    "shares": 2150.0,
-   "amount": 331100000.0,
+   "amount": 334755000.0,
    "over_cap": true
   },
   {
    "code": "298040",
    "name": "효성중공업",
-   "weight": 19.96,
+   "weight": 19.72,
    "shares": 149.0,
-   "amount": 328843000.0,
+   "amount": 329290000.0,
    "over_cap": false
   },
   {
    "code": "006260",
    "name": "LS",
-   "weight": 11.2,
+   "weight": 11.67,
    "shares": 829.0,
-   "amount": 184452500.0,
+   "amount": 194815000.0,
    "over_cap": false
   },
   {
    "code": "001440",
    "name": "대한전선",
-   "weight": 7.0,
+   "weight": 7.04,
    "shares": 5595.0,
-   "amount": 115257000.0,
+   "amount": 117495000.0,
    "over_cap": false
   },
   {
    "code": "062040",
    "name": "산일전기",
-   "weight": 5.45,
+   "weight": 5.36,
    "shares": 649.0,
-   "amount": 89756700.0,
+   "amount": 89432200.0,
    "over_cap": false
   },
   {
    "code": "103590",
    "name": "일진전기",
-   "weight": 4.45,
+   "weight": 4.39,
    "shares": 1174.0,
    "amount": 73257600.0,
    "over_cap": false
@@ -66,9 +66,9 @@
   {
    "code": "000500",
    "name": "가온전선",
-   "weight": 3.84,
+   "weight": 3.8,
    "shares": 278.0,
-   "amount": 63245000.0,
+   "amount": 63384000.0,
    "over_cap": false
   },
   {
@@ -76,23 +76,15 @@
    "name": "대원전선",
    "weight": 1.78,
    "shares": 2702.0,
-   "amount": 29262660.0,
+   "amount": 29776040.0,
    "over_cap": false
   },
   {
    "code": "229640",
    "name": "LS에코에너지",
-   "weight": 1.31,
+   "weight": 1.67,
    "shares": 543.0,
-   "amount": 21502800.0,
-   "over_cap": false
-  },
-  {
-   "code": "417200",
-   "name": "LS머트리얼즈",
-   "weight": 1.23,
-   "shares": 1898.0,
-   "amount": 20251660.0,
+   "amount": 27910200.0,
    "over_cap": false
   },
   {
@@ -100,7 +92,15 @@
    "name": "제룡전기",
    "weight": 1.23,
    "shares": 530.0,
-   "amount": 20219500.0,
+   "amount": 20590500.0,
+   "over_cap": false
+  },
+  {
+   "code": "417200",
+   "name": "LS머트리얼즈",
+   "weight": 1.22,
+   "shares": 1898.0,
+   "amount": 20403500.0,
    "over_cap": false
   },
   {
@@ -108,7 +108,7 @@
    "name": "LS마린솔루션",
    "weight": 1.09,
    "shares": 771.0,
-   "amount": 17887200.0,
+   "amount": 18272700.0,
    "over_cap": false
   }
  ],
@@ -116,23 +116,23 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 2,
-  "total_sell": 1048183500,
+  "total_sell": 514360000,
   "items": [
    {
     "code": "267260",
     "name": "HD현대일렉트릭",
-    "weight": 20.81,
+    "weight": 20.39,
     "cap_pct": 20.0,
-    "excess_pp": 0.81,
-    "sell_amount": 932998500
+    "excess_pp": 0.39,
+    "sell_amount": 455910000
    },
    {
     "code": "010120",
     "name": "LS ELECTRIC",
-    "weight": 20.1,
+    "weight": 20.05,
     "cap_pct": 20.0,
-    "excess_pp": 0.1,
-    "sell_amount": 115185000
+    "excess_pp": 0.05,
+    "sell_amount": 58450000
    }
   ]
  },
