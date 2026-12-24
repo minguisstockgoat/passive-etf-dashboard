@@ -2,105 +2,113 @@
  "ticker": "0000J0",
  "name": "PLUS 한화그룹주",
  "manager": "PLUS",
- "source": "한화 PLUS",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-24",
- "total_weight": 99.76,
- "count": 12,
+ "total_weight": 99.98,
+ "count": 13,
  "holdings": [
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 20.1894,
+   "weight": 20.17,
    "shares": 288.0,
-   "amount": 0.0,
+   "amount": 212256000.0,
    "over_cap": true
   },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 19.6991,
+   "weight": 19.59,
    "shares": 3949.0,
-   "amount": 0.0,
+   "amount": 206137800.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 19.0436,
+   "weight": 19.13,
    "shares": 2843.0,
-   "amount": 0.0,
+   "amount": 201284400.0,
    "over_cap": false
   },
   {
    "code": "009830",
    "name": "한화솔루션",
-   "weight": 11.8989,
+   "weight": 11.89,
    "shares": 5610.0,
-   "amount": 0.0,
+   "amount": 125103000.0,
    "over_cap": false
   },
   {
    "code": "000880",
    "name": "한화",
-   "weight": 7.2385,
+   "weight": 7.22,
    "shares": 781.0,
-   "amount": 0.0,
+   "amount": 75991300.0,
    "over_cap": false
   },
   {
    "code": "082740",
    "name": "한화엔진",
-   "weight": 6.2228,
+   "weight": 6.16,
    "shares": 2181.0,
-   "amount": 0.0,
+   "amount": 64775700.0,
    "over_cap": false
   },
   {
    "code": "489790",
    "name": "한화비전",
-   "weight": 5.6015,
+   "weight": 5.59,
    "shares": 1319.0,
-   "amount": 0.0,
+   "amount": 58761450.0,
    "over_cap": false
   },
   {
    "code": "088350",
    "name": "한화생명",
-   "weight": 5.3019,
+   "weight": 5.43,
    "shares": 14100.0,
-   "amount": 0.0,
+   "amount": 57175500.0,
    "over_cap": false
   },
   {
    "code": "003530",
    "name": "한화투자증권",
-   "weight": 1.5872,
+   "weight": 1.62,
    "shares": 4504.0,
-   "amount": 0.0,
+   "amount": 17047640.0,
    "over_cap": false
   },
   {
    "code": "000370",
    "name": "한화손해보험",
-   "weight": 1.5466,
+   "weight": 1.52,
    "shares": 2080.0,
-   "amount": 0.0,
+   "amount": 16016000.0,
    "over_cap": false
   },
   {
    "code": "0220W0",
    "name": "한화머시너리앤서비스홀딩스",
-   "weight": 0.7684,
+   "weight": 0.76,
    "shares": 1238.0,
-   "amount": 0.0,
+   "amount": 8034620.0,
    "over_cap": false
   },
   {
    "code": "452260",
    "name": "한화갤러리아",
-   "weight": 0.6624,
+   "weight": 0.66,
    "shares": 3454.0,
-   "amount": 0.0,
+   "amount": 6959810.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.24,
+   "shares": 0.0,
+   "amount": 2537331.0,
    "over_cap": false
   }
  ],
@@ -108,15 +116,15 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 1,
-  "total_sell": 166242982,
+  "total_sell": 149213250,
   "items": [
    {
     "code": "012450",
     "name": "한화에어로스페이스",
-    "weight": 20.189,
+    "weight": 20.17,
     "cap_pct": 20.0,
-    "excess_pp": 0.189,
-    "sell_amount": 166242982
+    "excess_pp": 0.17,
+    "sell_amount": 149213250
    }
   ]
  },

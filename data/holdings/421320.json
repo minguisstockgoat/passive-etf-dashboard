@@ -2,169 +2,169 @@
  "ticker": "421320",
  "name": "PLUS 우주항공",
  "manager": "PLUS",
- "source": "한화 PLUS",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-24",
- "total_weight": 99.79,
- "count": 15,
+ "total_weight": 100.01,
+ "count": 16,
  "holdings": [
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 13.2625,
+   "weight": 13.8,
    "shares": 2221.0,
-   "amount": 0.0,
+   "amount": 199223700.0,
    "over_cap": true
   },
   {
    "code": "099320",
    "name": "쎄트렉아이",
-   "weight": 13.2532,
+   "weight": 13.79,
    "shares": 2022.0,
-   "amount": 0.0,
+   "amount": 199167000.0,
    "over_cap": true
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 11.0456,
+   "weight": 10.41,
    "shares": 5546.0,
-   "amount": 0.0,
+   "amount": 150296600.0,
    "over_cap": true
   },
   {
    "code": "189300",
    "name": "인텔리안테크",
-   "weight": 10.0206,
+   "weight": 9.85,
    "shares": 2029.0,
-   "amount": 0.0,
-   "over_cap": true
+   "amount": 142232900.0,
+   "over_cap": false
   },
   {
    "code": "295310",
    "name": "에이치브이엠",
-   "weight": 8.9381,
+   "weight": 9.17,
    "shares": 1717.0,
-   "amount": 0.0,
+   "amount": 132380700.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 8.8709,
+   "weight": 8.73,
    "shares": 1781.0,
-   "amount": 0.0,
+   "amount": 126094800.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 8.2583,
+   "weight": 8.02,
    "shares": 269.0,
-   "amount": 0.0,
+   "amount": 115804500.0,
    "over_cap": false
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 7.8712,
+   "weight": 7.71,
    "shares": 151.0,
-   "amount": 0.0,
+   "amount": 111287000.0,
    "over_cap": false
   },
   {
    "code": "368770",
    "name": "파이버프로",
-   "weight": 5.2264,
+   "weight": 5.19,
    "shares": 6123.0,
-   "amount": 0.0,
+   "amount": 74945520.0,
    "over_cap": false
   },
   {
    "code": "211270",
    "name": "AP위성",
-   "weight": 3.1865,
+   "weight": 3.12,
    "shares": 3226.0,
-   "amount": 0.0,
+   "amount": 45002700.0,
    "over_cap": false
   },
   {
    "code": "462350",
    "name": "이노스페이스",
-   "weight": 2.8332,
+   "weight": 2.87,
    "shares": 8082.0,
-   "amount": 0.0,
+   "amount": 41379840.0,
    "over_cap": false
   },
   {
    "code": "451760",
    "name": "컨텍",
-   "weight": 2.5518,
+   "weight": 2.55,
    "shares": 3379.0,
-   "amount": 0.0,
+   "amount": 36831100.0,
    "over_cap": false
   },
   {
    "code": "274090",
    "name": "켄코아에어로스페이스",
-   "weight": 2.115,
+   "weight": 2.23,
    "shares": 3072.0,
-   "amount": 0.0,
+   "amount": 32194560.0,
    "over_cap": false
   },
   {
    "code": "474170",
    "name": "루미르",
-   "weight": 1.2228,
+   "weight": 1.23,
    "shares": 2776.0,
-   "amount": 0.0,
+   "amount": 17738640.0,
    "over_cap": false
   },
   {
    "code": "361390",
    "name": "제노코",
-   "weight": 1.1369,
+   "weight": 1.14,
    "shares": 1458.0,
-   "amount": 0.0,
+   "amount": 16533720.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.2,
+   "shares": 0.0,
+   "amount": 2944975.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 4,
-  "total_sell": 17716025380,
+  "count": 3,
+  "total_sell": 18948560000,
   "items": [
    {
     "code": "218410",
     "name": "RFHIC",
-    "weight": 13.262,
+    "weight": 13.8,
     "cap_pct": 10.0,
-    "excess_pp": 3.262,
-    "sell_amount": 7621956580
+    "excess_pp": 3.8,
+    "sell_amount": 9000566000
    },
    {
     "code": "099320",
     "name": "쎄트렉아이",
-    "weight": 13.253,
+    "weight": 13.79,
     "cap_pct": 10.0,
-    "excess_pp": 3.253,
-    "sell_amount": 7600927270
+    "excess_pp": 3.79,
+    "sell_amount": 8976880300
    },
    {
     "code": "347700",
     "name": "스피어",
-    "weight": 11.046,
+    "weight": 10.41,
     "cap_pct": 10.0,
-    "excess_pp": 1.046,
-    "sell_amount": 2444073140
-   },
-   {
-    "code": "189300",
-    "name": "인텔리안테크",
-    "weight": 10.021,
-    "cap_pct": 10.0,
-    "excess_pp": 0.021,
-    "sell_amount": 49068390
+    "excess_pp": 0.41,
+    "sell_amount": 971113700
    }
   ]
  },

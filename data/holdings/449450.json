@@ -2,89 +2,97 @@
  "ticker": "449450",
  "name": "PLUS K방산",
  "manager": "PLUS",
- "source": "한화 PLUS",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-24",
- "total_weight": 99.85,
- "count": 10,
+ "total_weight": 100.0,
+ "count": 11,
  "holdings": [
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 19.8575,
+   "weight": 19.83,
    "shares": 196.0,
-   "amount": 0.0,
+   "amount": 144452000.0,
    "over_cap": false
   },
   {
    "code": "042660",
    "name": "한화오션",
-   "weight": 19.3572,
+   "weight": 19.24,
    "shares": 2685.0,
-   "amount": 0.0,
+   "amount": 140157000.0,
    "over_cap": false
   },
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 17.4322,
+   "weight": 17.35,
    "shares": 1167.0,
-   "amount": 0.0,
+   "amount": 126386100.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 13.3061,
+   "weight": 13.18,
    "shares": 223.0,
-   "amount": 0.0,
+   "amount": 96001500.0,
    "over_cap": false
   },
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 11.9248,
+   "weight": 12.01,
    "shares": 1198.0,
-   "amount": 0.0,
+   "amount": 87454000.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 11.5589,
+   "weight": 11.61,
    "shares": 1194.0,
-   "amount": 0.0,
+   "amount": 84535200.0,
    "over_cap": false
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 3.1801,
+   "weight": 3.37,
    "shares": 274.0,
-   "amount": 0.0,
+   "amount": 24577800.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.1743,
+   "weight": 2.18,
    "shares": 289.0,
-   "amount": 0.0,
+   "amount": 15866100.0,
    "over_cap": false
   },
   {
    "code": "003570",
    "name": "SNT다이내믹스",
-   "weight": 0.7878,
+   "weight": 0.8,
    "shares": 182.0,
-   "amount": 0.0,
+   "amount": 5796700.0,
    "over_cap": false
   },
   {
    "code": "484590",
    "name": "삼양컴텍",
-   "weight": 0.2756,
+   "weight": 0.28,
    "shares": 363.0,
-   "amount": 0.0,
+   "amount": 2011020.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.15,
+   "shares": 0.0,
+   "amount": 1065915.0,
    "over_cap": false
   }
  ],
