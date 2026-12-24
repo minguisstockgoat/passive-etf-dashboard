@@ -8,10 +8,13 @@ GitHub Actions·로컬 빌드에서 KRX_API_KEY(=AUTH_KEY 헤더)만 있으면 �
 """
 from __future__ import annotations
 import os
+import time
 import datetime as dt
 from typing import Optional
 
 import requests
+
+SCAN_RETRY_WAITS = (30, 60, 120, 240)  # 전 구간 오류일 때 재스캔 간격(합계 7.5분)
 
 ETF_URL = "https://data-dbg.krx.co.kr/svc/apis/etp/etf_bydd_trd"
 STOCK_URL = "https://data-dbg.krx.co.kr/svc/apis/sto/stk_bydd_trd"
@@ -90,21 +93,41 @@ def latest_etf_snapshot(asof: Optional[dt.date] = None, lookback: int = 10) -> t
       (2026-08-10 실제 사례: 16:10 KST 실행 → 매일 전전 영업일 데이터)
     ⚠ 휴장일에도 행을 돌려주는데 가격·시가총액이 빈 칸이다(상장좌수·지수명만 있음).
       2026-10-05(개천절 대체공휴일)를 기준일로 받아 시총이 전부 0 → 자동 확장 142종이
-      시총 필터에서 빠지고 큐레이션 32종만 남는 사고가 있었다. 시총이 채워진 날만 쓴다."""
-    d = asof or kst_today()
-    for _ in range(lookback):
-        if d.weekday() < 5:  # 월~금만 시도
-            bas = d.strftime("%Y%m%d")
-            try:
-                raw = fetch_etf_raw(bas)
-            except Exception:
-                raw = []
-            if raw and _has_prices(raw):
-                return bas, _norm_rows(raw)
-            if raw:
-                print(f"  ! KRX {bas}: 시가총액이 빈 행뿐(휴장일 자리표시) → 전 영업일로")
-        d -= dt.timedelta(days=1)
-    raise RuntimeError("최근 영업일 ETF 스냅샷을 찾지 못했습니다.")
+      시총 필터에서 빠지고 큐레이션 32종만 남는 사고가 있었다. 시총이 채워진 날만 쓴다.
+    ⚠ '데이터 없음'과 'API 오류'를 구분한다. 예전엔 오류도 빈 응답처럼 취급해
+      전 영업일로 넘어갔는데, 2026-12-24 20:40 KRX OPEN API 가 잠깐 200+비JSON/오류를
+      내자 10일 전부 '없음'으로 처리돼 통째로 실패했다. 이제 오류는 그 날짜에서
+      짧게 재시도하고, 그래도 전부 오류면 몇 분 쉬었다가 처음부터 다시 훑는다."""
+    for wait in (0, *SCAN_RETRY_WAITS):
+        if wait:
+            print(f"  ! KRX OPEN API 오류로 스냅샷 없음 → {wait}초 후 재시도 ({last_err})")
+            time.sleep(wait)
+        d = asof or kst_today()
+        last_err = ""
+        for _ in range(lookback):
+            if d.weekday() < 5:  # 월~금만 시도
+                bas = d.strftime("%Y%m%d")
+                raw = None
+                for day_wait in (0, 3, 10):
+                    if day_wait:
+                        time.sleep(day_wait)
+                    try:
+                        raw = fetch_etf_raw(bas)
+                        break
+                    except Exception as e:
+                        last_err = f"{bas} {type(e).__name__}: {str(e)[:80]}"
+                if raw is None:
+                    # 오류 난 날짜를 건너뛰고 전 영업일로 가면 '성공'처럼 보이지만
+                    # 며칠 묵은 기준일로 배포된다. 이 스캔은 포기하고 쉬었다 처음부터.
+                    break
+                if raw and _has_prices(raw):
+                    return bas, _norm_rows(raw)
+                if raw:
+                    print(f"  ! KRX {bas}: 시가총액이 빈 행뿐(휴장일 자리표시) → 전 영업일로")
+            d -= dt.timedelta(days=1)
+        if not last_err:
+            break  # 오류 없이 정말 데이터가 없는 경우 — 기다려도 소용없다
+    raise RuntimeError(f"최근 영업일 ETF 스냅샷을 찾지 못했습니다. (마지막 오류: {last_err or '없음'})")
 
 
 if __name__ == "__main__":
