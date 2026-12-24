@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일정·비중 제한 · ETF 리밸런싱</title>
+<meta name="description" content="국내주식형 패시브 ETF와 관심 ETF의 정기변경 일정·시가총액·구성종목·비중 cap 규제를 정리한 대시보드">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/daily.css"><link rel="stylesheet" href="assets/window.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>ETF 리밸런싱 <small style="font-size:14px;color:var(--muted);font-weight:700">일정·비중 제한</small></h1>
+      <div class="sub" id="sub">국내주식형 패시브 ETF의 정기변경 일정 · 시가총액 · 구성종목(PDF) · 비중 cap 규제를 정리합니다.</div>
+    </div>
+    <div class="top-right">
+      <div class="asof" id="asof">불러오는 중…</div>
+      <button class="btn" id="refresh"><span id="refresh-ic">↻</span> 실시간 갱신</button>
+    </div>
+  </header>
+
+  <nav class="unified-nav" aria-label="ETF 메뉴"><a href="index.html">리밸런싱 윈도우</a><a class="selected" href="schedule.html">일정·비중 제한</a><a href="daily.html">일간 구성 변화</a><a href="daily.html?watch=1">관심 ETF 20종</a><a href="impact.html">영향 보고서</a></nav>
+  <section class="filters" id="filters">
+    <div class="fg">
+      <label>유형 (섹터·테마 여부)</label>
+      <div class="seg" id="f-type">
+        <button data-v="all" class="on">전체</button>
+        <button data-v="theme">섹터·테마</button>
+        <button data-v="market">시장대표</button>
+      </div>
+      <div class="chips" id="f-cat" style="margin-top:2px"></div>
+    </div>
+    <div class="fg">
+      <label>시가총액 범위 <span class="unit">(억원)</span></label>
+      <div class="range">
+        <input type="number" id="f-min" placeholder="300" inputmode="numeric">
+        <span>~</span>
+        <input type="number" id="f-max" placeholder="제한없음" inputmode="numeric">
+      </div>
+    </div>
+    <div class="fg">
+      <label>정기변경 임박 <span class="unit">(수시·미확인 제외)</span></label>
+      <div class="seg" id="f-due">
+        <button data-v="0" class="on">전체</button>
+        <button data-v="14">2주 이내</button>
+        <button data-v="31">1개월</button>
+        <button data-v="93">3개월</button>
+      </div>
+    </div>
+    <div class="fg">
+      <label>정기변경 월</label>
+      <div class="chips" id="f-month"></div>
+    </div>
+    <div class="fg">
+      <label>운용사</label>
+      <div class="chips" id="f-mgr"></div>
+    </div>
+    <div class="fg reset">
+      <button id="f-reset">필터 초기화</button>
+    </div>
+  </section>
+
+  <div class="listbar">
+    <div class="count" id="count"></div>
+    <input class="search" id="search" type="search" placeholder="ETF명·기초지수 검색" autocomplete="off">
+  </div>
+
+  <div class="card">
+    <div class="tbl-scroll">
+      <table id="tbl">
+        <thead>
+          <tr>
+            <th data-sort="name">ETF명</th>
+            <th data-sort="schedule_label" class="hide-sm">정기변경 일정</th>
+            <th data-sort="rebal">다음 정기변경</th>
+            <th data-sort="market_cap" class="num">시가총액</th>
+            <th data-sort="manager" class="hide-sm">운용사</th>
+          </tr>
+        </thead>
+        <tbody id="rows"><tr><td colspan="5" class="loading">데이터를 불러오는 중…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="disc" id="regnote"></div>
+    <div style="margin-top:10px">
+      <b>데이터 출처</b> · 시가총액/상장좌수/기초지수: KRX 정보데이터시스템 OPEN API(ETF 일별매매정보) ·
+      구성종목(PDF): 각 운용사 공식 공시 · 정기변경 일정: 지수 방법론(삼성증권 ETF 리밸런싱 자료 기준) 정리.
+      <br><b>다음 정기변경</b>은 정기변경 규칙(선물옵션 만기일 = 둘째 목요일 기준 D+n, 익주 첫 영업일, 월말 등)으로
+      계산한 <b>지수 변경 효력일 예상치</b>입니다. 영업일 계산에 <b>KRX 휴장일</b>(공휴일·근로자의날·연말 폐장일)을
+      반영했고(네이버 KOSPI 실거래일과 2024~2026 대조 완료), 사후 지정되는 <b>임시공휴일은 반영할 수 없습니다</b>.
+      ETF 의 실제 매매는 통상 효력일 직전 거래일 종가에 몰립니다. <span class="est-mark">~</span> 표시는 정기변경 규칙 자체가 자동추정인 종목입니다.
+      <br>실시간 갱신은 최신 스냅샷 재조회 + (장중) 네이버 실시간가 × 상장좌수로 시가총액을 추정합니다.
+      <b>KRX 종가 기준일</b>은 이 버튼으로 바뀌지 않습니다 — 평일 08:50·20:40 KST 자동 수집에서 제공 가능한 최신 자료를 반영합니다
+      (KRX OPEN API 가 마감 직후엔 아직 데이터를 공개하지 않아 저녁에 받습니다).
+      본 자료는 정보 제공 목적이며 투자 권유가 아닙니다.
+    </div>
+  </div>
+</div>
+<script src="assets/common.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -56,6 +56,9 @@ def main():
         command('collect_daily.py')
         command('build_data.py')
         command('daily_changes.py')
+        # 정기변경 윈도우 감시(사전 매매·분할 편출 신호). 실패해도 나머지 배포는 계속한다.
+        try:command('window_monitor.py',*(['--alert'] if a.publish else []),timeout=600)
+        except (subprocess.CalledProcessError,subprocess.TimeoutExpired):print('Window monitor failed; previous windows.json retained')
         impact_ok=True
         try:command('impact_data.py',timeout=600)
         except (subprocess.CalledProcessError,subprocess.TimeoutExpired):
