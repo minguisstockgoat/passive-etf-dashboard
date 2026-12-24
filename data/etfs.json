@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-23",
- "generated_at": "2026-12-25T00:56:45+09:00",
+ "generated_at": "2026-12-25T01:46:52+09:00",
  "count": 157,
  "min_cap_eok": 300,
  "reg_note": "자본시장법 시행령 §80 — 지수형 ETF는 동일종목을 자산의 30%까지 편입 가능. 기초지수 내 비중이 30%를 넘는 대표종목(예: 삼성전자)은 그 지수 비중까지 예외 허용. cap을 둔 테마·전략 지수는 정기변경 때 상한으로 재조정된다.",
@@ -817,8 +817,8 @@
    "shares": 100380000,
    "close": 21955.0,
    "nav": 21956.48,
-   "schedule_label": "6·12월 D+4",
-   "schedule_detail": "6·12월 만기일 +4 영업일 지수변경",
+   "schedule_label": "6·12월 D+4 (D+2부터 3일 분할)",
+   "schedule_detail": "만기 뒤 2·3번째 영업일에 각 3~4%p 선매매 후 4번째 영업일에 본 매매(15~19%p). 실측 2026-06-15·16·17, 12-14·15·16 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     6,
     12
@@ -1002,14 +1002,14 @@
    "auto": false,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "자본시장법 시행령 §80(지수 비중까지 예외 허용)",
-    "verified": true,
-    "note": "기초지수의 시가총액 비중을 그대로 복제한다. 단일종목이 30%를 넘어도 지수 내 비중이면 예외로 허용되며, ETF 차원의 강제 비중조절 대상이 아니다. 비중조절은 지수 정기변경 때 수행."
+    "single_cap": 0.2,
+    "index_exception": false,
+    "label": "단일종목 20% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "KODEX 200IT TR 과 같은 코스피200 정보기술 지수 — 정기변경 직후 최대 비중이 20~21% 로 묶인다. 실측: KODEX 200IT TR 2025-06 21.4%, 2025-12 20.8%, 2026-06 21.4/20.3%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
    "breach_summary": null,
@@ -1193,14 +1193,14 @@
    "auto": false,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "자본시장법 시행령 §80(지수 비중까지 예외 허용)",
-    "verified": true,
-    "note": "기초지수의 시가총액 비중을 그대로 복제한다. 단일종목이 30%를 넘어도 지수 내 비중이면 예외로 허용되며, ETF 차원의 강제 비중조절 대상이 아니다. 비중조절은 지수 정기변경 때 수행."
+    "single_cap": 0.25,
+    "index_exception": false,
+    "label": "단일종목 25% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "상한 없음으로 등록돼 있었으나 상위 2종목이 매번 25% 근처로 맞춰진다. 실측: 2026-03 24.6/24.6%, 2026-09 24.7/24.4%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
    "breach_summary": null,
@@ -2149,14 +2149,14 @@
    "auto": false,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "자본시장법 시행령 §80(지수 비중까지 예외 허용)",
-    "verified": true,
-    "note": "기초지수의 시가총액 비중을 그대로 복제한다. 단일종목이 30%를 넘어도 지수 내 비중이면 예외로 허용되며, ETF 차원의 강제 비중조절 대상이 아니다. 비중조절은 지수 정기변경 때 수행."
+    "single_cap": 0.25,
+    "index_exception": false,
+    "label": "단일종목 25% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "상한 없음으로 등록돼 있었으나 상위 2종목이 매번 25% 근처로 맞춰진다. 실측: 2024-06 25.2/24.8%, 2025-06 25.1/24.6%, 2026-06 25.7/24.4%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
    "breach_summary": null,
@@ -2903,13 +2903,13 @@
    "shares": 30900000,
    "close": 15745.0,
    "nav": 15834.5,
-   "schedule_label": "3·6·9·12월",
-   "schedule_detail": "분기 정기변경(3·6·9·12월, 선물만기 D+10 리밸런싱). 전력인프라 유니버스에서 LLM 키워드 스코어 상위 15종목. 개별종목 편입한도(Cap) 15%.",
+   "schedule_label": "1·4·7·10월 전월 말 D+11",
+   "schedule_detail": "분기 말(3·6·9·12월 말) 기준일 뒤 11번째 영업일에 PDF 반영. 실측 2026-01-16, 04-15, 07-15, 10-19 네 번 모두 일치. 옛 계산(분기 만기일 기준)은 오류 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
-    3,
-    6,
-    9,
-    12
+    1,
+    4,
+    7,
+    10
    ],
    "auto": true,
    "schedule_verified": true,
@@ -2927,12 +2927,12 @@
    "breach_summary": null,
    "rebalance": {
     "dates": [
-     "2027-03-25",
-     "2027-06-24",
-     "2027-09-28",
-     "2027-12-23"
+     "2027-01-18",
+     "2027-04-15",
+     "2027-07-15",
+     "2027-10-19"
     ],
-    "rule": "만기일 D+10",
+    "rule": "전월 말 D+11",
     "estimated": false
    },
    "links": {
@@ -3354,13 +3354,13 @@
    "shares": 56850000,
    "close": 7420.0,
    "nav": 7448.93,
-   "schedule_label": "1·4·7·10월",
-   "schedule_detail": "현대차(005380) 25% 고정 + 나머지 14종목 시총가중(동일종목 25% 상한). 비중결정 1·4·7·10월 말·수행 D+3",
+   "schedule_label": "2·5·8·11월 전월 말 D+4",
+   "schedule_detail": "1·4·7·10월 말 기준일 뒤 4번째 영업일에 PDF 반영. 실측 2026-08-06, 11-05. 옛 등록값(1·4·7·10월)은 한 달 어긋남 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
-    1,
-    4,
-    7,
-    10
+    2,
+    5,
+    8,
+    11
    ],
    "auto": true,
    "schedule_verified": true,
@@ -3378,12 +3378,12 @@
    "breach_summary": null,
    "rebalance": {
     "dates": [
-     "2027-02-03",
-     "2027-05-06",
-     "2027-08-04",
-     "2027-11-03"
+     "2027-02-04",
+     "2027-05-07",
+     "2027-08-05",
+     "2027-11-04"
     ],
-    "rule": "월말 기준 D+3",
+    "rule": "전월 말 D+4",
     "estimated": false
    },
    "links": {
@@ -3487,8 +3487,8 @@
    "shares": 6400000,
    "close": 59915.0,
    "nav": 59818.96,
-   "schedule_label": "5월",
-   "schedule_detail": "연1회 정기변경(5월 선물옵션 만기일 익주 두번째 영업일). [유동시총×현금배당총액] 스코어 상위 10종목, 스코어 비중방식, 개별종목 25% 캡.",
+   "schedule_label": "5월 D+4",
+   "schedule_detail": "5월 만기 뒤 4번째 영업일. 실측 2026-05-20(턴오버 19%p). 옛 등록값(익주 둘째 영업일)보다 하루 뒤 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     5
    ],
@@ -3508,10 +3508,10 @@
    "breach_summary": null,
    "rebalance": {
     "dates": [
-     "2027-05-18",
-     "2028-05-16"
+     "2027-05-19",
+     "2028-05-17"
     ],
-    "rule": "만기일 익주 둘째 영업일",
+    "rule": "만기일 D+4",
     "estimated": false
    },
    "links": {
@@ -3609,17 +3609,32 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "미래에셋 TIGER 조선TOP10 상품페이지 기초지수: '산출방식 시가총액 가중방식 · 정기변경 연 2회(6,12월)'",
-    "verified": true,
-    "note": "시가총액 가중 복제 — 별도 단일종목 상한 없음."
+    "single_cap": 0.25,
+    "index_exception": false,
+    "label": "단일종목 25% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "상한 없음으로 등록돼 있었으나 상위 종목이 25% 근처로 맞춰진다. 실측: 2025-12 25.2/24.5/23.9%, 2026-06 25.4%, 2026-12 24.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
-   "breach_summary": null,
+   "breach_summary": {
+    "cap_pct": 25.0,
+    "verified": false,
+    "count": 1,
+    "total_sell": 1281744750,
+    "items": [
+     {
+      "code": "329180",
+      "name": "HD현대중공업",
+      "weight": 25.34,
+      "cap_pct": 25.0,
+      "excess_pp": 0.34,
+      "sell_amount": 1281744750
+     }
+    ]
+   },
    "rebalance": {
     "dates": [
      "2027-06-11",
@@ -3669,17 +3684,32 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "미래에셋 TIGER K방산&우주 상품페이지: '산출방식 유동시가총액 가중방식 · 정기변경 연 4회(1,4,7,10월)'",
-    "verified": true,
-    "note": "시가총액 가중 복제 — 별도 단일종목 상한 없음."
+    "single_cap": 0.2,
+    "index_exception": false,
+    "label": "단일종목 20% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "상한 없음으로 등록돼 있었으나 상위 3종목이 매번 20% 근처로 맞춰진다. 실측: 2026-04 20.4/20.3/19.6%, 2026-07 21.0/20.4%, 2026-10 20.7/19.4/19.1%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
-   "breach_summary": null,
+   "breach_summary": {
+    "cap_pct": 20.0,
+    "verified": false,
+    "count": 1,
+    "total_sell": 9648928575,
+    "items": [
+     {
+      "code": "047810",
+      "name": "한국항공우주",
+      "weight": 22.61,
+      "cap_pct": 20.0,
+      "excess_pp": 2.61,
+      "sell_amount": 9648928575
+     }
+    ]
+   },
    "rebalance": {
     "dates": [
      "2027-01-18",
@@ -4031,7 +4061,7 @@
    "close": 5060.0,
    "nav": 5075.75,
    "schedule_label": "1·4·7·10월 전월 말 D+11",
-   "schedule_detail": "분기 말(3·6·9·12월 말) 기준일 이후 약 10영업일. 실측은 2026-10-19 한 번뿐(9/30 기준 +11영업일)이라 날짜는 ±1일 추정. 옛 계산(만기일 기준)은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
+   "schedule_detail": "분기 말 기준일 뒤 11번째 영업일에 PDF 반영. 실측 2026-10-19. 같은 방식의 RISE AI전력인프라가 네 번 연속 같은 날짜 규칙으로 확인됨 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     1,
     4,
@@ -4039,7 +4069,7 @@
     10
    ],
    "auto": true,
-   "schedule_verified": false,
+   "schedule_verified": true,
    "cap": {
     "single_cap": 0.25,
     "index_exception": false,
@@ -4086,7 +4116,7 @@
      "2027-10-19"
     ],
     "rule": "전월 말 D+11",
-    "estimated": true
+    "estimated": false
    },
    "links": {
     "code": "K55101EW2275",
@@ -5043,8 +5073,8 @@
    "shares": 6800000,
    "close": 25815.0,
    "nav": 25877.58,
-   "schedule_label": "5월",
-   "schedule_detail": "연1회, 4월말 종가 종목선정 → 5월 선물옵션 만기일 익주 두번째 영업일 정기변경. 대형종목(MKF중대형 유동시총 10%↑)=Min{25%,유동시총}, 나머지 8% 상한",
+   "schedule_label": "5월 D+4",
+   "schedule_detail": "5월 만기 뒤 4번째 영업일. 실측 2026-05-20(턴오버 34%p). 옛 등록값(익주 둘째 영업일)보다 하루 뒤 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     5
    ],
@@ -5067,10 +5097,10 @@
    "breach_summary": null,
    "rebalance": {
     "dates": [
-     "2027-05-18",
-     "2028-05-16"
+     "2027-05-19",
+     "2028-05-17"
     ],
-    "rule": "만기일 익주 둘째 영업일",
+    "rule": "만기일 D+4",
     "estimated": false
    },
    "links": {
@@ -5159,8 +5189,8 @@
    "shares": 5900000,
    "close": 28130.0,
    "nav": 28230.28,
-   "schedule_label": "6·12월",
-   "schedule_detail": "개별종목 10% 제한. 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
+   "schedule_label": "6·12월 D+2 (2일 분할)",
+   "schedule_detail": "만기 뒤 2번째·3번째 영업일 이틀에 절반씩. 실측 2025-12-15·16, 2026-06-15·16, 12-14·15 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     6,
     12
@@ -5168,56 +5198,17 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": 0.1,
+    "single_cap": 0.2,
     "index_exception": false,
-    "label": "단일종목 10% 상한",
-    "source": "FnGuide Solar & ESS Index Methodology v1.1: 10% 제한; 6·12월 D+2",
-    "verified": true,
-    "note": "개별종목 10% 제한. 5·11월말 선정, 6·12월 만기일 D+2 정기변경"
+    "label": "단일종목 20% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "옛 등록값 10% 는 현행과 다름. 실측: 2025-12 20.0/19.2%, 2026-06 25.0/18.1%, 2026-12 20.3/18.7%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
-   "breach_summary": {
-    "cap_pct": 10.0,
-    "verified": true,
-    "count": 4,
-    "total_sell": 40912525170,
-    "items": [
-     {
-      "code": "010060",
-      "name": "OCI홀딩스",
-      "weight": 19.785,
-      "cap_pct": 10.0,
-      "excess_pp": 9.785,
-      "sell_amount": 16239870950
-     },
-     {
-      "code": "009830",
-      "name": "한화솔루션",
-      "weight": 19.266,
-      "cap_pct": 10.0,
-      "excess_pp": 9.266,
-      "sell_amount": 15378502220
-     },
-     {
-      "code": "475150",
-      "name": "SK이터닉스",
-      "weight": 15.349,
-      "cap_pct": 10.0,
-      "excess_pp": 5.349,
-      "sell_amount": 8877574830
-     },
-     {
-      "code": "373220",
-      "name": "LG에너지솔루션",
-      "weight": 10.251,
-      "cap_pct": 10.0,
-      "excess_pp": 0.251,
-      "sell_amount": 416577170
-     }
-    ]
-   },
+   "breach_summary": null,
    "rebalance": {
     "dates": [
      "2027-06-14",
@@ -5267,45 +5258,45 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": 0.1,
+    "single_cap": 0.2,
     "index_exception": false,
-    "label": "단일종목 10% 상한",
-    "source": "KODEX 원자력SMR 방법론: '개별 종목 10% 실링 · 3·6·9·12월 옵션 만기일 익주 첫 영업일'",
-    "verified": true,
-    "note": "개별종목 10% 실링(복합기업 7%). 정기변경 분기(3·6·9·12월 옵션만기일 익주 첫 영업일)"
+    "label": "단일종목 20% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "옛 등록값 10% 는 현행과 다름. 실측: 2026-03 20.2/19.9/19.7%, 2026-09 20.6/20.2/19.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
    "breach_summary": {
-    "cap_pct": 10.0,
-    "verified": true,
+    "cap_pct": 20.0,
+    "verified": false,
     "count": 3,
-    "total_sell": 55455689800,
+    "total_sell": 5689889800,
     "items": [
      {
       "code": "083650",
       "name": "비에이치아이",
       "weight": 22.6,
-      "cap_pct": 10.0,
-      "excess_pp": 12.6,
-      "sell_amount": 20901636000
+      "cap_pct": 20.0,
+      "excess_pp": 2.6,
+      "sell_amount": 4313036000
      },
      {
       "code": "000720",
       "name": "현대건설",
       "weight": 20.57,
-      "cap_pct": 10.0,
-      "excess_pp": 10.57,
-      "sell_amount": 17534150200
+      "cap_pct": 20.0,
+      "excess_pp": 0.57,
+      "sell_amount": 945550200
      },
      {
       "code": "034020",
       "name": "두산에너빌리티",
       "weight": 20.26,
-      "cap_pct": 10.0,
-      "excess_pp": 10.26,
-      "sell_amount": 17019903600
+      "cap_pct": 20.0,
+      "excess_pp": 0.26,
+      "sell_amount": 431303600
      }
     ]
    },
@@ -5431,14 +5422,14 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": null,
-    "index_exception": true,
-    "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-    "source": "자본시장법 시행령 §80(지수 비중까지 예외 허용)",
-    "verified": true,
-    "note": "기초지수 시가총액 비중을 그대로 복제. 강제 비중조절 대상 아님(지수 정기변경 시 조정)."
+    "single_cap": 0.2,
+    "index_exception": false,
+    "label": "단일종목 20% 상한 (실측 추정)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "상한 없음으로 등록돼 있었으나 정기변경 직후 최대 비중이 20~21% 로 묶인다. 실측: 2025-06 21.4%, 2025-12 20.8/19.5%, 2026-06 21.4/20.3%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
    "breach_summary": null,
@@ -6889,40 +6880,17 @@
    "auto": true,
    "schedule_verified": true,
    "cap": {
-    "single_cap": 0.1,
+    "single_cap": null,
     "index_exception": false,
-    "label": "단일종목 10% 상한",
-    "source": "FnGuide Value&Growth Index Methodology Book v1.2: 비중 10% 초과 종목 Ceiling; 6·12월 익주 첫 영업일 정기변경",
-    "verified": true,
-    "note": "5·11월말 선정, 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경(스타일 지수)"
+    "label": "상한 확인 요 (실측상 10% 초과)",
+    "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+    "verified": false,
+    "note": "옛 등록값 10% 와 맞지 않음. 상위 2종목이 25% 근처에서 묶이는 모습. 실측: 2025-06 12.8/10.9%, 2025-12 23.3/16.5%, 2026-06 25.4/24.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
    },
-   "cap_verified": true,
+   "cap_verified": false,
    "has_holdings": true,
    "holdings_asof": "2026-12-24",
-   "breach_summary": {
-    "cap_pct": 10.0,
-    "verified": true,
-    "count": 2,
-    "total_sell": 29454352400,
-    "items": [
-     {
-      "code": "005930",
-      "name": "삼성전자",
-      "weight": 24.95,
-      "cap_pct": 10.0,
-      "excess_pp": 14.95,
-      "sell_amount": 14936993500
-     },
-     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "weight": 24.53,
-      "cap_pct": 10.0,
-      "excess_pp": 14.53,
-      "sell_amount": 14517358900
-     }
-    ]
-   },
+   "breach_summary": null,
    "rebalance": {
     "dates": [
      "2027-06-14",
@@ -7795,8 +7763,8 @@
    "shares": 6350000,
    "close": 11700.0,
    "nav": 11747.25,
-   "schedule_label": "6·12월",
-   "schedule_detail": "연2회, 6·12월 선물옵션 만기일 포함 5영업일째(T+4) 정기변경. 명시적 % 상한 없음(틸팅식 1/30+0.02*(2*Score-1), 실효 최대≈5.33%)",
+   "schedule_label": "6·12월 D+4",
+   "schedule_detail": "만기 뒤 4번째 영업일. 실측 2025-12-17, 2026-06-17, 12-16 세 번 모두 일치(턴오버 22~34%p). 옛 등록값(만기일 당일)은 오류 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     6,
     12
@@ -7817,12 +7785,12 @@
    "breach_summary": null,
    "rebalance": {
     "dates": [
-     "2027-06-10",
-     "2027-12-09",
-     "2028-06-08",
-     "2028-12-14"
+     "2027-06-16",
+     "2027-12-15",
+     "2028-06-14",
+     "2028-12-20"
     ],
-    "rule": "만기일 당일",
+    "rule": "만기일 D+4",
     "estimated": false
    },
    "links": {
@@ -8256,8 +8224,8 @@
    "shares": 2600000,
    "close": 24510.0,
    "nav": 24612.67,
-   "schedule_label": "6월, 연 1회",
-   "schedule_detail": "코리아 밸류업 지수 정기변경(연 1회 6월)",
+   "schedule_label": "6월 D+1, 연 1회",
+   "schedule_detail": "코리아 밸류업 지수 연 1회. 실측 2026-06-12 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     6
    ],
@@ -8303,8 +8271,8 @@
      "2027-06-11",
      "2028-06-09"
     ],
-    "rule": "만기일 D+1(단서 없음)",
-    "estimated": true
+    "rule": "만기일 D+1",
+    "estimated": false
    },
    "links": {
     "code": "006378",
@@ -9795,7 +9763,7 @@
    "close": 9550.0,
    "nav": 9543.13,
    "schedule_label": "6·12월 D+5",
-   "schedule_detail": "실측 2026-12-17(만기 +5영업일, 턴오버 18%p) 한 번뿐이라 추정. RISE 는 과거 60영업일만 조회 가능 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
+   "schedule_detail": "실측 2026-12-17(만기 뒤 5번째 영업일, 턴오버 18%p) 한 번뿐이라 추정 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
     6,
     12

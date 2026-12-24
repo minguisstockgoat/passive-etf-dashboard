@@ -13,7 +13,7 @@
    "weight": 22.61,
    "shares": 2571.0,
    "amount": 281267400.0,
-   "over_cap": false
+   "over_cap": true
   },
   {
    "code": "012450",
@@ -96,13 +96,28 @@
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 20.0,
+  "verified": false,
+  "count": 1,
+  "total_sell": 9648928575,
+  "items": [
+   {
+    "code": "047810",
+    "name": "한국항공우주",
+    "weight": 22.61,
+    "cap_pct": 20.0,
+    "excess_pp": 2.61,
+    "sell_amount": 9648928575
+   }
+  ]
+ },
  "cap": {
-  "single_cap": null,
-  "index_exception": true,
-  "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-  "source": "미래에셋 TIGER K방산&우주 상품페이지: '산출방식 유동시가총액 가중방식 · 정기변경 연 4회(1,4,7,10월)'",
-  "verified": true,
-  "note": "시가총액 가중 복제 — 별도 단일종목 상한 없음."
+  "single_cap": 0.2,
+  "index_exception": false,
+  "label": "단일종목 20% 상한 (실측 추정)",
+  "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+  "verified": false,
+  "note": "상한 없음으로 등록돼 있었으나 상위 3종목이 매번 20% 근처로 맞춰진다. 실측: 2026-04 20.4/20.3/19.6%, 2026-07 21.0/20.4%, 2026-10 20.7/19.4/19.1%. 방법론서 원문으로는 재확인하지 못한 추정값."
  }
 }

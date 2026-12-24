@@ -13,7 +13,7 @@
    "weight": 25.34,
    "shares": 703.0,
    "amount": 198597500.0,
-   "over_cap": false
+   "over_cap": true
   },
   {
    "code": "009540",
@@ -96,13 +96,28 @@
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 25.0,
+  "verified": false,
+  "count": 1,
+  "total_sell": 1281744750,
+  "items": [
+   {
+    "code": "329180",
+    "name": "HD현대중공업",
+    "weight": 25.34,
+    "cap_pct": 25.0,
+    "excess_pp": 0.34,
+    "sell_amount": 1281744750
+   }
+  ]
+ },
  "cap": {
-  "single_cap": null,
-  "index_exception": true,
-  "label": "기초지수 비중 복제 · 단일종목 상한 없음",
-  "source": "미래에셋 TIGER 조선TOP10 상품페이지 기초지수: '산출방식 시가총액 가중방식 · 정기변경 연 2회(6,12월)'",
-  "verified": true,
-  "note": "시가총액 가중 복제 — 별도 단일종목 상한 없음."
+  "single_cap": 0.25,
+  "index_exception": false,
+  "label": "단일종목 25% 상한 (실측 추정)",
+  "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+  "verified": false,
+  "note": "상한 없음으로 등록돼 있었으나 상위 종목이 25% 근처로 맞춰진다. 실측: 2025-12 25.2/24.5/23.9%, 2026-06 25.4%, 2026-12 24.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
  }
 }

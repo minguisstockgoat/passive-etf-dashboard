@@ -89,8 +89,8 @@ def parse_rule(label: str, detail: str) -> tuple[str, int, str, bool]:
     m = re.search(r"전월\s*말\s*(?:기준\s*)?D\+(\d+)", t)
     if m:                                        # 전월 마지막 영업일 + n영업일 (SOL K방산 등)
         return "prev_month_end", int(m.group(1)), f"전월 말 D+{m.group(1)}", False
-    m = re.search(r"(\d+)\s*번째\s*영업일", t)
-    if m and not re.search(r"(익주|다음\s*주)", t):  # 그 달 n번째 영업일 (Akros 지수 등)
+    m = re.search(r"월\s*(\d+)\s*번째\s*영업일", label or "")   # 설명문의 서수 표현에 걸리지 않게 라벨만 본다
+    if m and not re.search(r"(익주|다음\s*주)", label or ""):  # 그 달 n번째 영업일 (Akros 지수 등)
         return "month_nth", int(m.group(1)), f"월 {m.group(1)}번째 영업일", False
     if re.search(r"두\s*번째\s*금요일", t):
         return "nth_fri", 2, "둘째 금요일", False

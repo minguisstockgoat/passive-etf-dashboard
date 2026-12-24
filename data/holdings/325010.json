@@ -13,7 +13,7 @@
    "weight": 24.95,
    "shares": 4417.0,
    "amount": 798593600.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "000660",
@@ -21,7 +21,7 @@
    "weight": 24.53,
    "shares": 667.0,
    "amount": 785059000.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "402340",
@@ -1528,36 +1528,13 @@
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 10.0,
-  "verified": true,
-  "count": 2,
-  "total_sell": 29454352400,
-  "items": [
-   {
-    "code": "005930",
-    "name": "삼성전자",
-    "weight": 24.95,
-    "cap_pct": 10.0,
-    "excess_pp": 14.95,
-    "sell_amount": 14936993500
-   },
-   {
-    "code": "000660",
-    "name": "SK하이닉스",
-    "weight": 24.53,
-    "cap_pct": 10.0,
-    "excess_pp": 14.53,
-    "sell_amount": 14517358900
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
-  "single_cap": 0.1,
+  "single_cap": null,
   "index_exception": false,
-  "label": "단일종목 10% 상한",
-  "source": "FnGuide Value&Growth Index Methodology Book v1.2: 비중 10% 초과 종목 Ceiling; 6·12월 익주 첫 영업일 정기변경",
-  "verified": true,
-  "note": "5·11월말 선정, 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경(스타일 지수)"
+  "label": "상한 확인 요 (실측상 10% 초과)",
+  "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+  "verified": false,
+  "note": "옛 등록값 10% 와 맞지 않음. 상위 2종목이 25% 근처에서 묶이는 모습. 실측: 2025-06 12.8/10.9%, 2025-12 23.3/16.5%, 2026-06 25.4/24.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
  }
 }

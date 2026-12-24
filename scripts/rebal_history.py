@@ -55,6 +55,7 @@ CACHE = os.path.join(HERE, ".rebal_cache")       # 조회한 PDF 캐시(gitignor
 import kr_holidays as KH
 import rebal_dates as RD
 import fetch_holdings as FH
+import krx_pdf as KP
 
 SINCE = dt.date(2024, 1, 1)
 WIN_BEFORE, WIN_AFTER, WIN_AFTER_EST = 5, 5, 12
@@ -293,7 +294,11 @@ class Source:
             except Exception:
                 pass
         snap, failed = None, False
-        if self.mgr not in GIT_ONLY:
+        # 운용사 사이트가 연달아 실패하면(사이트 장애) 더 두드리지 않고 KRX PDF 로 간다
+        down = self.failures >= 2 and KP.available()
+        if down:
+            snap = self._krx(d)
+        elif self.mgr not in GIT_ONLY:
             for attempt in range(3):                   # 일시적 연결 끊김(TIGER 등) 재시도
                 try:
                     snap = self._api(d)
@@ -309,6 +314,10 @@ class Source:
                         time.sleep((90 if blocked else 3) + (60 if blocked else 5) * attempt)
                         if self.mgr == "TIGER":
                             FH._tiger = None           # 세션 새로 열기
+        if snap is None and not down:                  # 운용사에 없는 날(RISE 60영업일 밖 등)·실패 → KRX PDF
+            snap = self._krx(d)
+            if snap is not None:
+                failed = False
         if snap is None and (self.mgr in GIT_ONLY or self.mgr in GIT_FALLBACK):
             snap = self.git().get(d)
         self.mem[d] = snap
@@ -320,6 +329,10 @@ class Source:
             with open(p, "w", encoding="utf-8") as f:
                 json.dump({"snap": snap}, f, ensure_ascii=False)
         return snap
+
+    def _krx(self, d):
+        hs = KP.fetch(self.e.get("isin"), d)
+        return to_snap(hs) if hs else None
 
     # --- 운용사 API ---
     def _api(self, d: dt.date) -> dict | None:

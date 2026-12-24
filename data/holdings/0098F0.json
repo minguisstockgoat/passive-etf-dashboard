@@ -113,43 +113,43 @@
   }
  ],
  "breach_summary": {
-  "cap_pct": 10.0,
-  "verified": true,
+  "cap_pct": 20.0,
+  "verified": false,
   "count": 3,
-  "total_sell": 55455689800,
+  "total_sell": 5689889800,
   "items": [
    {
     "code": "083650",
     "name": "비에이치아이",
     "weight": 22.6,
-    "cap_pct": 10.0,
-    "excess_pp": 12.6,
-    "sell_amount": 20901636000
+    "cap_pct": 20.0,
+    "excess_pp": 2.6,
+    "sell_amount": 4313036000
    },
    {
     "code": "000720",
     "name": "현대건설",
     "weight": 20.57,
-    "cap_pct": 10.0,
-    "excess_pp": 10.57,
-    "sell_amount": 17534150200
+    "cap_pct": 20.0,
+    "excess_pp": 0.57,
+    "sell_amount": 945550200
    },
    {
     "code": "034020",
     "name": "두산에너빌리티",
     "weight": 20.26,
-    "cap_pct": 10.0,
-    "excess_pp": 10.26,
-    "sell_amount": 17019903600
+    "cap_pct": 20.0,
+    "excess_pp": 0.26,
+    "sell_amount": 431303600
    }
   ]
  },
  "cap": {
-  "single_cap": 0.1,
+  "single_cap": 0.2,
   "index_exception": false,
-  "label": "단일종목 10% 상한",
-  "source": "KODEX 원자력SMR 방법론: '개별 종목 10% 실링 · 3·6·9·12월 옵션 만기일 익주 첫 영업일'",
-  "verified": true,
-  "note": "개별종목 10% 실링(복합기업 7%). 정기변경 분기(3·6·9·12월 옵션만기일 익주 첫 영업일)"
+  "label": "단일종목 20% 상한 (실측 추정)",
+  "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+  "verified": false,
+  "note": "옛 등록값 10% 는 현행과 다름. 실측: 2026-03 20.2/19.9/19.7%, 2026-09 20.6/20.2/19.9%. 방법론서 원문으로는 재확인하지 못한 추정값."
  }
 }

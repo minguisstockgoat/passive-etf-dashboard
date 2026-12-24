@@ -125,6 +125,27 @@ def _pack(holdings, asof, ticker, name, manager, source):
 
 
 def fetch_one(etf: dict):
+    """운용사 사이트에서 받고, 실패하거나 비어 있으면 KRX PDF 로 대신 받는다(krx_pdf.py)."""
+    payload = _fetch_manager(etf)
+    if payload and payload.get("holdings"):
+        return payload
+    try:
+        import krx_pdf
+        hs, asof = krx_pdf.latest(etf.get("isin"), dt.date.today())
+    except Exception as e:
+        print(f"    ! KRX 대체 조회 실패 {etf['name']}: {type(e).__name__}")
+        return payload
+    if not hs:
+        return payload
+    print(f"    ~ {etf['name']} 운용사 조회 실패 → KRX PDF 로 대체 ({asof})")
+    hs = [{"code": h["code"], "name": h["name"], "weight": round(h["weight"], 4),
+           "shares": h["shares"], "amount": h["amount"]} for h in hs]
+    return {"ticker": etf["ticker"], "name": etf["name"], "manager": etf["manager"],
+            "source": "KRX PDF (운용사 사이트 대체)", "asof": asof,
+            "total_weight": round(sum(x["weight"] for x in hs), 2), "count": len(hs), "holdings": hs}
+
+
+def _fetch_manager(etf: dict):
     """etf(dict from etfs.json) → holdings payload 또는 None(미지원/실패)."""
     mgr = etf["manager"]; ticker = etf["ticker"]; isin = etf.get("isin"); name = etf["name"]
     try:

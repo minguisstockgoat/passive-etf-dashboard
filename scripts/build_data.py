@@ -73,6 +73,17 @@ def _load_overrides():
 SCHED_OVERRIDES = _load_overrides()
 
 
+def _load_cap_overrides():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_verify", "cap_overrides.json")
+    try:
+        return {k: v for k, v in json.load(open(p, encoding="utf-8")).items() if not k.startswith("_")}
+    except FileNotFoundError:
+        return {}
+
+
+CAP_OVERRIDES = _load_cap_overrides()
+
+
 def main():
     os.makedirs(HOLD, exist_ok=True)
     bas, by_ticker, by_norm, isin_by_ticker = resolve_universe()
@@ -134,6 +145,9 @@ def main():
             cap = CAP_RULES[c["name"]]
         else:
             cap = IR.resolve_cap(idxnm) or cap_for(c["name"], is_mkt)
+
+        if ticker in CAP_OVERRIDES:                     # 실측 감사로 고친 상한 — _verify/cap_overrides.json
+            cap = CAP_OVERRIDES[ticker]
 
         hpath = os.path.join(HOLD, f"{ticker}.json")
         has_h, h_asof, breach = False, None, None

@@ -13,7 +13,7 @@
    "weight": 19.7853,
    "shares": 1537.0,
    "amount": 0.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "009830",
@@ -21,7 +21,7 @@
    "weight": 19.2656,
    "shares": 12113.0,
    "amount": 0.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "475150",
@@ -29,7 +29,7 @@
    "weight": 15.3494,
    "shares": 6646.0,
    "amount": 0.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "373220",
@@ -37,7 +37,7 @@
    "weight": 10.2509,
    "shares": 414.0,
    "amount": 0.0,
-   "over_cap": true
+   "over_cap": false
   },
   {
    "code": "006400",
@@ -88,52 +88,13 @@
    "over_cap": false
   }
  ],
- "breach_summary": {
-  "cap_pct": 10.0,
-  "verified": true,
-  "count": 4,
-  "total_sell": 40912525170,
-  "items": [
-   {
-    "code": "010060",
-    "name": "OCI홀딩스",
-    "weight": 19.785,
-    "cap_pct": 10.0,
-    "excess_pp": 9.785,
-    "sell_amount": 16239870950
-   },
-   {
-    "code": "009830",
-    "name": "한화솔루션",
-    "weight": 19.266,
-    "cap_pct": 10.0,
-    "excess_pp": 9.266,
-    "sell_amount": 15378502220
-   },
-   {
-    "code": "475150",
-    "name": "SK이터닉스",
-    "weight": 15.349,
-    "cap_pct": 10.0,
-    "excess_pp": 5.349,
-    "sell_amount": 8877574830
-   },
-   {
-    "code": "373220",
-    "name": "LG에너지솔루션",
-    "weight": 10.251,
-    "cap_pct": 10.0,
-    "excess_pp": 0.251,
-    "sell_amount": 416577170
-   }
-  ]
- },
+ "breach_summary": null,
  "cap": {
-  "single_cap": 0.1,
+  "single_cap": 0.2,
   "index_exception": false,
-  "label": "단일종목 10% 상한",
-  "source": "FnGuide Solar & ESS Index Methodology v1.1: 10% 제한; 6·12월 D+2",
-  "verified": true,
-  "note": "개별종목 10% 제한. 5·11월말 선정, 6·12월 만기일 D+2 정기변경"
+  "label": "단일종목 20% 상한 (실측 추정)",
+  "source": "2026-12 실측 감사 — 정기변경 직후 PDF 비중",
+  "verified": false,
+  "note": "옛 등록값 10% 는 현행과 다름. 실측: 2025-12 20.0/19.2%, 2026-06 25.0/18.1%, 2026-12 20.3/18.7%. 방법론서 원문으로는 재확인하지 못한 추정값."
  }
 }
