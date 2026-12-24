@@ -62,6 +62,17 @@ def _resolve_row(c, by_ticker, by_norm):
     return r
 
 
+def _load_overrides():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_verify", "schedule_overrides.json")
+    try:
+        return {k: v for k, v in json.load(open(p, encoding="utf-8")).items() if not k.startswith("_")}
+    except FileNotFoundError:
+        return {}
+
+
+SCHED_OVERRIDES = _load_overrides()
+
+
 def main():
     os.makedirs(HOLD, exist_ok=True)
     bas, by_ticker, by_norm, isin_by_ticker = resolve_universe()
@@ -111,6 +122,12 @@ def main():
             sr = IR.resolve_schedule(idxnm)
             if sr:
                 c["months"], c["schedule_label"], c["schedule_detail"], sched_verified = sr
+
+        # 실측 감사로 바로잡은 일정(티커 단위)이 있으면 그것이 최우선 — _verify/schedule_overrides.json
+        ov = SCHED_OVERRIDES.get(ticker)
+        if ov:
+            c["months"], c["schedule_label"], c["schedule_detail"] = ov["months"], ov["label"], ov["detail"]
+            sched_verified = bool(ov.get("verified", True))
 
         # cap: 큐레이션 규칙 > index_rules(지수) > 복제형/미확인
         if c["name"] in CAP_RULES:

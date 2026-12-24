@@ -85,6 +85,13 @@ def parse_rule(label: str, detail: str) -> tuple[str, int, str, bool]:
     """(kind, n, 사람이 읽는 규칙, 단서없이 기본값을 쓴 것인지)"""
     t = f"{label or ''} {detail or ''}"
 
+    # 실측 감사(2026-12)로 추가한 두 유형 — 선물옵션 만기와 무관하게 월초에 하는 지수들
+    m = re.search(r"전월\s*말\s*(?:기준\s*)?D\+(\d+)", t)
+    if m:                                        # 전월 마지막 영업일 + n영업일 (SOL K방산 등)
+        return "prev_month_end", int(m.group(1)), f"전월 말 D+{m.group(1)}", False
+    m = re.search(r"(\d+)\s*번째\s*영업일", t)
+    if m and not re.search(r"(익주|다음\s*주)", t):  # 그 달 n번째 영업일 (Akros 지수 등)
+        return "month_nth", int(m.group(1)), f"월 {m.group(1)}번째 영업일", False
     if re.search(r"두\s*번째\s*금요일", t):
         return "nth_fri", 2, "둘째 금요일", False
     if re.search(r"(익주|다음\s*주)\s*두\s*?번째\s*영업일", t):
@@ -122,6 +129,11 @@ def rule_date(kind: str, n: int, y: int, m: int) -> dt.date:
         return _bday_add(month_end(y, m), n)
     if kind == "month_first":
         return _bday_add(month_first(y, m), n)
+    if kind == "prev_month_end":
+        py, pm = (y - 1, 12) if m == 1 else (y, m - 1)
+        return _bday_add(month_end(py, pm), n)
+    if kind == "month_nth":
+        return _bday_add(month_first(y, m), n - 1)
     if kind == "nth_fri":
         d = nth_weekday(y, m, 4, n)
         return _bday_add(d, 0)

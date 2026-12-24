@@ -133,7 +133,12 @@ def events_for(e: dict, rebal: dict | None, lo: str | None = None, hi: str | Non
                                 dt.date.fromisoformat(hi)):
             d = x["date"].isoformat()
             out[d] = {"date": d, "estimated": bool(x["est"]), "rule": x["rule"]}
+    rule_dates = [dt.date.fromisoformat(d) for d in out]
     for x in (rebal or {}).get("events", []):
+        # 옛 규칙으로 계산해 둔 이력이 지금 규칙의 효력일과 며칠 차이로 겹치면 같은 회차다 → 지금 규칙을 따른다
+        xd = dt.date.fromisoformat(x["date"])
+        if x["date"] not in out and any(abs((xd - r).days) <= 6 for r in rule_dates):
+            continue
         out[x["date"]] = {"date": x["date"], "estimated": bool(x.get("est")), "rule": x.get("rule")}
     rb = e.get("rebalance") or {}
     for d in rb.get("dates", []):
