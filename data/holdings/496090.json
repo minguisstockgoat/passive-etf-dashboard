@@ -2,10 +2,10 @@
  "ticker": "496090",
  "name": "KIWOOM 코리아밸류업",
  "manager": "KIWOOM",
- "source": "KRX PDF (운용사 사이트 대체)",
- "asof": "2026-12-24",
- "total_weight": 99.96,
- "count": 101,
+ "source": "키움 KIWOOM",
+ "asof": "2026-12-28",
+ "total_weight": 99.68,
+ "count": 100,
  "holdings": [
   {
    "code": "000660",
@@ -320,19 +320,19 @@
    "over_cap": false
   },
   {
-   "code": "003230",
-   "name": "삼양식품",
-   "weight": 0.43,
-   "shares": 5.0,
-   "amount": 5420000.0,
-   "over_cap": false
-  },
-  {
    "code": "039490",
    "name": "키움증권",
    "weight": 0.43,
    "shares": 21.0,
    "amount": 5334000.0,
+   "over_cap": false
+  },
+  {
+   "code": "003230",
+   "name": "삼양식품",
+   "weight": 0.43,
+   "shares": 5.0,
+   "amount": 5420000.0,
    "over_cap": false
   },
   {
@@ -448,19 +448,11 @@
    "over_cap": false
   },
   {
-   "code": "014680",
-   "name": "한솔케미칼",
+   "code": "011780",
+   "name": "금호석유화학",
    "weight": 0.17,
-   "shares": 12.0,
-   "amount": 2186400.0,
-   "over_cap": false
-  },
-  {
-   "code": "052690",
-   "name": "한전기술",
-   "weight": 0.17,
-   "shares": 26.0,
-   "amount": 2142400.0,
+   "shares": 20.0,
+   "amount": 2090000.0,
    "over_cap": false
   },
   {
@@ -472,11 +464,19 @@
    "over_cap": false
   },
   {
-   "code": "011780",
-   "name": "금호석유화학",
+   "code": "052690",
+   "name": "한전기술",
    "weight": 0.17,
-   "shares": 20.0,
-   "amount": 2090000.0,
+   "shares": 26.0,
+   "amount": 2142400.0,
+   "over_cap": false
+  },
+  {
+   "code": "014680",
+   "name": "한솔케미칼",
+   "weight": 0.17,
+   "shares": 12.0,
+   "amount": 2186400.0,
    "over_cap": false
   },
   {
@@ -512,14 +512,6 @@
    "over_cap": false
   },
   {
-   "code": "282330",
-   "name": "BGF리테일",
-   "weight": 0.13,
-   "shares": 12.0,
-   "amount": 1666800.0,
-   "over_cap": false
-  },
-  {
    "code": "008930",
    "name": "한미사이언스",
    "weight": 0.13,
@@ -533,6 +525,14 @@
    "weight": 0.13,
    "shares": 85.0,
    "amount": 1606500.0,
+   "over_cap": false
+  },
+  {
+   "code": "282330",
+   "name": "BGF리테일",
+   "weight": 0.13,
+   "shares": 12.0,
+   "amount": 1666800.0,
    "over_cap": false
   },
   {
@@ -576,11 +576,11 @@
    "over_cap": false
   },
   {
-   "code": "290650",
-   "name": "엘앤씨바이오",
+   "code": "051600",
+   "name": "한전KPS",
    "weight": 0.09,
-   "shares": 66.0,
-   "amount": 1168860.0,
+   "shares": 30.0,
+   "amount": 1117500.0,
    "over_cap": false
   },
   {
@@ -600,19 +600,11 @@
    "over_cap": false
   },
   {
-   "code": "051600",
-   "name": "한전KPS",
+   "code": "290650",
+   "name": "엘앤씨바이오",
    "weight": 0.09,
-   "shares": 30.0,
-   "amount": 1117500.0,
-   "over_cap": false
-  },
-  {
-   "code": "089860",
-   "name": "롯데렌탈",
-   "weight": 0.08,
-   "shares": 18.0,
-   "amount": 1049400.0,
+   "shares": 66.0,
+   "amount": 1168860.0,
    "over_cap": false
   },
   {
@@ -632,11 +624,11 @@
    "over_cap": false
   },
   {
-   "code": "082920",
-   "name": "비츠로셀",
-   "weight": 0.07,
-   "shares": 37.0,
-   "amount": 860250.0,
+   "code": "089860",
+   "name": "롯데렌탈",
+   "weight": 0.08,
+   "shares": 18.0,
+   "amount": 1049400.0,
    "over_cap": false
   },
   {
@@ -648,11 +640,27 @@
    "over_cap": false
   },
   {
+   "code": "082920",
+   "name": "비츠로셀",
+   "weight": 0.07,
+   "shares": 37.0,
+   "amount": 860250.0,
+   "over_cap": false
+  },
+  {
    "code": "030190",
    "name": "NICE평가정보",
    "weight": 0.06,
    "shares": 44.0,
    "amount": 797280.0,
+   "over_cap": false
+  },
+  {
+   "code": "183300",
+   "name": "코미코",
+   "weight": 0.05,
+   "shares": 40.0,
+   "amount": 596400.0,
    "over_cap": false
   },
   {
@@ -668,14 +676,6 @@
    "name": "케어젠",
    "weight": 0.05,
    "shares": 21.0,
-   "amount": 596400.0,
-   "over_cap": false
-  },
-  {
-   "code": "183300",
-   "name": "코미코",
-   "weight": 0.05,
-   "shares": 40.0,
    "amount": 596400.0,
    "over_cap": false
   },
@@ -696,27 +696,11 @@
    "over_cap": false
   },
   {
-   "code": "001060",
-   "name": "JW중외제약",
+   "code": "100840",
+   "name": "SNT에너지",
    "weight": 0.03,
-   "shares": 17.0,
-   "amount": 434350.0,
-   "over_cap": false
-  },
-  {
-   "code": "039130",
-   "name": "하나투어",
-   "weight": 0.03,
-   "shares": 14.0,
-   "amount": 405300.0,
-   "over_cap": false
-  },
-  {
-   "code": "383310",
-   "name": "에코프로에이치엔",
-   "weight": 0.03,
-   "shares": 18.0,
-   "amount": 366300.0,
+   "shares": 12.0,
+   "amount": 342000.0,
    "over_cap": false
   },
   {
@@ -728,11 +712,27 @@
    "over_cap": false
   },
   {
-   "code": "100840",
-   "name": "SNT에너지",
+   "code": "039130",
+   "name": "하나투어",
    "weight": 0.03,
-   "shares": 12.0,
-   "amount": 342000.0,
+   "shares": 14.0,
+   "amount": 405300.0,
+   "over_cap": false
+  },
+  {
+   "code": "001060",
+   "name": "JW중외제약",
+   "weight": 0.03,
+   "shares": 17.0,
+   "amount": 434350.0,
+   "over_cap": false
+  },
+  {
+   "code": "383310",
+   "name": "에코프로에이치엔",
+   "weight": 0.03,
+   "shares": 18.0,
+   "amount": 366300.0,
    "over_cap": false
   },
   {
@@ -752,19 +752,19 @@
    "over_cap": false
   },
   {
-   "code": "075580",
-   "name": "세진중공업",
-   "weight": 0.02,
-   "shares": 30.0,
-   "amount": 214800.0,
-   "over_cap": false
-  },
-  {
    "code": "071320",
    "name": "지역난방공사",
    "weight": 0.02,
    "shares": 3.0,
    "amount": 207000.0,
+   "over_cap": false
+  },
+  {
+   "code": "075580",
+   "name": "세진중공업",
+   "weight": 0.02,
+   "shares": 30.0,
+   "amount": 214800.0,
    "over_cap": false
   },
   {
@@ -784,6 +784,14 @@
    "over_cap": false
   },
   {
+   "code": "002840",
+   "name": "미원상사",
+   "weight": 0.01,
+   "shares": 1.0,
+   "amount": 144700.0,
+   "over_cap": false
+  },
+  {
    "code": "484870",
    "name": "엠앤씨솔루션",
    "weight": 0.01,
@@ -797,22 +805,6 @@
    "weight": 0.01,
    "shares": 31.0,
    "amount": 151435.0,
-   "over_cap": false
-  },
-  {
-   "code": "002840",
-   "name": "미원상사",
-   "weight": 0.01,
-   "shares": 1.0,
-   "amount": 144700.0,
-   "over_cap": false
-  },
-  {
-   "code": "KRD010010001",
-   "name": "원화현금",
-   "weight": 0.28,
-   "shares": 0.0,
-   "amount": 3465799.0,
    "over_cap": false
   }
  ],

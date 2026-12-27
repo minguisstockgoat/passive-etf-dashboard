@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-24",
- "generated_at": "2026-12-25T20:48:54+09:00",
+ "generated_at": "2026-12-28T08:58:55+09:00",
  "count": 157,
  "min_cap_eok": 300,
  "reg_note": "자본시장법 시행령 §80 — 지수형 ETF는 동일종목을 자산의 30%까지 편입 가능. 기초지수 내 비중이 30%를 넘는 대표종목(예: 삼성전자)은 그 지수 비중까지 예외 허용. cap을 둔 테마·전략 지수는 정기변경 때 상한으로 재조정된다.",
@@ -20,7 +20,7 @@
    "market_cap": 21302793000000,
    "shares": 261400000,
    "close": 81495.0,
-   "nav": 81512.95,
+   "nav": 81514.29,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -39,7 +39,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -78,7 +78,7 @@
    "market_cap": 8561035000000,
    "shares": 105250000,
    "close": 81340.0,
-   "nav": 81269.9,
+   "nav": 81270.28,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -97,7 +97,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -136,7 +136,7 @@
    "market_cap": 6445034000000,
    "shares": 255350000,
    "close": 25240.0,
-   "nav": 25296.61,
+   "nav": 25296.37,
    "schedule_label": "4·10월 D+2",
    "schedule_detail": "4·10월 만기일 +2 영업일 지수변경",
    "months": [
@@ -155,7 +155,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -217,7 +217,7 @@
    "market_cap": 5875581000000,
    "shares": 198600000,
    "close": 29585.0,
-   "nav": 29574.08,
+   "nav": 29574.92,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -236,7 +236,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -275,7 +275,7 @@
    "market_cap": 4738541500000,
    "shares": 405350000,
    "close": 11690.0,
-   "nav": 11702.77,
+   "nav": 11702.7,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -294,7 +294,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -333,7 +333,7 @@
    "market_cap": 3719124000000,
    "shares": 303850000,
    "close": 12240.0,
-   "nav": 12224.92,
+   "nav": 12224.9,
    "schedule_label": "1·4·7·10월 D+2",
    "schedule_detail": "분기(1·4·7·10월) 만기일 +2 영업일 지수변경",
    "months": [
@@ -354,28 +354,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 137235675600,
+    "total_sell": 131656989600,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 27.07,
+      "weight": 26.79,
       "cap_pct": 25.0,
-      "excess_pp": 2.07,
-      "sell_amount": 76985866800
+      "excess_pp": 1.79,
+      "sell_amount": 66572319600
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 26.62,
+      "weight": 26.75,
       "cap_pct": 25.0,
-      "excess_pp": 1.62,
-      "sell_amount": 60249808800
+      "excess_pp": 1.75,
+      "sell_amount": 65084670000
      }
     ]
    },
@@ -416,7 +416,7 @@
    "market_cap": 3639122250000,
    "shares": 40850000,
    "close": 89085.0,
-   "nav": 89236.97,
+   "nav": 89240.12,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "연 1회 9월 만기일 +1 영업일 지수변경",
    "months": [
@@ -434,7 +434,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -471,7 +471,7 @@
    "market_cap": 3373012500000,
    "shares": 41250000,
    "close": 81770.0,
-   "nav": 81744.63,
+   "nav": 81748.79,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -490,7 +490,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -529,7 +529,7 @@
    "market_cap": 2762415000000,
    "shares": 76500000,
    "close": 36110.0,
-   "nav": 36098.37,
+   "nav": 36098.87,
    "schedule_label": "2·5·8·11월 말",
    "schedule_detail": "MSCI 분기 리뷰 — 2·5·8·11월 말 효력",
    "months": [
@@ -550,7 +550,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -589,7 +589,7 @@
    "market_cap": 2725785000000,
    "shares": 99300000,
    "close": 27450.0,
-   "nav": 27428.77,
+   "nav": 27432.11,
    "schedule_label": "6·12월 D+2",
    "schedule_detail": "6·12월 만기일 +2 영업일 지수변경",
    "months": [
@@ -608,20 +608,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 13901503500,
+    "total_sell": 16627288500,
     "items": [
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 25.51,
+      "weight": 25.61,
       "cap_pct": 25.0,
-      "excess_pp": 0.51,
-      "sell_amount": 13901503500
+      "excess_pp": 0.61,
+      "sell_amount": 16627288500
      }
     ]
    },
@@ -662,7 +662,7 @@
    "market_cap": 2461425000000,
    "shares": 88700000,
    "close": 27750.0,
-   "nav": 27707.99,
+   "nav": 27707.88,
    "schedule_label": "6·12월 D+2",
    "schedule_detail": "6·12월 만기일 +2 영업일 지수변경",
    "months": [
@@ -681,28 +681,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 2,
-    "total_sell": 17968402500,
+    "total_sell": 24860392500,
     "items": [
      {
       "code": "267260",
       "name": "HD현대일렉트릭",
-      "weight": 20.54,
+      "weight": 20.69,
       "cap_pct": 20.0,
-      "excess_pp": 0.54,
-      "sell_amount": 13291695000
+      "excess_pp": 0.69,
+      "sell_amount": 16983832500
      },
      {
       "code": "010120",
       "name": "LS ELECTRIC",
-      "weight": 20.19,
+      "weight": 20.32,
       "cap_pct": 20.0,
-      "excess_pp": 0.19,
-      "sell_amount": 4676707500
+      "excess_pp": 0.32,
+      "sell_amount": 7876560000
      }
     ]
    },
@@ -743,7 +743,7 @@
    "market_cap": 2312624250000,
    "shares": 59550000,
    "close": 38835.0,
-   "nav": 38910.05,
+   "nav": 38907.75,
    "schedule_label": "6·12월 D+4",
    "schedule_detail": "6·12월 만기일 +4 영업일 지수변경",
    "months": [
@@ -816,7 +816,7 @@
    "market_cap": 2208544800000,
    "shares": 100320000,
    "close": 22015.0,
-   "nav": 21993.34,
+   "nav": 21992.58,
    "schedule_label": "6·12월 D+4 (D+2부터 3일 분할)",
    "schedule_detail": "만기 뒤 2·3번째 영업일에 각 3~4%p 선매매 후 4번째 영업일에 본 매매(15~19%p). 실측 2026-06-15·16·17, 12-14·15·16 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -835,7 +835,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -874,7 +874,7 @@
    "market_cap": 2202574500000,
    "shares": 102900000,
    "close": 21405.0,
-   "nav": 21447.58,
+   "nav": 21450.04,
    "schedule_label": "6·12월 첫 영업일 (5일 분할)",
    "schedule_detail": "6·12월 첫 영업일부터 5영업일 동안 매일 같은 크기로 나눠 리밸런싱. 실측 2026-06-01~06-08(매일 1.3~1.4%p), 12-01~12-07. 옛 계산(만기일 기준)은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -893,7 +893,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -932,7 +932,7 @@
    "market_cap": 1854375000000,
    "shares": 64500000,
    "close": 28750.0,
-   "nav": 28740.48,
+   "nav": 28740.46,
    "schedule_label": "2·5·8·11월 말",
    "schedule_detail": "MSCI 분기 리뷰 — 2·5·8·11월 말 효력",
    "months": [
@@ -953,7 +953,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -992,7 +992,7 @@
    "market_cap": 1723209000000,
    "shares": 17400000,
    "close": 99035.0,
-   "nav": 99230.52,
+   "nav": 99227.66,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -1011,7 +1011,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1050,7 +1050,7 @@
    "market_cap": 1556662500000,
    "shares": 123300000,
    "close": 12625.0,
-   "nav": 12656.89,
+   "nav": 12656.15,
    "schedule_label": "3·6·9·12월 D+2~4",
    "schedule_detail": "분기(3·6·9·12월) 만기일 +2~4 영업일 지수변경",
    "months": [
@@ -1071,20 +1071,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 18991282500,
+    "total_sell": 14321295000,
     "items": [
      {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "weight": 21.22,
+      "weight": 20.92,
       "cap_pct": 20.0,
-      "excess_pp": 1.22,
-      "sell_amount": 18991282500
+      "excess_pp": 0.92,
+      "sell_amount": 14321295000
      }
     ]
    },
@@ -1125,7 +1125,7 @@
    "market_cap": 1319298000000,
    "shares": 12300000,
    "close": 107260.0,
-   "nav": 107185.0,
+   "nav": 107224.72,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -1144,7 +1144,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1183,7 +1183,7 @@
    "market_cap": 1311336000000,
    "shares": 46800000,
    "close": 28020.0,
-   "nav": 27994.35,
+   "nav": 27994.37,
    "schedule_label": "3·9월 D+2",
    "schedule_detail": "3·9월 만기일 +2 영업일 지수변경",
    "months": [
@@ -1202,7 +1202,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1241,7 +1241,7 @@
    "market_cap": 1260574700000,
    "shares": 105620000,
    "close": 11935.0,
-   "nav": 11936.61,
+   "nav": 11936.51,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -1260,7 +1260,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1299,7 +1299,7 @@
    "market_cap": 1259335000000,
    "shares": 15400000,
    "close": 81775.0,
-   "nav": 81698.02,
+   "nav": 81702.19,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -1318,7 +1318,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1357,7 +1357,7 @@
    "market_cap": 1139785750000,
    "shares": 13850000,
    "close": 82295.0,
-   "nav": 82290.1,
+   "nav": 82298.65,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -1376,7 +1376,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1415,7 +1415,7 @@
    "market_cap": 1092334500000,
    "shares": 20100000,
    "close": 54345.0,
-   "nav": 54372.5,
+   "nav": 54372.66,
    "schedule_label": "수시 (고정 정기 종목교체 없음)",
    "schedule_detail": "유가증권시장 전 종목 지수라 신규상장·상장폐지 등을 수시 반영",
    "months": [],
@@ -1431,7 +1431,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -1461,7 +1461,7 @@
    "market_cap": 938227500000,
    "shares": 51750000,
    "close": 18130.0,
-   "nav": 18151.73,
+   "nav": 18150.65,
    "schedule_label": "6·12월 D+2",
    "schedule_detail": "6·12월 만기일 +2 영업일 지수변경",
    "months": [
@@ -1480,7 +1480,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1519,7 +1519,7 @@
    "market_cap": 926394000000,
    "shares": 47950000,
    "close": 19320.0,
-   "nav": 19300.22,
+   "nav": 19299.23,
    "schedule_label": "2·5·8·11월 D+2",
    "schedule_detail": "분기(2·5·8·11월) 만기일 +2 영업일 지수변경",
    "months": [
@@ -1540,20 +1540,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 3335018400,
+    "total_sell": 3705576000,
     "items": [
      {
       "code": "042660",
       "name": "한화오션",
-      "weight": 25.36,
+      "weight": 25.4,
       "cap_pct": 25.0,
-      "excess_pp": 0.36,
-      "sell_amount": 3335018400
+      "excess_pp": 0.4,
+      "sell_amount": 3705576000
      }
     ]
    },
@@ -1594,7 +1594,7 @@
    "market_cap": 908371200000,
    "shares": 9680000,
    "close": 93840.0,
-   "nav": 94024.94,
+   "nav": 94020.76,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "연 1회 9월 만기일 +1 영업일 지수변경",
    "months": [
@@ -1612,7 +1612,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1649,7 +1649,7 @@
    "market_cap": 808185500000,
    "shares": 35650000,
    "close": 22670.0,
-   "nav": 22645.17,
+   "nav": 22644.32,
    "schedule_label": "6·12월",
    "schedule_detail": "배당가중; 상업은행 15%·보험/증권 5% 상한. 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
    "months": [
@@ -1668,7 +1668,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
@@ -1722,7 +1722,7 @@
    "market_cap": 804693750000,
    "shares": 26250000,
    "close": 30655.0,
-   "nav": 30642.81,
+   "nav": 30643.09,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -1741,7 +1741,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1780,7 +1780,7 @@
    "market_cap": 790019000000,
    "shares": 80450000,
    "close": 9820.0,
-   "nav": 9838.8,
+   "nav": 9838.35,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "편입점수 상위 최대 15종목, 동일종목 25% 상한. 정기변경 1·4·7·10월 옵션만기일",
    "months": [
@@ -1801,7 +1801,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -1840,7 +1840,7 @@
    "market_cap": 786786000000,
    "shares": 50050000,
    "close": 15720.0,
-   "nav": 15705.23,
+   "nav": 15704.4,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "연4회 정기변경(1·4·7·10월 옵션 만기일 익일). 시총 상위 4종목 각 15% 고정, 그 외 종목 단순시총가중, 개별종목 15% 실링.",
    "months": [
@@ -1864,7 +1864,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
@@ -1926,7 +1926,7 @@
    "market_cap": 770941250000,
    "shares": 52750000,
    "close": 14615.0,
-   "nav": 14655.84,
+   "nav": 14655.27,
    "schedule_label": "6·12월 D+3",
    "schedule_detail": "6·12월 만기일 +3 영업일 지수변경",
    "months": [
@@ -1945,7 +1945,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -2007,7 +2007,7 @@
    "market_cap": 762772000000,
    "shares": 18400000,
    "close": 41455.0,
-   "nav": 41432.25,
+   "nav": 41435.19,
    "schedule_label": "3·6·9·12월 D+2~4",
    "schedule_detail": "분기(3·6·9·12월) 만기일 +2~4 영업일 지수변경",
    "months": [
@@ -2028,20 +2028,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 1,
-    "total_sell": 3661305600,
+    "total_sell": 2288316000,
     "items": [
      {
-      "code": "042700",
-      "name": "한미반도체",
-      "weight": 25.48,
+      "code": "005930",
+      "name": "삼성전자",
+      "weight": 25.3,
       "cap_pct": 25.0,
-      "excess_pp": 0.48,
-      "sell_amount": 3661305600
+      "excess_pp": 0.3,
+      "sell_amount": 2288316000
      }
     ]
    },
@@ -2082,7 +2082,7 @@
    "market_cap": 744165000000,
    "shares": 11500000,
    "close": 64710.0,
-   "nav": 64948.02,
+   "nav": 64957.96,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "6·12월 선물옵션 만기일(D) 다음 영업일 지수변경 → 통상 효력일 직전 거래일 종가 매매",
    "months": [
@@ -2101,7 +2101,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2140,7 +2140,7 @@
    "market_cap": 741513750000,
    "shares": 11850000,
    "close": 62575.0,
-   "nav": 62555.16,
+   "nav": 62567.77,
    "schedule_label": "6월 D+2, 연 1회",
    "schedule_detail": "연 1회 6월 만기일 +2 영업일 지수변경",
    "months": [
@@ -2158,7 +2158,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2195,7 +2195,7 @@
    "market_cap": 730898000000,
    "shares": 29050000,
    "close": 25160.0,
-   "nav": 25160.56,
+   "nav": 25162.05,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "연 1회 6월 만기일 +1 영업일 지수변경",
    "months": [
@@ -2213,28 +2213,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 16591384600,
+    "total_sell": 16810654000,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 17.15,
+      "weight": 17.04,
       "cap_pct": 15.0,
-      "excess_pp": 2.15,
-      "sell_amount": 15714307000
+      "excess_pp": 2.04,
+      "sell_amount": 14910319200
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.12,
+      "weight": 15.26,
       "cap_pct": 15.0,
-      "excess_pp": 0.12,
-      "sell_amount": 877077600
+      "excess_pp": 0.26,
+      "sell_amount": 1900334800
      }
     ]
    },
@@ -2273,7 +2273,7 @@
    "market_cap": 668495100000,
    "shares": 18330000,
    "close": 36470.0,
-   "nav": 36415.17,
+   "nav": 36413.5,
    "schedule_label": "6·12월 D+2",
    "schedule_detail": "6·12월 만기일 +2 영업일 지수변경",
    "months": [
@@ -2292,7 +2292,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2331,7 +2331,7 @@
    "market_cap": 630720000000,
    "shares": 72000000,
    "close": 8760.0,
-   "nav": 8754.53,
+   "nav": 8754.16,
    "schedule_label": "3·9월",
    "schedule_detail": "반기 정기변경(3월·9월 선물옵션 만기일 익영업일). K-뉴딜 TOP10 방식: 시총 상위 3종목 각 25%(합75%) 고정, 나머지 7종목 유동시총가중으로 25% 배분. 개별종목 Cap 25%.",
    "months": [
@@ -2353,7 +2353,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -2407,7 +2407,7 @@
    "market_cap": 600140000000,
    "shares": 7400000,
    "close": 81100.0,
-   "nav": 81064.48,
+   "nav": 81078.16,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -2426,7 +2426,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2465,7 +2465,7 @@
    "market_cap": 568939500000,
    "shares": 35850000,
    "close": 15870.0,
-   "nav": 15802.87,
+   "nav": 15805.05,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -2483,7 +2483,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2520,7 +2520,7 @@
    "market_cap": 562669900000,
    "shares": 12220000,
    "close": 46045.0,
-   "nav": 45929.56,
+   "nav": 45928.76,
    "schedule_label": "6·12월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2025-12-15, 2026-06-15, 12-14 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -2539,7 +2539,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -2601,7 +2601,7 @@
    "market_cap": 531732000000,
    "shares": 43800000,
    "close": 12140.0,
-   "nav": 12141.46,
+   "nav": 12140.83,
    "schedule_label": "1·4·7·10월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2026-01-12, 04-13, 07-13, 10-12 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -2622,7 +2622,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -2676,7 +2676,7 @@
    "market_cap": 506220000000,
    "shares": 44000000,
    "close": 11505.0,
-   "nav": 11503.04,
+   "nav": 11503.17,
    "schedule_label": "5·11월",
    "schedule_detail": "기본 상한 5%, 조건 충족 시 최대 7%. 4·10월말 선정, 5·11월 만기일 D+2 정기변경",
    "months": [
@@ -2695,60 +2695,60 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 5.0,
     "verified": true,
     "count": 6,
-    "total_sell": 13060476000,
+    "total_sell": 12857988000,
     "items": [
      {
       "code": "017800",
       "name": "현대엘리베이터",
-      "weight": 5.92,
+      "weight": 5.84,
       "cap_pct": 5.0,
-      "excess_pp": 0.92,
-      "sell_amount": 4657224000
+      "excess_pp": 0.84,
+      "sell_amount": 4252248000
      },
      {
       "code": "000270",
       "name": "기아",
-      "weight": 5.56,
+      "weight": 5.64,
       "cap_pct": 5.0,
-      "excess_pp": 0.56,
-      "sell_amount": 2834832000
+      "excess_pp": 0.64,
+      "sell_amount": 3239808000
      },
      {
       "code": "316140",
       "name": "우리금융지주",
-      "weight": 5.47,
+      "weight": 5.5,
       "cap_pct": 5.0,
-      "excess_pp": 0.47,
-      "sell_amount": 2379234000
+      "excess_pp": 0.5,
+      "sell_amount": 2531100000
      },
      {
       "code": "033780",
       "name": "KT&G",
-      "weight": 5.4,
+      "weight": 5.29,
       "cap_pct": 5.0,
-      "excess_pp": 0.4,
-      "sell_amount": 2024880000
+      "excess_pp": 0.29,
+      "sell_amount": 1468038000
      },
      {
       "code": "016360",
       "name": "삼성증권",
-      "weight": 5.12,
+      "weight": 5.18,
       "cap_pct": 5.0,
-      "excess_pp": 0.12,
-      "sell_amount": 607464000
+      "excess_pp": 0.18,
+      "sell_amount": 911196000
      },
      {
       "code": "000810",
       "name": "삼성화재",
-      "weight": 5.11,
+      "weight": 5.09,
       "cap_pct": 5.0,
-      "excess_pp": 0.11,
-      "sell_amount": 556842000
+      "excess_pp": 0.09,
+      "sell_amount": 455598000
      }
     ]
    },
@@ -2789,7 +2789,7 @@
    "market_cap": 496884000000,
    "shares": 14100000,
    "close": 35240.0,
-   "nav": 35361.58,
+   "nav": 35367.41,
    "schedule_label": "12월",
    "schedule_detail": "한국ESG기준원 사회(S)점수 우수 종목(KRX BMI 유니버스, ~120종목), 유동시가총액 가중. 개별종목 Cap 27%. 정기변경 연 1회(매년 12월 두 번째 금요일)",
    "months": [
@@ -2807,7 +2807,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2844,7 +2844,7 @@
    "market_cap": 486057000000,
    "shares": 30900000,
    "close": 15730.0,
-   "nav": 15717.01,
+   "nav": 15717.02,
    "schedule_label": "1·4·7·10월 전월 말 D+11",
    "schedule_detail": "분기 말(3·6·9·12월 말) 기준일 뒤 11번째 영업일에 PDF 반영. 실측 2026-01-16, 04-15, 07-15, 10-19 네 번 모두 일치. 옛 계산(분기 만기일 기준)은 오류 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -2865,7 +2865,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2904,7 +2904,7 @@
    "market_cap": 474715000000,
    "shares": 19000000,
    "close": 24985.0,
-   "nav": 24963.3,
+   "nav": 24963.63,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. 실측 2026-06-12. (2026-05-13 상한 수시 조정) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -2922,28 +2922,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 11203274000,
+    "total_sell": 11345688500,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 17.18,
+      "weight": 17.08,
       "cap_pct": 15.0,
-      "excess_pp": 2.18,
-      "sell_amount": 10348787000
+      "excess_pp": 2.08,
+      "sell_amount": 9874072000
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.18,
+      "weight": 15.31,
       "cap_pct": 15.0,
-      "excess_pp": 0.18,
-      "sell_amount": 854487000
+      "excess_pp": 0.31,
+      "sell_amount": 1471616500
      }
     ]
    },
@@ -2982,7 +2982,7 @@
    "market_cap": 474682500000,
    "shares": 10950000,
    "close": 43350.0,
-   "nav": 43321.88,
+   "nav": 43319.71,
    "schedule_label": "6·12월",
    "schedule_detail": "개별종목 25% 실링(2025.12 개정 15종목). 정기변경 연 2회(6·12월 코스피200 선물만기 4영업일 후)",
    "months": [
@@ -3055,7 +3055,7 @@
    "market_cap": 471342750000,
    "shares": 10950000,
    "close": 43045.0,
-   "nav": 43028.33,
+   "nav": 43029.76,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 종목선정 → 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경(연2회). 종목당 20% 상한",
    "months": [
@@ -3074,7 +3074,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3113,7 +3113,7 @@
    "market_cap": 470257000000,
    "shares": 111700000,
    "close": 4210.0,
-   "nav": 4203.11,
+   "nav": 4202.93,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "3·6·9·12월말 종목선정 → 1·4·7·10월 옵션 만기일 D+2 정기변경(분기). 매출 50%↑ 유동시총 상위3종목 각 20%, 나머지도 20% 상한",
    "months": [
@@ -3137,7 +3137,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
@@ -3191,7 +3191,7 @@
    "market_cap": 446709250000,
    "shares": 5450000,
    "close": 81965.0,
-   "nav": 81948.89,
+   "nav": 81951.57,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -3249,7 +3249,7 @@
    "market_cap": 442939500000,
    "shares": 57450000,
    "close": 7710.0,
-   "nav": 7706.39,
+   "nav": 7706.16,
    "schedule_label": "2·5·8·11월 전월 말 D+4",
    "schedule_detail": "1·4·7·10월 말 기준일 뒤 4번째 영업일에 PDF 반영. 실측 2026-08-06, 11-05. 옛 등록값(1·4·7·10월)은 한 달 어긋남 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -3270,7 +3270,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3309,7 +3309,7 @@
    "market_cap": 440000000000,
    "shares": 8000000,
    "close": 55000.0,
-   "nav": 54994.73,
+   "nav": 54994.74,
    "schedule_label": "수시",
    "schedule_detail": "유가증권시장 전 종목 지수 — 신규상장·상장폐지 수시 반영",
    "months": [],
@@ -3325,7 +3325,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -3355,7 +3355,7 @@
    "market_cap": 427248000000,
    "shares": 31050000,
    "close": 13760.0,
-   "nav": 13757.45,
+   "nav": 13778.6,
    "schedule_label": "4·10월 익주 첫 영업일",
    "schedule_detail": "FnGuide 반도체TOP10(방법론서 2.4절): 4·10월 선물옵션 만기일 익주 첫 영업일 지수변경. 상위 2종목 각 25%. 월말 5영업일 연속 30% 초과 시 수시 비중조정. 레버리지형이라 PDF 는 선물·스왑 조정으로 매일 변한다 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -3374,7 +3374,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3413,7 +3413,7 @@
    "market_cap": 409975000000,
    "shares": 23000000,
    "close": 17825.0,
-   "nav": 17792.87,
+   "nav": 17792.42,
    "schedule_label": "6·12월",
    "schedule_detail": "개별종목 20% 실링. 정기변경 연 2회(6·12월 옵션만기일 익주 첫 영업일)",
    "months": [
@@ -3432,20 +3432,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 3771770000,
+    "total_sell": 2377855000,
     "items": [
      {
       "code": "042700",
       "name": "한미반도체",
-      "weight": 20.92,
+      "weight": 20.58,
       "cap_pct": 20.0,
-      "excess_pp": 0.92,
-      "sell_amount": 3771770000
+      "excess_pp": 0.58,
+      "sell_amount": 2377855000
      }
     ]
    },
@@ -3486,7 +3486,7 @@
    "market_cap": 386176000000,
    "shares": 6400000,
    "close": 60340.0,
-   "nav": 60329.17,
+   "nav": 60338.43,
    "schedule_label": "5월 D+4",
    "schedule_detail": "5월 만기 뒤 4번째 영업일. 실측 2026-05-20(턴오버 19%p). 옛 등록값(익주 둘째 영업일)보다 하루 뒤 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -3504,7 +3504,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3541,7 +3541,7 @@
    "market_cap": 382965000000,
    "shares": 8250000,
    "close": 46420.0,
-   "nav": 46386.55,
+   "nav": 46407.78,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -3560,7 +3560,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3599,7 +3599,7 @@
    "market_cap": 373135750000,
    "shares": 24050000,
    "close": 15515.0,
-   "nav": 15482.71,
+   "nav": 15482.11,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2025-12-12, 2026-06-12, 12-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -3618,7 +3618,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": false,
@@ -3672,7 +3672,7 @@
    "market_cap": 373022500000,
    "shares": 33500000,
    "close": 11135.0,
-   "nav": 11134.38,
+   "nav": 11142.23,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "개별종목 7% 실링(구성난시 10%). 정기변경 분기(3·6·9·12월 옵션만기 2영업일 후)",
    "months": [
@@ -3693,7 +3693,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3732,7 +3732,7 @@
    "market_cap": 366226000000,
    "shares": 14800000,
    "close": 24745.0,
-   "nav": 24733.65,
+   "nav": 24732.4,
    "schedule_label": "1·4·7·10월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2026-01-12, 04-13, 07-13, 10-12 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -3753,7 +3753,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": false,
@@ -3807,7 +3807,7 @@
    "market_cap": 364095000000,
    "shares": 14500000,
    "close": 25110.0,
-   "nav": 25093.69,
+   "nav": 25093.66,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. 실측 2026-06-12 편입 20·편출 19. (2026-05-13 SK하이닉스 15% 상한 수시 조정 11%p) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -3825,7 +3825,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
@@ -3885,7 +3885,7 @@
    "market_cap": 355860000000,
    "shares": 13500000,
    "close": 26360.0,
-   "nav": 26343.58,
+   "nav": 26345.08,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -3903,7 +3903,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3940,7 +3940,7 @@
    "market_cap": 307680000000,
    "shares": 19200000,
    "close": 16025.0,
-   "nav": 15999.67,
+   "nav": 15999.09,
    "schedule_label": "6·12월",
    "schedule_detail": "최대 50종목 예상배당수익률 가중. 5·11월말 평가 → 6·12월 선물옵션 만기 익주 첫 영업일 적용(연2회). 30% 초과 시 27% 수시조정",
    "months": [
@@ -3959,7 +3959,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3998,7 +3998,7 @@
    "market_cap": 304240750000,
    "shares": 15850000,
    "close": 19195.0,
-   "nav": 19201.9,
+   "nav": 19201.97,
    "schedule_label": "4·10월",
    "schedule_detail": "연2회, 3·9월말 종목선정 → 4·10월 선물옵션 만기일 D+2 정기변경. 금융지주 유니버스 20%, 일반 금융 유니버스 5% 상한(+정기변경 25% 실링, 30%→25% 수시변경)",
    "months": [
@@ -4020,7 +4020,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4059,7 +4059,7 @@
    "market_cap": 292637500000,
    "shares": 57100000,
    "close": 5125.0,
-   "nav": 5129.9,
+   "nav": 5129.96,
    "schedule_label": "1·4·7·10월 전월 말 D+11",
    "schedule_detail": "분기 말 기준일 뒤 11번째 영업일에 PDF 반영. 실측 2026-10-19. 같은 방식의 RISE AI전력인프라가 네 번 연속 같은 날짜 규칙으로 확인됨 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -4083,28 +4083,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
-    "count": 2,
-    "total_sell": 2663001250,
+    "count": 1,
+    "total_sell": 2516682500,
     "items": [
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 25.72,
+      "weight": 25.86,
       "cap_pct": 25.0,
-      "excess_pp": 0.72,
-      "sell_amount": 2106990000
-     },
-     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "weight": 25.19,
-      "cap_pct": 25.0,
-      "excess_pp": 0.19,
-      "sell_amount": 556011250
+      "excess_pp": 0.86,
+      "sell_amount": 2516682500
      }
     ]
    },
@@ -4145,7 +4137,7 @@
    "market_cap": 284206000000,
    "shares": 5200000,
    "close": 54655.0,
-   "nav": 54516.9,
+   "nav": 54520.68,
    "schedule_label": "수시",
    "schedule_detail": "유가증권시장 전 종목 지수 — 신규상장·상장폐지 수시 반영",
    "months": [],
@@ -4161,7 +4153,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -4191,7 +4183,7 @@
    "market_cap": 273779200000,
    "shares": 23440000,
    "close": 11680.0,
-   "nav": 11665.33,
+   "nav": 11664.64,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스닥150 정기변경(6·12월)",
    "months": [
@@ -4210,7 +4202,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4249,7 +4241,7 @@
    "market_cap": 262515000000,
    "shares": 5500000,
    "close": 47730.0,
-   "nav": 47686.38,
+   "nav": 47691.62,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -4268,7 +4260,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4307,7 +4299,7 @@
    "market_cap": 258232500000,
    "shares": 34500000,
    "close": 7485.0,
-   "nav": 7451.49,
+   "nav": 7451.16,
    "schedule_label": "6·12월",
    "schedule_detail": "스코어 상위 10종목, 개별 20% 실링. 정기변경 연 2회(6·12월 옵션만기일 익주 첫 영업일)",
    "months": [
@@ -4326,7 +4318,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4365,7 +4357,7 @@
    "market_cap": 249382000000,
    "shares": 37900000,
    "close": 6580.0,
-   "nav": 6555.85,
+   "nav": 6556.89,
    "schedule_label": "3·9월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2026-03-13, 09-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -4387,7 +4379,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
@@ -4449,7 +4441,7 @@
    "market_cap": 248561250000,
    "shares": 17850000,
    "close": 13925.0,
-   "nav": 13905.83,
+   "nav": 13908.04,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -4467,7 +4459,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4504,7 +4496,7 @@
    "market_cap": 237046500000,
    "shares": 12150000,
    "close": 19510.0,
-   "nav": 19478.95,
+   "nav": 19477.95,
    "schedule_label": "2·8월",
    "schedule_detail": "1·7월말 평가 선정, 2·8월 만기일 다음주 첫 영업일 정기변경(반기)",
    "months": [
@@ -4523,7 +4515,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 8.0,
     "verified": true,
@@ -4593,7 +4585,7 @@
    "market_cap": 236857000000,
    "shares": 8200000,
    "close": 28885.0,
-   "nav": 28881.17,
+   "nav": 28881.72,
    "schedule_label": "5·11월",
    "schedule_detail": "개별종목 10% 실링. 정기변경 연 2회(5·11월 첫 영업일)",
    "months": [
@@ -4612,36 +4604,36 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
     "count": 3,
-    "total_sell": 18948560000,
+    "total_sell": 18939085720,
     "items": [
      {
       "code": "218410",
       "name": "RFHIC",
-      "weight": 13.8,
+      "weight": 13.796,
       "cap_pct": 10.0,
-      "excess_pp": 3.8,
-      "sell_amount": 9000566000
+      "excess_pp": 3.796,
+      "sell_amount": 8991091720
      },
      {
       "code": "099320",
       "name": "쎄트렉아이",
-      "weight": 13.79,
+      "weight": 13.792,
       "cap_pct": 10.0,
-      "excess_pp": 3.79,
-      "sell_amount": 8976880300
+      "excess_pp": 3.792,
+      "sell_amount": 8981617440
      },
      {
       "code": "347700",
       "name": "스피어",
-      "weight": 10.41,
+      "weight": 10.408,
       "cap_pct": 10.0,
-      "excess_pp": 0.41,
-      "sell_amount": 971113700
+      "excess_pp": 0.408,
+      "sell_amount": 966376560
      }
     ]
    },
@@ -4682,7 +4674,7 @@
    "market_cap": 229400000000,
    "shares": 14800000,
    "close": 15500.0,
-   "nav": 15519.27,
+   "nav": 15518.81,
    "schedule_label": "6·12월",
    "schedule_detail": "유동시총 가중. 5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+2 정기변경(연2회). 종목당 20% 상한, 30%→25% 수시변경",
    "months": [
@@ -4701,7 +4693,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4740,7 +4732,7 @@
    "market_cap": 216960000000,
    "shares": 27120000,
    "close": 8000.0,
-   "nav": 7996.42,
+   "nav": 7996.39,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "동일가중. 5·11월말 종목선정; 3·6·9·12월 KOSPI200 옵션 만기일 다음주 첫 영업일부터 3영업일간 정기변경(3·9월은 편출입 없이 비중조절)",
    "months": [
@@ -4761,7 +4753,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4800,7 +4792,7 @@
    "market_cap": 210392000000,
    "shares": 18200000,
    "close": 11560.0,
-   "nav": 11565.07,
+   "nav": 11566.23,
    "schedule_label": "6·12월 D+1 (3일 분할)",
    "schedule_detail": "만기 다음 영업일부터 3영업일에 나눠 리밸런싱. 실측 2026-06-12·15·16, 12-11·14·15 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -4819,7 +4811,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4858,7 +4850,7 @@
    "market_cap": 195921000000,
    "shares": 19800000,
    "close": 9895.0,
-   "nav": 9900.3,
+   "nav": 9899.77,
    "schedule_label": "1·4·7·10월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2026-01-12, 04-13, 07-13, 10-12 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -4879,7 +4871,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4918,7 +4910,7 @@
    "market_cap": 194610600000,
    "shares": 52740000,
    "close": 3690.0,
-   "nav": 3701.29,
+   "nav": 3701.1,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "연4회 정기변경(1·4·7·10월 옵션 만기일 익일). 개별종목 최대 10% 실링(지수채용비중 상한 10%).",
    "months": [
@@ -4939,7 +4931,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
@@ -5017,7 +5009,7 @@
    "market_cap": 192627000000,
    "shares": 30600000,
    "close": 6295.0,
-   "nav": 6293.82,
+   "nav": 6294.37,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -5035,7 +5027,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5072,7 +5064,7 @@
    "market_cap": 177412000000,
    "shares": 6800000,
    "close": 26090.0,
-   "nav": 26039.64,
+   "nav": 26044.87,
    "schedule_label": "5월 D+4",
    "schedule_detail": "5월 만기 뒤 4번째 영업일. 실측 2026-05-20(턴오버 34%p). 옛 등록값(익주 둘째 영업일)보다 하루 뒤 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -5093,7 +5085,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5130,7 +5122,7 @@
    "market_cap": 170829600000,
    "shares": 18960000,
    "close": 9010.0,
-   "nav": 9008.59,
+   "nav": 9008.18,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -5149,7 +5141,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5188,7 +5180,7 @@
    "market_cap": 168360000000,
    "shares": 6000000,
    "close": 28060.0,
-   "nav": 28043.79,
+   "nav": 28043.31,
    "schedule_label": "6·12월 D+2 (2일 분할)",
    "schedule_detail": "만기 뒤 2번째·3번째 영업일 이틀에 절반씩. 실측 2025-12-15·16, 2026-06-15·16, 12-14·15 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -5207,20 +5199,20 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": false,
     "count": 1,
-    "total_sell": 185196000,
+    "total_sell": 193614000,
     "items": [
      {
       "code": "010060",
       "name": "OCI홀딩스",
-      "weight": 20.11,
+      "weight": 20.115,
       "cap_pct": 20.0,
-      "excess_pp": 0.11,
-      "sell_amount": 185196000
+      "excess_pp": 0.115,
+      "sell_amount": 193614000
      }
     ]
    },
@@ -5261,7 +5253,7 @@
    "market_cap": 166996000000,
    "shares": 4150000,
    "close": 40240.0,
-   "nav": 40347.47,
+   "nav": 40348.28,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -5280,7 +5272,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5319,7 +5311,7 @@
    "market_cap": 164946750000,
    "shares": 14450000,
    "close": 11415.0,
-   "nav": 11415.58,
+   "nav": 11415.05,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "개별종목 10% 실링(복합기업 7%). 정기변경 분기(3·6·9·12월 옵션만기일 익주 첫 영업일)",
    "months": [
@@ -5340,36 +5332,36 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": false,
     "count": 3,
-    "total_sell": 5657673525,
+    "total_sell": 5096854575,
     "items": [
      {
       "code": "083650",
       "name": "비에이치아이",
-      "weight": 22.6,
+      "weight": 22.48,
       "cap_pct": 20.0,
-      "excess_pp": 2.6,
-      "sell_amount": 4288615500
+      "excess_pp": 2.48,
+      "sell_amount": 4090679400
      },
      {
       "code": "000720",
       "name": "현대건설",
-      "weight": 20.57,
+      "weight": 20.54,
       "cap_pct": 20.0,
-      "excess_pp": 0.57,
-      "sell_amount": 940196475
+      "excess_pp": 0.54,
+      "sell_amount": 890712450
      },
      {
       "code": "034020",
       "name": "두산에너빌리티",
-      "weight": 20.26,
+      "weight": 20.07,
       "cap_pct": 20.0,
-      "excess_pp": 0.26,
-      "sell_amount": 428861550
+      "excess_pp": 0.07,
+      "sell_amount": 115462725
      }
     ]
    },
@@ -5410,7 +5402,7 @@
    "market_cap": 163817500000,
    "shares": 11500000,
    "close": 14245.0,
-   "nav": 14255.64,
+   "nav": 14255.04,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "분기 리밸런싱. 3·6·9·12월 만기일 D+2 정기변경(수시 25% 상한)",
    "months": [
@@ -5431,20 +5423,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 1539884500,
+    "total_sell": 1163104250,
     "items": [
      {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "weight": 20.94,
+      "weight": 20.71,
       "cap_pct": 20.0,
-      "excess_pp": 0.94,
-      "sell_amount": 1539884500
+      "excess_pp": 0.71,
+      "sell_amount": 1163104250
      }
     ]
    },
@@ -5485,7 +5477,7 @@
    "market_cap": 161277250000,
    "shares": 37550000,
    "close": 4295.0,
-   "nav": 4305.96,
+   "nav": 4305.83,
    "schedule_label": "1·4·7·10월 첫 영업일",
    "schedule_detail": "분기 첫 영업일. 실측 2026-01-02, 03-31(PDF 전일 반영), 07-01, 10-01. 옛 등록값은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -5509,8 +5501,23 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
-   "breach_summary": null,
+   "holdings_asof": "2026-12-28",
+   "breach_summary": {
+    "cap_pct": 20.0,
+    "verified": true,
+    "count": 1,
+    "total_sell": 145149525,
+    "items": [
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "weight": 20.09,
+      "cap_pct": 20.0,
+      "excess_pp": 0.09,
+      "sell_amount": 145149525
+     }
+    ]
+   },
    "rebalance": {
     "dates": [
      "2027-01-04",
@@ -5548,7 +5555,7 @@
    "market_cap": 143977500000,
    "shares": 13500000,
    "close": 10665.0,
-   "nav": 10609.1,
+   "nav": 10609.68,
    "schedule_label": "6·12월",
    "schedule_detail": "6·12월 선물옵션 만기주 다음주 첫 영업일 정기변경(섹터 커버리지 시리즈)",
    "months": [
@@ -5567,7 +5574,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5606,7 +5613,7 @@
    "market_cap": 141212500000,
    "shares": 5500000,
    "close": 25675.0,
-   "nav": 25733.3,
+   "nav": 25734.23,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. SOL PDF 에는 2026-06-18 에 반영(TR 상품) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -5624,28 +5631,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 3205523750,
+    "total_sell": 3262008750,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 17.13,
+      "weight": 17.03,
       "cap_pct": 15.0,
-      "excess_pp": 2.13,
-      "sell_amount": 3007826250
+      "excess_pp": 2.03,
+      "sell_amount": 2866613750
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.14,
+      "weight": 15.28,
       "cap_pct": 15.0,
-      "excess_pp": 0.14,
-      "sell_amount": 197697500
+      "excess_pp": 0.28,
+      "sell_amount": 395395000
      }
     ]
    },
@@ -5684,7 +5691,7 @@
    "market_cap": 140578750000,
    "shares": 26650000,
    "close": 5275.0,
-   "nav": 5263.11,
+   "nav": 5262.84,
    "schedule_label": "3·6·9·12월 D+1",
    "schedule_detail": "분기 만기 다음 영업일. 실측 2025-12-12, 2026-03-13, 06-12, 09-11, 12-11 다섯 번 모두 일치. 옛 등록값은 오류. Top4 85%(종목별 최대 22%) 규칙은 그대로 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -5708,20 +5715,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 22.0,
     "verified": true,
     "count": 1,
-    "total_sell": 168694500,
+    "total_sell": 323331125,
     "items": [
      {
       "code": "009540",
       "name": "HD한국조선해양",
-      "weight": 22.12,
+      "weight": 22.23,
       "cap_pct": 22.0,
-      "excess_pp": 0.12,
-      "sell_amount": 168694500
+      "excess_pp": 0.23,
+      "sell_amount": 323331125
      }
     ]
    },
@@ -5762,7 +5769,7 @@
    "market_cap": 139617600000,
    "shares": 4080000,
    "close": 34220.0,
-   "nav": 34209.57,
+   "nav": 34208.63,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경(9월 만기 다음 영업일). 실측 2026-09-11 편입 8·편출 27. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -5780,7 +5787,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5817,7 +5824,7 @@
    "market_cap": 139464000000,
    "shares": 1300000,
    "close": 107280.0,
-   "nav": 107266.37,
+   "nav": 107274.98,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -5875,7 +5882,7 @@
    "market_cap": 139242000000,
    "shares": 6900000,
    "close": 20180.0,
-   "nav": 20198.98,
+   "nav": 20199.41,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "연4회 정기변경(3·6·9·12월 주가지수 선물옵션 만기일). 내재가치(Fundamental value) 반영 시가총액가중, 편입비중 상한(Ceiling) 25%.",
    "months": [
@@ -5896,7 +5903,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5935,7 +5942,7 @@
    "market_cap": 135930000000,
    "shares": 11500000,
    "close": 11820.0,
-   "nav": 11859.88,
+   "nav": 11859.37,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스닥150 정기변경(6·12월)",
    "months": [
@@ -5954,7 +5961,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5993,7 +6000,7 @@
    "market_cap": 131588500000,
    "shares": 6850000,
    "close": 19210.0,
-   "nav": 19260.93,
+   "nav": 19260.08,
    "schedule_label": "6·12월",
    "schedule_detail": "유동시총 가중. 5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+2 정기변경(연2회). 종목당 20% 상한, 30%→25% 수시변경",
    "months": [
@@ -6012,7 +6019,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6051,7 +6058,7 @@
    "market_cap": 131094000000,
    "shares": 3600000,
    "close": 36415.0,
-   "nav": 36341.66,
+   "nav": 36349.07,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -6070,7 +6077,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6109,7 +6116,7 @@
    "market_cap": 129298500000,
    "shares": 17700000,
    "close": 7305.0,
-   "nav": 7313.91,
+   "nav": 7313.78,
    "schedule_label": "3·6·9·12월 익주 첫 영업일",
    "schedule_detail": "iSelect 반도체 TOP2+전략산업(NH투자증권). 10종목, 개별 25% 상한, 반도체 최소 40%. 옵션만기일 익주 첫 영업일(증권사 신규상장 리포트). 실측 2026-09-14, 12-14 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -6130,7 +6137,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6169,7 +6176,7 @@
    "market_cap": 127053000000,
    "shares": 5700000,
    "close": 22290.0,
-   "nav": 22209.66,
+   "nav": 22208.73,
    "schedule_label": "6·12월",
    "schedule_detail": "자동차 TOP3 각 25%, 플러스 10종목 각 10%. 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
    "months": [
@@ -6191,28 +6198,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 2172606300,
+    "total_sell": 2566470600,
     "items": [
      {
       "code": "012330",
       "name": "현대모비스",
-      "weight": 26.17,
+      "weight": 26.38,
       "cap_pct": 25.0,
-      "excess_pp": 1.17,
-      "sell_amount": 1486520100
+      "excess_pp": 1.38,
+      "sell_amount": 1753331400
      },
      {
       "code": "005380",
       "name": "현대차",
-      "weight": 25.54,
+      "weight": 25.64,
       "cap_pct": 25.0,
-      "excess_pp": 0.54,
-      "sell_amount": 686086200
+      "excess_pp": 0.64,
+      "sell_amount": 813139200
      }
     ]
    },
@@ -6253,7 +6260,7 @@
    "market_cap": 126626500000,
    "shares": 2300000,
    "close": 55055.0,
-   "nav": 54933.75,
+   "nav": 54935.44,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -6272,7 +6279,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6311,7 +6318,7 @@
    "market_cap": 125268250000,
    "shares": 5450000,
    "close": 22985.0,
-   "nav": 23013.79,
+   "nav": 23016.01,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "3·6·9·12월말 종목선정 → 1·4·7·10월 선물옵션 만기일 D+2 정기변경(분기). 최대종목 15%, 그 외 10% 상한",
    "months": [
@@ -6335,28 +6342,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 4810300800,
+    "total_sell": 4998203175,
     "items": [
-     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "weight": 17.04,
-      "cap_pct": 15.0,
-      "excess_pp": 2.04,
-      "sell_amount": 2555472300
-     },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 16.8,
+      "weight": 17.0,
       "cap_pct": 15.0,
-      "excess_pp": 1.8,
-      "sell_amount": 2254828500
+      "excess_pp": 2.0,
+      "sell_amount": 2505365000
+     },
+     {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "weight": 16.99,
+      "cap_pct": 15.0,
+      "excess_pp": 1.99,
+      "sell_amount": 2492838175
      }
     ]
    },
@@ -6397,7 +6404,7 @@
    "market_cap": 120710550000,
    "shares": 2010000,
    "close": 60055.0,
-   "nav": 60401.34,
+   "nav": 60420.85,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피50 정기변경(6·12월)",
    "months": [
@@ -6416,7 +6423,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6455,7 +6462,7 @@
    "market_cap": 120704000000,
    "shares": 16400000,
    "close": 7360.0,
-   "nav": 7390.95,
+   "nav": 7390.47,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -6474,7 +6481,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6513,7 +6520,7 @@
    "market_cap": 120120000000,
    "shares": 15600000,
    "close": 7700.0,
-   "nav": 7694.37,
+   "nav": 7693.98,
    "schedule_label": "3·6·9·12월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2025-12-15, 2026-03-16, 06-15, 09-14, 12-14 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -6537,28 +6544,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 396396000,
+    "total_sell": 504504000,
     "items": [
      {
       "code": "041510",
       "name": "에스엠",
-      "weight": 25.32,
+      "weight": 25.35,
       "cap_pct": 25.0,
-      "excess_pp": 0.32,
-      "sell_amount": 384384000
+      "excess_pp": 0.35,
+      "sell_amount": 420420000
      },
      {
       "code": "352820",
       "name": "하이브",
-      "weight": 25.01,
+      "weight": 25.07,
       "cap_pct": 25.0,
-      "excess_pp": 0.01,
-      "sell_amount": 12012000
+      "excess_pp": 0.07,
+      "sell_amount": 84084000
      }
     ]
    },
@@ -6599,7 +6606,7 @@
    "market_cap": 116410000000,
    "shares": 3500000,
    "close": 33260.0,
-   "nav": 33255.96,
+   "nav": 33254.68,
    "schedule_label": "6·12월",
    "schedule_detail": "기초 유니버스 상위 20종목, 개별 20% 실링. 정기변경 연 2회(6·12월 옵션만기일 익주 첫 영업일)",
    "months": [
@@ -6680,7 +6687,7 @@
    "market_cap": 107727750000,
    "shares": 19050000,
    "close": 5655.0,
-   "nav": 5647.96,
+   "nav": 5648.05,
    "schedule_label": "3·6·9·12월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2026-03-16, 06-15, 09-14, 12-14 (12월은 D-1·D0 에 일부 선매매) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -6704,28 +6711,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 25.0,
     "verified": true,
     "count": 2,
-    "total_sell": 1615916250,
+    "total_sell": 1368142425,
     "items": [
-     {
-      "code": "047050",
-      "name": "포스코인터내셔널",
-      "weight": 25.92,
-      "cap_pct": 25.0,
-      "excess_pp": 0.92,
-      "sell_amount": 991095300
-     },
      {
       "code": "005490",
       "name": "POSCO홀딩스",
-      "weight": 25.58,
+      "weight": 25.75,
       "cap_pct": 25.0,
-      "excess_pp": 0.58,
-      "sell_amount": 624820950
+      "excess_pp": 0.75,
+      "sell_amount": 807958125
+     },
+     {
+      "code": "047050",
+      "name": "포스코인터내셔널",
+      "weight": 25.52,
+      "cap_pct": 25.0,
+      "excess_pp": 0.52,
+      "sell_amount": 560184300
      }
     ]
    },
@@ -6766,7 +6773,7 @@
    "market_cap": 105523750000,
    "shares": 3550000,
    "close": 29725.0,
-   "nav": 29730.52,
+   "nav": 29725.15,
    "schedule_label": "수시",
    "schedule_detail": "유가증권시장 전 종목 지수 — 신규상장·상장폐지 수시 반영",
    "months": [],
@@ -6782,7 +6789,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -6812,7 +6819,7 @@
    "market_cap": 100161000000,
    "shares": 3100000,
    "close": 32310.0,
-   "nav": 32259.04,
+   "nav": 32258.52,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 선정, 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경(스타일 지수)",
    "months": [
@@ -6831,7 +6838,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6870,7 +6877,7 @@
    "market_cap": 99301000000,
    "shares": 24950000,
    "close": 3980.0,
-   "nav": 3961.7,
+   "nav": 3961.61,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+2 정기변경(연2회). 수시변경 30%→25%",
    "months": [
@@ -6889,20 +6896,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
-    "count": 1,
-    "total_sell": 1072450800,
+    "count": 2,
+    "total_sell": 1360423700,
     "items": [
      {
       "code": "051910",
       "name": "LG화학",
-      "weight": 21.08,
+      "weight": 21.16,
       "cap_pct": 20.0,
-      "excess_pp": 1.08,
-      "sell_amount": 1072450800
+      "excess_pp": 1.16,
+      "sell_amount": 1151891600
+     },
+     {
+      "code": "005490",
+      "name": "POSCO홀딩스",
+      "weight": 20.21,
+      "cap_pct": 20.0,
+      "excess_pp": 0.21,
+      "sell_amount": 208532100
      }
     ]
    },
@@ -6943,7 +6958,7 @@
    "market_cap": 89544000000,
    "shares": 7800000,
    "close": 11480.0,
-   "nav": 11466.22,
+   "nav": 11465.55,
    "schedule_label": "6·12월",
    "schedule_detail": "공기업·사기업 각 최대 20% 제한. 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
    "months": [
@@ -6962,20 +6977,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 402948000,
+    "total_sell": 214905600,
     "items": [
      {
       "code": "034020",
       "name": "두산에너빌리티",
-      "weight": 20.45,
+      "weight": 20.24,
       "cap_pct": 20.0,
-      "excess_pp": 0.45,
-      "sell_amount": 402948000
+      "excess_pp": 0.24,
+      "sell_amount": 214905600
      }
     ]
    },
@@ -7016,7 +7031,7 @@
    "market_cap": 89199000000,
    "shares": 4950000,
    "close": 18020.0,
-   "nav": 18005.48,
+   "nav": 18006.71,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 선정, 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경",
    "months": [
@@ -7035,28 +7050,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 1248786000,
+    "total_sell": 2042657100,
     "items": [
      {
       "code": "005380",
       "name": "현대차",
-      "weight": 16.01,
+      "weight": 16.43,
       "cap_pct": 15.0,
-      "excess_pp": 1.01,
-      "sell_amount": 900909900
+      "excess_pp": 1.43,
+      "sell_amount": 1275545700
      },
      {
       "code": "012330",
       "name": "현대모비스",
-      "weight": 15.39,
+      "weight": 15.86,
       "cap_pct": 15.0,
-      "excess_pp": 0.39,
-      "sell_amount": 347876100
+      "excess_pp": 0.86,
+      "sell_amount": 767111400
      }
     ]
    },
@@ -7097,7 +7112,7 @@
    "market_cap": 87772500000,
    "shares": 4150000,
    "close": 21150.0,
-   "nav": 21041.61,
+   "nav": 21042.45,
    "schedule_label": "6·12월",
    "schedule_detail": "개별종목 최대 20%(계열 지분보유 종목 3%). 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
    "months": [
@@ -7116,20 +7131,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 149213250,
+    "total_sell": 152724150,
     "items": [
      {
       "code": "012450",
       "name": "한화에어로스페이스",
-      "weight": 20.17,
+      "weight": 20.174,
       "cap_pct": 20.0,
-      "excess_pp": 0.17,
-      "sell_amount": 149213250
+      "excess_pp": 0.174,
+      "sell_amount": 152724150
      }
     ]
    },
@@ -7170,7 +7185,7 @@
    "market_cap": 86658000000,
    "shares": 3300000,
    "close": 26260.0,
-   "nav": 26152.62,
+   "nav": 26152.15,
    "schedule_label": "6·12월 D+1 (6월 종목교체·12월 비중조정)",
    "schedule_detail": "6월 만기 다음 날 종목 교체(2026-06-12 39%p), 12월은 비중만 조정(3%p) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -7189,28 +7204,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 5.0,
     "verified": true,
     "count": 2,
-    "total_sell": 251308200,
+    "total_sell": 155984400,
     "items": [
      {
       "code": "005830",
       "name": "DB손해보험",
-      "weight": 5.15,
+      "weight": 5.1,
       "cap_pct": 5.0,
-      "excess_pp": 0.15,
-      "sell_amount": 129987000
+      "excess_pp": 0.1,
+      "sell_amount": 86658000
      },
      {
       "code": "029780",
       "name": "삼성카드",
-      "weight": 5.14,
+      "weight": 5.08,
       "cap_pct": 5.0,
-      "excess_pp": 0.14,
-      "sell_amount": 121321200
+      "excess_pp": 0.08,
+      "sell_amount": 69326400
      }
     ]
    },
@@ -7251,7 +7266,7 @@
    "market_cap": 85785000000,
    "shares": 4750000,
    "close": 18060.0,
-   "nav": 18066.59,
+   "nav": 18065.59,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 선정, 6·12월 선물옵션 만기일 익주 첫 영업일 정기변경",
    "months": [
@@ -7270,7 +7285,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
@@ -7340,7 +7355,7 @@
    "market_cap": 82271000000,
    "shares": 2300000,
    "close": 35770.0,
-   "nav": 35971.16,
+   "nav": 35971.82,
    "schedule_label": "2·5·8·11월 말",
    "schedule_detail": "MSCI 분기 리뷰(2·5·8·11월)",
    "months": [
@@ -7400,7 +7415,7 @@
    "market_cap": 81558750000,
    "shares": 3250000,
    "close": 25095.0,
-   "nav": 25023.77,
+   "nav": 25029.98,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. 실측 2026-06-12. (2026-05-15 상한 수시 조정) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -7418,7 +7433,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
@@ -7478,7 +7493,7 @@
    "market_cap": 80356200000,
    "shares": 23880000,
    "close": 3365.0,
-   "nav": 3367.65,
+   "nav": 3367.48,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "연4회 정기변경(1·4·7·10월 옵션 만기일 익일). 개별종목 최대 10% 실링.",
    "months": [
@@ -7499,7 +7514,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
@@ -7585,7 +7600,7 @@
    "market_cap": 79344000000,
    "shares": 2400000,
    "close": 33060.0,
-   "nav": 32990.91,
+   "nav": 32993.63,
    "schedule_label": "6·12월",
    "schedule_detail": "유동시총 가중. 5·11월말 종목선정 → 6·12월 선물옵션 만기 익주 첫 영업일 정기변경(연2회). 한 종목 25% 초과 시 최상위 25%·차상위부터 10% 실링",
    "months": [
@@ -7607,8 +7622,23 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
-   "breach_summary": null,
+   "holdings_asof": "2026-12-28",
+   "breach_summary": {
+    "cap_pct": 25.0,
+    "verified": true,
+    "count": 1,
+    "total_sell": 87278400,
+    "items": [
+     {
+      "code": "005930",
+      "name": "삼성전자",
+      "weight": 25.11,
+      "cap_pct": 25.0,
+      "excess_pp": 0.11,
+      "sell_amount": 87278400
+     }
+    ]
+   },
    "rebalance": {
     "dates": [
      "2027-06-14",
@@ -7646,7 +7676,7 @@
    "market_cap": 78960000000,
    "shares": 5250000,
    "close": 15040.0,
-   "nav": 15066.83,
+   "nav": 15065.78,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "화장품 TOP3 각 20% 고정, 플러스 종목 각 7%. 3·6·9·12월말 선정, 1·4·7·10월 만기일 D+2 정기변경",
    "months": [
@@ -7670,20 +7700,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
     "count": 1,
-    "total_sell": 4058544000,
+    "total_sell": 4327008000,
     "items": [
      {
       "code": "192820",
       "name": "코스맥스",
-      "weight": 25.14,
+      "weight": 25.48,
       "cap_pct": 20.0,
-      "excess_pp": 5.14,
-      "sell_amount": 4058544000
+      "excess_pp": 5.48,
+      "sell_amount": 4327008000
      }
     ]
    },
@@ -7724,7 +7754,7 @@
    "market_cap": 78555000000,
    "shares": 3000000,
    "close": 26185.0,
-   "nav": 26155.23,
+   "nav": 26155.8,
    "schedule_label": "6·12월",
    "schedule_detail": "연2회, 6·12월 선물옵션 만기일 다음주 첫 영업일 정기변경. 시총1위=전월 시장평균비중의 70%, 그 외 7% 상한",
    "months": [
@@ -7746,7 +7776,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -7785,7 +7815,7 @@
    "market_cap": 74834750000,
    "shares": 6350000,
    "close": 11785.0,
-   "nav": 11764.92,
+   "nav": 11764.46,
    "schedule_label": "6·12월 D+4",
    "schedule_detail": "만기 뒤 4번째 영업일. 실측 2025-12-17, 2026-06-17, 12-16 세 번 모두 일치(턴오버 22~34%p). 옛 등록값(만기일 당일)은 오류 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -7804,7 +7834,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -7843,7 +7873,7 @@
    "market_cap": 73942750000,
    "shares": 1450000,
    "close": 50995.0,
-   "nav": 50817.87,
+   "nav": 50819.96,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11(턴오버 24%p). 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -7861,7 +7891,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -7898,7 +7928,7 @@
    "market_cap": 72279800000,
    "shares": 8740000,
    "close": 8270.0,
-   "nav": 8256.91,
+   "nav": 8256.52,
    "schedule_label": "6·12월",
    "schedule_detail": "6·12월 선물옵션 만기주 다음주 첫 영업일 정기변경(섹터 커버리지 시리즈)",
    "months": [
@@ -7917,7 +7947,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -7956,7 +7986,7 @@
    "market_cap": 71461000000,
    "shares": 2600000,
    "close": 27485.0,
-   "nav": 27462.13,
+   "nav": 27463.57,
    "schedule_label": "수시",
    "schedule_detail": "유가증권시장 전 종목 지수 — 신규상장·상장폐지 수시 반영",
    "months": [],
@@ -7972,7 +8002,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -8002,7 +8032,7 @@
    "market_cap": 67651500000,
    "shares": 2100000,
    "close": 32215.0,
-   "nav": 32221.95,
+   "nav": 32220.15,
    "schedule_label": "6·12월",
    "schedule_detail": "최대 20종목, 개별 최대 10%·최소 2% 실링. 정기변경 연 2회(6·12월 코스피200 선물옵션 만기 2영업일 후)",
    "months": [
@@ -8083,7 +8113,7 @@
    "market_cap": 66984800000,
    "shares": 5920000,
    "close": 11315.0,
-   "nav": 11302.98,
+   "nav": 11302.75,
    "schedule_label": "6·12월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2025-12-15, 2026-06-15, 12-14 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8102,7 +8132,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8141,7 +8171,7 @@
    "market_cap": 64688000000,
    "shares": 2600000,
    "close": 24880.0,
-   "nav": 24785.54,
+   "nav": 24787.45,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. 실측 2026-06-12 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -8159,28 +8189,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 1436073600,
+    "total_sell": 1436720480,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 17.01,
+      "weight": 17.014,
       "cap_pct": 15.0,
-      "excess_pp": 2.01,
-      "sell_amount": 1300228800
+      "excess_pp": 2.014,
+      "sell_amount": 1302816320
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.21,
+      "weight": 15.207,
       "cap_pct": 15.0,
-      "excess_pp": 0.21,
-      "sell_amount": 135844800
+      "excess_pp": 0.207,
+      "sell_amount": 133904160
      }
     ]
    },
@@ -8219,7 +8249,7 @@
    "market_cap": 63857500000,
    "shares": 4100000,
    "close": 15575.0,
-   "nav": 15548.28,
+   "nav": 15551.17,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11. 옛 등록값 6·12월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8237,7 +8267,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8274,7 +8304,7 @@
    "market_cap": 63833750000,
    "shares": 11450000,
    "close": 5575.0,
-   "nav": 5563.75,
+   "nav": 5563.5,
    "schedule_label": "3·9월",
    "schedule_detail": "반기 정기변경(3월·9월 선물옵션 만기일 익영업일). 4개 산업군(2차전지·바이오·인터넷·게임) 각 시총 상위 3종목=12종목, 각 종목 1/12(약8.33%) 동일가중.",
    "months": [
@@ -8293,7 +8323,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8332,7 +8362,7 @@
    "market_cap": 63445200000,
    "shares": 2940000,
    "close": 21580.0,
-   "nav": 21592.35,
+   "nav": 21591.53,
    "schedule_label": "6·12월 D+1 (6월 종목교체·12월 비중조정)",
    "schedule_detail": "6월 만기 다음 날 종목 교체(2026-06-12 30%p), 12월 만기 다음 날은 비중만 조정(2025-12-12, 2026-12-11 각 2~3%p) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8351,7 +8381,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 3.0,
     "verified": true,
@@ -8421,7 +8451,7 @@
    "market_cap": 62287200000,
    "shares": 25320000,
    "close": 2460.0,
-   "nav": 2455.11,
+   "nav": 2455.0,
    "schedule_label": "1·4·7·10월",
    "schedule_detail": "연4회 정기변경(1·4·7·10월 옵션 만기일 익일). 개별종목 최대 10% 실링.",
    "months": [
@@ -8442,7 +8472,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
@@ -8504,7 +8534,7 @@
    "market_cap": 62020350000,
    "shares": 1890000,
    "close": 32815.0,
-   "nav": 32754.37,
+   "nav": 32754.45,
    "schedule_label": "6·12월 D+1 (6월 종목교체·12월 비중조정)",
    "schedule_detail": "6월 만기 다음 날 종목 교체(2026-06-12 39%p), 12월은 비중만 조정(2~3%p) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8523,7 +8553,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 5.0,
     "verified": true,
@@ -8585,7 +8615,7 @@
    "market_cap": 58761750000,
    "shares": 2350000,
    "close": 25005.0,
-   "nav": 25071.14,
+   "nav": 25070.78,
    "schedule_label": "6월 D+1, 연 1회",
    "schedule_detail": "코리아 밸류업 지수 연 1회. 2026-06 구간에 편입 20·편출 19 확인(날짜는 PDF 공백으로 미특정) · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8663,7 +8693,7 @@
    "market_cap": 56625000000,
    "shares": 7550000,
    "close": 7500.0,
-   "nav": 7490.69,
+   "nav": 7491.08,
    "schedule_label": "1·4·7·10월 3번째 영업일",
    "schedule_detail": "Akros 삼성SK그룹TOP4+. 분기 말 영업일에 비중 결정, 3영업일 후 적용(운용사 상품 페이지). 그룹별 1등급 2종목 25%·15% 고정. 실측 2026-10-06 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8684,7 +8714,7 @@
    },
    "cap_verified": false,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8723,7 +8753,7 @@
    "market_cap": 54461250000,
    "shares": 5875000,
    "close": 9270.0,
-   "nav": 9251.77,
+   "nav": 9251.83,
    "schedule_label": "2·5·8·11월 말",
    "schedule_detail": "해당 월 마지막 영업일. 실측 2026-11-30. 옛 등록값은 추정 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8744,28 +8774,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 642642750,
+    "total_sell": 631750500,
     "items": [
      {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "weight": 15.89,
+      "weight": 15.66,
       "cap_pct": 15.0,
-      "excess_pp": 0.89,
-      "sell_amount": 484705125
+      "excess_pp": 0.66,
+      "sell_amount": 359444250
      },
      {
       "code": "005490",
       "name": "POSCO홀딩스",
-      "weight": 15.29,
+      "weight": 15.5,
       "cap_pct": 15.0,
-      "excess_pp": 0.29,
-      "sell_amount": 157937625
+      "excess_pp": 0.5,
+      "sell_amount": 272306250
      }
     ]
    },
@@ -8806,7 +8836,7 @@
    "market_cap": 53962500000,
    "shares": 2500000,
    "close": 21585.0,
-   "nav": 21611.98,
+   "nav": 21610.81,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 선정, 6·12월 만기일 D+4/D+5 정기변경",
    "months": [
@@ -8887,7 +8917,7 @@
    "market_cap": 52741000000,
    "shares": 2600000,
    "close": 20285.0,
-   "nav": 20310.75,
+   "nav": 20307.92,
    "schedule_label": "1·4·7·10월 전월 말 D+4",
    "schedule_detail": "분기 말 기준일 + 4영업일에 PDF 반영. 실측 2026-01-07, 04-06, 07-06, 10-07 네 번 모두 일치. 옛 등록값(3·6·9·12월 만기일 기준)은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8908,7 +8938,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -8947,7 +8977,7 @@
    "market_cap": 52411500000,
    "shares": 1900000,
    "close": 27585.0,
-   "nav": 27558.04,
+   "nav": 27560.44,
    "schedule_label": "3·9월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2026-03-13, 09-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -8966,7 +8996,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9005,7 +9035,7 @@
    "market_cap": 51009750000,
    "shares": 4050000,
    "close": 12595.0,
-   "nav": 12592.31,
+   "nav": 12591.62,
    "schedule_label": "3·6·9·12월 D+1",
    "schedule_detail": "분기 만기 다음 영업일. 실측 2025-12-12, 2026-03-13, 06-12, 09-14, 12-11. 옛 등록값은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -9029,7 +9059,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9068,7 +9098,7 @@
    "market_cap": 50568000000,
    "shares": 1400000,
    "close": 36120.0,
-   "nav": 36104.77,
+   "nav": 36108.29,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2025-12-12, 2026-06-12, 12-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -9087,7 +9117,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9126,7 +9156,7 @@
    "market_cap": 49691250000,
    "shares": 1750000,
    "close": 28395.0,
-   "nav": 28314.46,
+   "nav": 28315.24,
    "schedule_label": "3·9월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2026-03-13, 09-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -9145,7 +9175,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9184,7 +9214,7 @@
    "market_cap": 48174000000,
    "shares": 4200000,
    "close": 11470.0,
-   "nav": 11469.64,
+   "nav": 11469.14,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스닥150 정기변경(6·12월)",
    "months": [
@@ -9203,7 +9233,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9242,7 +9272,7 @@
    "market_cap": 47162500000,
    "shares": 2500000,
    "close": 18865.0,
-   "nav": 18869.88,
+   "nav": 18869.81,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX 섹터지수 연 1회 정기변경. 실측 2026-09-11(2%p). 2026-06-05 15%p 는 수시 변경 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -9260,7 +9290,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9297,7 +9327,7 @@
    "market_cap": 45708750000,
    "shares": 4250000,
    "close": 10755.0,
-   "nav": 10737.68,
+   "nav": 10737.55,
    "schedule_label": "6·12월",
    "schedule_detail": "시총 상위 3종목 각 20% 고정, 나머지 7종목 각 15%. 5·11월말 선정, 6·12월 만기일 D+2 정기변경",
    "months": [
@@ -9373,7 +9403,7 @@
    "market_cap": 44512700000,
    "shares": 4820000,
    "close": 9235.0,
-   "nav": 9226.88,
+   "nav": 9226.59,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스닥150 정기변경(6·12월)",
    "months": [
@@ -9392,7 +9422,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9431,7 +9461,7 @@
    "market_cap": 43954400000,
    "shares": 7520000,
    "close": 5845.0,
-   "nav": 5854.01,
+   "nav": 5854.35,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스닥150 정기변경(6·12월)",
    "months": [
@@ -9450,7 +9480,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9489,7 +9519,7 @@
    "market_cap": 43731000000,
    "shares": 450000,
    "close": 97180.0,
-   "nav": 97021.74,
+   "nav": 97046.91,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -9508,7 +9538,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9547,7 +9577,7 @@
    "market_cap": 41276250000,
    "shares": 750000,
    "close": 55035.0,
-   "nav": 55039.77,
+   "nav": 55042.08,
    "schedule_label": "수시",
    "schedule_detail": "유가증권시장 전 종목 지수 — 신규상장·상장폐지 수시 반영",
    "months": [],
@@ -9563,7 +9593,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -9593,7 +9623,7 @@
    "market_cap": 38683500000,
    "shares": 1700000,
    "close": 22755.0,
-   "nav": 22883.6,
+   "nav": 22882.78,
    "schedule_label": "2·5·8·11월 말",
    "schedule_detail": "MSCI 분기 리뷰(2·5·8·11월)",
    "months": [
@@ -9614,7 +9644,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9653,7 +9683,7 @@
    "market_cap": 37252800000,
    "shares": 3120000,
    "close": 11940.0,
-   "nav": 12010.71,
+   "nav": 12010.17,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -9672,7 +9702,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -9711,7 +9741,7 @@
    "market_cap": 36680000000,
    "shares": 1750000,
    "close": 20960.0,
-   "nav": 20930.06,
+   "nav": 20929.79,
    "schedule_label": "6·12월",
    "schedule_detail": "배당금 가중. 5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+4/D+5 정기변경(연2회). 종목당 10% 상한. (방법론서 표기명 'FnGuide K고배당 지수' = 322410 벤치마크)",
    "months": [
@@ -9784,7 +9814,7 @@
    "market_cap": 35438400000,
    "shares": 3680000,
    "close": 9630.0,
-   "nav": 9623.27,
+   "nav": 9622.8,
    "schedule_label": "6·12월 D+5",
    "schedule_detail": "실측 2026-12-17(만기 뒤 5번째 영업일, 턴오버 18%p) 한 번뿐이라 추정 · 2026-12 실측 감사(KRX PDF 13개월 전수 비교)",
    "months": [
@@ -9803,36 +9833,36 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
     "count": 3,
-    "total_sell": 368559360,
+    "total_sell": 641435040,
     "items": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "weight": 10.8,
+      "weight": 11.5,
       "cap_pct": 10.0,
-      "excess_pp": 0.8,
-      "sell_amount": 283507200
+      "excess_pp": 1.5,
+      "sell_amount": 531576000
      },
      {
       "code": "009150",
       "name": "삼성전기",
-      "weight": 10.22,
+      "weight": 10.26,
       "cap_pct": 10.0,
-      "excess_pp": 0.22,
-      "sell_amount": 77964480
+      "excess_pp": 0.26,
+      "sell_amount": 92139840
      },
      {
       "code": "035420",
       "name": "NAVER",
-      "weight": 10.02,
+      "weight": 10.05,
       "cap_pct": 10.0,
-      "excess_pp": 0.02,
-      "sell_amount": 7087680
+      "excess_pp": 0.05,
+      "sell_amount": 17719200
      }
     ]
    },
@@ -9873,7 +9903,7 @@
    "market_cap": 35275000000,
    "shares": 4150000,
    "close": 8500.0,
-   "nav": 8548.27,
+   "nav": 8547.5,
    "schedule_label": "3·6·9·12월 D+2",
    "schedule_detail": "iSelect K휴머노이드테마TOP10(NH투자증권). 10종목, 상위 2종목 각 15%. 옵션만기일 +2영업일(상장 당시 기사, 2026-03-16 정기변경 보도와 일치). 방법론서 원문은 미확인 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -9933,7 +9963,7 @@
    "market_cap": 34587000000,
    "shares": 5400000,
    "close": 6405.0,
-   "nav": 6425.55,
+   "nav": 6425.73,
    "schedule_label": "2·5·8·11월",
    "schedule_detail": "1·4·7·10월말 선정, 2·5·8·11월 만기일 D+2 정기변경",
    "months": [
@@ -9954,28 +9984,20 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
-    "count": 2,
-    "total_sell": 1196710200,
+    "count": 1,
+    "total_sell": 27669600000,
     "items": [
      {
-      "code": "443060",
-      "name": "HD현대마린솔루션",
-      "weight": 23.36,
+      "code": "KRD010010001",
+      "name": "원화현금",
+      "weight": 100.0,
       "cap_pct": 20.0,
-      "excess_pp": 3.36,
-      "sell_amount": 1162123200
-     },
-     {
-      "code": "082740",
-      "name": "한화엔진",
-      "weight": 20.1,
-      "cap_pct": 20.0,
-      "excess_pp": 0.1,
-      "sell_amount": 34587000
+      "excess_pp": 80.0,
+      "sell_amount": 27669600000
      }
     ]
    },
@@ -10016,7 +10038,7 @@
    "market_cap": 34379000000,
    "shares": 6200000,
    "close": 5545.0,
-   "nav": 5542.54,
+   "nav": 5542.27,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+4/D+5 정기변경(연2회). 종목당 25% 상한",
    "months": [
@@ -10074,7 +10096,7 @@
    "market_cap": 34347500000,
    "shares": 2750000,
    "close": 12490.0,
-   "nav": 12462.25,
+   "nav": 12461.34,
    "schedule_label": "5·11월 익주 첫 영업일",
    "schedule_detail": "선물옵션 만기일 익주 첫 영업일 지수변경. 실측 2026-05-18(턴오버 56%p), 11-16(41%p, 11-11 선매매 18%p). 옛 등록값 4·10월은 오류 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -10093,7 +10115,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -10132,7 +10154,7 @@
    "market_cap": 33462000000,
    "shares": 9900000,
    "close": 3380.0,
-   "nav": 3375.19,
+   "nav": 3375.09,
    "schedule_label": "3·9월 D+1",
    "schedule_detail": "만기 다음 영업일. 실측 2026-03-13, 09-11 일치 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -10154,7 +10176,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -10193,7 +10215,7 @@
    "market_cap": 32536000000,
    "shares": 4900000,
    "close": 6640.0,
-   "nav": 6644.86,
+   "nav": 6644.54,
    "schedule_label": "6·12월",
    "schedule_detail": "5·11월말 종목선정 → 6·12월 선물옵션 만기일 D+2 정기변경(연2회). 종목당 10% 상한",
    "months": [
@@ -10212,7 +10234,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-25",
+   "holdings_asof": "2026-12-28",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
@@ -10274,7 +10296,7 @@
    "market_cap": 32074250000,
    "shares": 3550000,
    "close": 9035.0,
-   "nav": 9015.05,
+   "nav": 9014.6,
    "schedule_label": "3·6·9·12월",
    "schedule_detail": "코어 상위5종목 60%·나머지 40% 할당 후 종목당 15% 상한(실링). 3·6·9·12월 옵션 만기일 D+2 정기변경(분기). (방법론서 정식명 'FnGuide 반도체 핵심 공정 주도주 지수')",
    "months": [
@@ -10334,7 +10356,7 @@
    "market_cap": 31212000000,
    "shares": 2400000,
    "close": 13005.0,
-   "nav": 12958.81,
+   "nav": 12960.48,
    "schedule_label": "9월 D+1, 연 1회",
    "schedule_detail": "KRX100 연 1회 정기변경. 실측 2026-09-11 편입 8·편출 9(14%p). 6·12월엔 정기변경급 변화 없음 · 2026-12 실측 감사(최근 13개월 운용사 PDF 전수 비교)",
    "months": [
@@ -10352,7 +10374,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -10389,7 +10411,7 @@
    "market_cap": 30446000000,
    "shares": 1300000,
    "close": 23420.0,
-   "nav": 23387.11,
+   "nav": 23386.54,
    "schedule_label": "6·12월 D+1",
    "schedule_detail": "코스피200 정기변경(6·12월 선물옵션 만기일 다음 거래일)",
    "months": [
@@ -10408,7 +10430,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-24",
+   "holdings_asof": "2026-12-28",
    "breach_summary": null,
    "rebalance": {
     "dates": [

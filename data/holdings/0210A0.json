@@ -3,112 +3,104 @@
  "name": "ACE K반도체TOP2+",
  "manager": "ACE",
  "source": "한국투자 ACE",
- "asof": "2026-12-24",
- "total_weight": 100.02,
+ "asof": "2026-12-28",
+ "total_weight": 100.03,
  "count": 10,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 25.72,
+   "weight": 25.86,
    "shares": 359.0,
-   "amount": 64907200.0,
+   "amount": 65948300.0,
    "over_cap": true
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "weight": 25.19,
+   "weight": 24.94,
    "shares": 54.0,
-   "amount": 63558000.0,
-   "over_cap": true
+   "amount": 63612000.0,
+   "over_cap": false
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
-   "weight": 18.15,
+   "weight": 18.48,
    "shares": 66.0,
-   "amount": 45804000.0,
+   "amount": 47124000.0,
    "over_cap": false
   },
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 16.93,
+   "weight": 16.95,
    "shares": 46.0,
-   "amount": 42734000.0,
+   "amount": 43240000.0,
    "over_cap": false
   },
   {
    "code": "420770",
    "name": "기가비스",
-   "weight": 4.89,
+   "weight": 4.79,
    "shares": 141.0,
-   "amount": 12351600.0,
+   "amount": 12224700.0,
    "over_cap": false
   },
   {
    "code": "222800",
    "name": "심텍",
-   "weight": 4.44,
+   "weight": 4.4,
    "shares": 111.0,
-   "amount": 11199900.0,
+   "amount": 11222100.0,
    "over_cap": false
   },
   {
    "code": "356860",
    "name": "티엘비",
-   "weight": 1.27,
+   "weight": 1.28,
    "shares": 73.0,
-   "amount": 3212000.0,
+   "amount": 3270400.0,
    "over_cap": false
   },
   {
    "code": "007810",
    "name": "코리아써키트",
-   "weight": 1.25,
+   "weight": 1.23,
    "shares": 45.0,
-   "amount": 3150000.0,
+   "amount": 3132000.0,
    "over_cap": false
   },
   {
    "code": "323280",
    "name": "태성",
-   "weight": 1.16,
+   "weight": 1.1,
    "shares": 62.0,
-   "amount": 2929500.0,
+   "amount": 2814800.0,
    "over_cap": false
   },
   {
    "code": "195870",
    "name": "해성디에스",
-   "weight": 1.02,
+   "weight": 1.0,
    "shares": 53.0,
-   "amount": 2575800.0,
+   "amount": 2541350.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 25.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 2663001250,
+  "count": 1,
+  "total_sell": 2516682500,
   "items": [
    {
     "code": "005930",
     "name": "삼성전자",
-    "weight": 25.72,
+    "weight": 25.86,
     "cap_pct": 25.0,
-    "excess_pp": 0.72,
-    "sell_amount": 2106990000
-   },
-   {
-    "code": "000660",
-    "name": "SK하이닉스",
-    "weight": 25.19,
-    "cap_pct": 25.0,
-    "excess_pp": 0.19,
-    "sell_amount": 556011250
+    "excess_pp": 0.86,
+    "sell_amount": 2516682500
    }
   ]
  },

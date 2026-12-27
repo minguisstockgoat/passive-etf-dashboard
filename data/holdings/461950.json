@@ -3,62 +3,62 @@
  "name": "KODEX 2차전지핵심소재10",
  "manager": "KODEX",
  "source": "삼성 KODEX",
- "asof": "2026-12-24",
- "total_weight": 100.01,
+ "asof": "2026-12-28",
+ "total_weight": 100.0,
  "count": 10,
  "holdings": [
   {
    "code": "005490",
    "name": "POSCO홀딩스",
-   "weight": 19.85,
+   "weight": 20.09,
    "shares": 156.0,
-   "amount": 43524000.0,
-   "over_cap": false
+   "amount": 43368000.0,
+   "over_cap": true
   },
   {
    "code": "051910",
    "name": "LG화학",
-   "weight": 17.16,
+   "weight": 17.23,
    "shares": 142.0,
-   "amount": 37630000.0,
+   "amount": 37204000.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 15.84,
+   "weight": 15.68,
    "shares": 201.0,
-   "amount": 34732800.0,
+   "amount": 33848400.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 14.55,
+   "weight": 14.59,
    "shares": 334.0,
-   "amount": 31897000.0,
+   "amount": 31496200.0,
    "over_cap": false
   },
   {
    "code": "086520",
    "name": "에코프로",
-   "weight": 14.54,
+   "weight": 14.34,
    "shares": 454.0,
-   "amount": 31870800.0,
+   "amount": 30962800.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 7.8,
+   "weight": 7.68,
    "shares": 250.0,
-   "amount": 17100000.0,
+   "amount": 16575000.0,
    "over_cap": false
   },
   {
    "code": "121600",
    "name": "나노신소재",
-   "weight": 3.68,
+   "weight": 3.74,
    "shares": 102.0,
    "amount": 8068200.0,
    "over_cap": false
@@ -66,29 +66,44 @@
   {
    "code": "020150",
    "name": "롯데에너지머티리얼즈",
-   "weight": 2.46,
+   "weight": 2.49,
    "shares": 120.0,
-   "amount": 5388000.0,
+   "amount": 5382000.0,
    "over_cap": false
   },
   {
    "code": "078600",
    "name": "대주전자재료",
-   "weight": 2.1,
+   "weight": 2.11,
    "shares": 46.0,
-   "amount": 4600000.0,
+   "amount": 4544800.0,
    "over_cap": false
   },
   {
    "code": "005070",
    "name": "코스모신소재",
-   "weight": 2.03,
+   "weight": 2.05,
    "shares": 133.0,
-   "amount": 4448850.0,
+   "amount": 4422250.0,
    "over_cap": false
   }
  ],
- "breach_summary": null,
+ "breach_summary": {
+  "cap_pct": 20.0,
+  "verified": true,
+  "count": 1,
+  "total_sell": 145149525,
+  "items": [
+   {
+    "code": "005490",
+    "name": "POSCO홀딩스",
+    "weight": 20.09,
+    "cap_pct": 20.0,
+    "excess_pp": 0.09,
+    "sell_amount": 145149525
+   }
+  ]
+ },
  "cap": {
   "single_cap": 0.2,
   "index_exception": false,

@@ -3,120 +3,112 @@
  "name": "SOL 조선기자재",
  "manager": "SOL",
  "source": "KRX PDF (운용사 사이트 대체)",
- "asof": "2026-12-24",
- "total_weight": 99.99,
+ "asof": "2026-12-28",
+ "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "443060",
    "name": "HD현대마린솔루션",
-   "weight": 23.36,
+   "weight": 0.0,
    "shares": 367.0,
-   "amount": 75051500.0,
-   "over_cap": true
-  },
-  {
-   "code": "082740",
-   "name": "한화엔진",
-   "weight": 20.1,
-   "shares": 2174.0,
-   "amount": 64567800.0,
-   "over_cap": true
-  },
-  {
-   "code": "017960",
-   "name": "한국카본",
-   "weight": 17.31,
-   "shares": 4072.0,
-   "amount": 55623520.0,
+   "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "071970",
    "name": "HD현대마린엔진",
-   "weight": 11.36,
+   "weight": 0.0,
    "shares": 923.0,
-   "amount": 36504650.0,
-   "over_cap": false
-  },
-  {
-   "code": "439260",
-   "name": "대한조선",
-   "weight": 10.16,
-   "shares": 813.0,
-   "amount": 32641950.0,
-   "over_cap": false
-  },
-  {
-   "code": "014620",
-   "name": "성광벤드",
-   "weight": 5.21,
-   "shares": 711.0,
-   "amount": 16744050.0,
-   "over_cap": false
-  },
-  {
-   "code": "023160",
-   "name": "태광",
-   "weight": 4.5,
-   "shares": 554.0,
-   "amount": 14459400.0,
+   "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "077970",
    "name": "STX엔진",
-   "weight": 3.07,
+   "weight": 0.0,
    "shares": 638.0,
-   "amount": 9857100.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "439260",
+   "name": "대한조선",
+   "weight": 0.0,
+   "shares": 813.0,
+   "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "033500",
    "name": "동성화인텍",
-   "weight": 2.9,
+   "weight": 0.0,
    "shares": 728.0,
-   "amount": 9332960.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "014620",
+   "name": "성광벤드",
+   "weight": 0.0,
+   "shares": 711.0,
+   "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "075580",
    "name": "세진중공업",
-   "weight": 1.96,
+   "weight": 0.0,
    "shares": 880.0,
-   "amount": 6300800.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "023160",
+   "name": "태광",
+   "weight": 0.0,
+   "shares": 554.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "017960",
+   "name": "한국카본",
+   "weight": 0.0,
+   "shares": 4072.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "082740",
+   "name": "한화엔진",
+   "weight": 0.0,
+   "shares": 2174.0,
+   "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화현금",
-   "weight": 0.06,
+   "weight": 100.0,
    "shares": 0.0,
-   "amount": 193629.0,
-   "over_cap": false
+   "amount": 202529.0,
+   "over_cap": true
   }
  ],
  "breach_summary": {
   "cap_pct": 20.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 1196710200,
+  "count": 1,
+  "total_sell": 27669600000,
   "items": [
    {
-    "code": "443060",
-    "name": "HD현대마린솔루션",
-    "weight": 23.36,
+    "code": "KRD010010001",
+    "name": "원화현금",
+    "weight": 100.0,
     "cap_pct": 20.0,
-    "excess_pp": 3.36,
-    "sell_amount": 1162123200
-   },
-   {
-    "code": "082740",
-    "name": "한화엔진",
-    "weight": 20.1,
-    "cap_pct": 20.0,
-    "excess_pp": 0.1,
-    "sell_amount": 34587000
+    "excess_pp": 80.0,
+    "sell_amount": 27669600000
    }
   ]
  },
