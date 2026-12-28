@@ -3,112 +3,120 @@
  "name": "SOL 전고체배터리&실리콘음극재",
  "manager": "SOL",
  "source": "신한 SOL",
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "total_weight": 100.0,
  "count": 11,
  "holdings": [
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 20.71,
+   "weight": 20.63,
    "shares": 436.0,
-   "amount": 147586000.0,
+   "amount": 149112000.0,
    "over_cap": true
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 19.96,
+   "weight": 20.21,
    "shares": 1509.0,
-   "amount": 142298700.0,
-   "over_cap": false
+   "amount": 146071200.0,
+   "over_cap": true
   },
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 19.01,
+   "weight": 18.44,
    "shares": 317.0,
-   "amount": 135517500.0,
+   "amount": 133298500.0,
    "over_cap": false
   },
   {
    "code": "457190",
    "name": "이수스페셜티케미컬",
-   "weight": 13.63,
+   "weight": 13.46,
    "shares": 1146.0,
-   "amount": 97180800.0,
+   "amount": 97295400.0,
    "over_cap": false
   },
   {
    "code": "020150",
    "name": "롯데에너지머티리얼즈",
-   "weight": 8.61,
+   "weight": 8.67,
    "shares": 1369.0,
-   "amount": 61399650.0,
+   "amount": 62700200.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 6.17,
+   "weight": 6.1,
    "shares": 261.0,
-   "amount": 43952400.0,
+   "amount": 44109000.0,
    "over_cap": false
   },
   {
    "code": "078600",
    "name": "대주전자재료",
-   "weight": 4.42,
+   "weight": 4.67,
    "shares": 319.0,
-   "amount": 31517200.0,
+   "amount": 33782100.0,
    "over_cap": false
   },
   {
    "code": "121600",
    "name": "나노신소재",
-   "weight": 3.43,
+   "weight": 3.82,
    "shares": 309.0,
-   "amount": 24441900.0,
+   "amount": 27593700.0,
    "over_cap": false
   },
   {
    "code": "281740",
    "name": "레이크머티리얼즈",
-   "weight": 2.35,
+   "weight": 2.32,
    "shares": 1307.0,
-   "amount": 16716530.0,
+   "amount": 16808020.0,
    "over_cap": false
   },
   {
    "code": "066970",
    "name": "엘앤에프",
-   "weight": 1.51,
+   "weight": 1.5,
    "shares": 162.0,
-   "amount": 10740600.0,
+   "amount": 10837800.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "현금성자산",
-   "weight": 0.2,
-   "shares": 1400560.0,
-   "amount": 1400560.0,
+   "weight": 0.18,
+   "shares": 1333868.0,
+   "amount": 1333868.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 20.0,
   "verified": true,
-  "count": 1,
-  "total_sell": 1163104250,
+  "count": 2,
+  "total_sell": 1406546400,
   "items": [
    {
     "code": "373220",
     "name": "LG에너지솔루션",
-    "weight": 20.71,
+    "weight": 20.63,
     "cap_pct": 20.0,
-    "excess_pp": 0.71,
-    "sell_amount": 1163104250
+    "excess_pp": 0.63,
+    "sell_amount": 1054909800
+   },
+   {
+    "code": "247540",
+    "name": "에코프로비엠",
+    "weight": 20.21,
+    "cap_pct": 20.0,
+    "excess_pp": 0.21,
+    "sell_amount": 351636600
    }
   ]
  },
