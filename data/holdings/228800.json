@@ -3,160 +3,152 @@
  "name": "TIGER 여행레저",
  "manager": "TIGER",
  "source": "미래에셋 TIGER",
- "asof": "2026-12-29",
- "total_weight": 100.01,
+ "asof": "2026-12-30",
+ "total_weight": 99.99,
  "count": 16,
  "holdings": [
   {
    "code": "003490",
    "name": "대한항공",
-   "weight": 20.88,
+   "weight": 20.87,
    "shares": 516.0,
-   "amount": 15196200.0,
+   "amount": 15376800.0,
    "over_cap": true
   },
   {
    "code": "035250",
    "name": "강원랜드",
-   "weight": 10.07,
+   "weight": 9.96,
    "shares": 548.0,
-   "amount": 7326760.0,
-   "over_cap": true
+   "amount": 7337720.0,
+   "over_cap": false
   },
   {
    "code": "008770",
    "name": "호텔신라",
-   "weight": 9.64,
+   "weight": 9.68,
    "shares": 199.0,
-   "amount": 7014750.0,
+   "amount": 7134150.0,
    "over_cap": false
   },
   {
    "code": "034230",
    "name": "파라다이스",
-   "weight": 8.18,
+   "weight": 8.42,
    "shares": 676.0,
-   "amount": 5955560.0,
-   "over_cap": false
-  },
-  {
-   "code": "089590",
-   "name": "제주항공",
-   "weight": 7.53,
-   "shares": 564.0,
-   "amount": 5482080.0,
+   "amount": 6205680.0,
    "over_cap": false
   },
   {
    "code": "032350",
    "name": "롯데관광개발",
-   "weight": 7.39,
+   "weight": 7.61,
    "shares": 697.0,
-   "amount": 5380840.0,
+   "amount": 5603880.0,
+   "over_cap": false
+  },
+  {
+   "code": "089590",
+   "name": "제주항공",
+   "weight": 7.27,
+   "shares": 564.0,
+   "amount": 5352360.0,
    "over_cap": false
   },
   {
    "code": "039130",
    "name": "하나투어",
-   "weight": 6.25,
+   "weight": 6.27,
    "shares": 160.0,
-   "amount": 4552000.0,
+   "amount": 4616000.0,
    "over_cap": false
   },
   {
    "code": "006730",
    "name": "서부T&D",
-   "weight": 5.91,
+   "weight": 5.81,
    "shares": 469.0,
-   "amount": 4305420.0,
+   "amount": 4281970.0,
    "over_cap": false
   },
   {
    "code": "499790",
    "name": "GS피앤엘",
-   "weight": 4.7,
+   "weight": 4.71,
    "shares": 121.0,
-   "amount": 3418250.0,
+   "amount": 3472700.0,
    "over_cap": false
   },
   {
    "code": "025980",
    "name": "아난티",
-   "weight": 4.42,
+   "weight": 4.57,
    "shares": 1006.0,
-   "amount": 3214170.0,
+   "amount": 3370100.0,
    "over_cap": false
   },
   {
    "code": "114090",
    "name": "GKL",
-   "weight": 4.19,
+   "weight": 4.18,
    "shares": 461.0,
-   "amount": 3047210.0,
+   "amount": 3079480.0,
    "over_cap": false
   },
   {
    "code": "298690",
    "name": "에어부산",
-   "weight": 3.7,
+   "weight": 3.6,
    "shares": 1362.0,
-   "amount": 2691312.0,
+   "amount": 2651814.0,
    "over_cap": false
   },
   {
    "code": "272450",
    "name": "진에어",
-   "weight": 3.18,
+   "weight": 3.17,
    "shares": 317.0,
-   "amount": 2314100.0,
+   "amount": 2333120.0,
    "over_cap": false
   },
   {
    "code": "080160",
    "name": "모두투어",
-   "weight": 2.85,
+   "weight": 2.76,
    "shares": 224.0,
-   "amount": 2074240.0,
+   "amount": 2033920.0,
    "over_cap": false
   },
   {
    "code": "038390",
    "name": "레드캡투어",
-   "weight": 0.72,
+   "weight": 0.71,
    "shares": 53.0,
-   "amount": 524700.0,
+   "amount": 524170.0,
    "over_cap": false
   },
   {
    "code": "KRD010010001",
    "name": "원화예금",
    "weight": 0.4,
-   "shares": 293210.0,
-   "amount": 293210.0,
+   "shares": 291877.0,
+   "amount": 291877.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 2,
-  "total_sell": 6731375625,
+  "count": 1,
+  "total_sell": 6723529800,
   "items": [
    {
     "code": "003490",
     "name": "대한항공",
-    "weight": 20.88,
+    "weight": 20.87,
     "cap_pct": 10.0,
-    "excess_pp": 10.88,
-    "sell_amount": 6688344000
-   },
-   {
-    "code": "035250",
-    "name": "강원랜드",
-    "weight": 10.07,
-    "cap_pct": 10.0,
-    "excess_pp": 0.07,
-    "sell_amount": 43031625
+    "excess_pp": 10.87,
+    "sell_amount": 6723529800
    }
   ]
  },

@@ -3,46 +3,46 @@
  "name": "PLUS 우주항공",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-29",
- "total_weight": 99.65,
+ "asof": "2026-12-30",
+ "total_weight": 99.68,
  "count": 15,
  "holdings": [
   {
-   "code": "218410",
-   "name": "RFHIC",
-   "weight": 14.5314,
-   "shares": 2221.0,
-   "amount": 0.0,
-   "over_cap": true
-  },
-  {
    "code": "099320",
    "name": "쎄트렉아이",
-   "weight": 13.7215,
+   "weight": 13.6797,
    "shares": 2022.0,
    "amount": 0.0,
    "over_cap": true
   },
   {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "weight": 10.1857,
-   "shares": 2029.0,
+   "code": "218410",
+   "name": "RFHIC",
+   "weight": 13.0587,
+   "shares": 2221.0,
    "amount": 0.0,
    "over_cap": true
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 9.8716,
+   "weight": 11.1246,
    "shares": 5546.0,
    "amount": 0.0,
-   "over_cap": false
+   "over_cap": true
+  },
+  {
+   "code": "189300",
+   "name": "인텔리안테크",
+   "weight": 10.1586,
+   "shares": 2029.0,
+   "amount": 0.0,
+   "over_cap": true
   },
   {
    "code": "295310",
    "name": "에이치브이엠",
-   "weight": 8.9537,
+   "weight": 9.7427,
    "shares": 1717.0,
    "amount": 0.0,
    "over_cap": false
@@ -50,7 +50,7 @@
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 8.6806,
+   "weight": 9.0655,
    "shares": 1781.0,
    "amount": 0.0,
    "over_cap": false
@@ -58,7 +58,7 @@
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 8.0238,
+   "weight": 7.865,
    "shares": 269.0,
    "amount": 0.0,
    "over_cap": false
@@ -66,7 +66,7 @@
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 7.7167,
+   "weight": 7.531,
    "shares": 151.0,
    "amount": 0.0,
    "over_cap": false
@@ -74,7 +74,7 @@
   {
    "code": "368770",
    "name": "파이버프로",
-   "weight": 5.1471,
+   "weight": 5.0111,
    "shares": 6123.0,
    "amount": 0.0,
    "over_cap": false
@@ -82,7 +82,7 @@
   {
    "code": "211270",
    "name": "AP위성",
-   "weight": 3.1133,
+   "weight": 2.9342,
    "shares": 3226.0,
    "amount": 0.0,
    "over_cap": false
@@ -90,7 +90,7 @@
   {
    "code": "462350",
    "name": "이노스페이스",
-   "weight": 2.8209,
+   "weight": 2.7235,
    "shares": 8082.0,
    "amount": 0.0,
    "over_cap": false
@@ -98,7 +98,7 @@
   {
    "code": "451760",
    "name": "컨텍",
-   "weight": 2.4669,
+   "weight": 2.3988,
    "shares": 3379.0,
    "amount": 0.0,
    "over_cap": false
@@ -106,7 +106,7 @@
   {
    "code": "274090",
    "name": "켄코아에어로스페이스",
-   "weight": 2.1231,
+   "weight": 2.1158,
    "shares": 3072.0,
    "amount": 0.0,
    "over_cap": false
@@ -114,7 +114,7 @@
   {
    "code": "474170",
    "name": "루미르",
-   "weight": 1.1851,
+   "weight": 1.1457,
    "shares": 2776.0,
    "amount": 0.0,
    "over_cap": false
@@ -122,7 +122,7 @@
   {
    "code": "361390",
    "name": "제노코",
-   "weight": 1.105,
+   "weight": 1.1212,
    "shares": 1458.0,
    "amount": 0.0,
    "over_cap": false
@@ -131,32 +131,40 @@
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 3,
-  "total_sell": 20009290950,
+  "count": 4,
+  "total_sell": 20611488150,
   "items": [
-   {
-    "code": "218410",
-    "name": "RFHIC",
-    "weight": 14.531,
-    "cap_pct": 10.0,
-    "excess_pp": 4.531,
-    "sell_amount": 10743227550
-   },
    {
     "code": "099320",
     "name": "쎄트렉아이",
-    "weight": 13.722,
+    "weight": 13.68,
     "cap_pct": 10.0,
-    "excess_pp": 3.722,
-    "sell_amount": 8825048100
+    "excess_pp": 3.68,
+    "sell_amount": 9454104000
+   },
+   {
+    "code": "218410",
+    "name": "RFHIC",
+    "weight": 13.059,
+    "cap_pct": 10.0,
+    "excess_pp": 3.059,
+    "sell_amount": 7858723950
+   },
+   {
+    "code": "347700",
+    "name": "스피어",
+    "weight": 11.125,
+    "cap_pct": 10.0,
+    "excess_pp": 1.125,
+    "sell_amount": 2890181250
    },
    {
     "code": "189300",
     "name": "인텔리안테크",
-    "weight": 10.186,
+    "weight": 10.159,
     "cap_pct": 10.0,
-    "excess_pp": 0.186,
-    "sell_amount": 441015300
+    "excess_pp": 0.159,
+    "sell_amount": 408478950
    }
   ]
  },

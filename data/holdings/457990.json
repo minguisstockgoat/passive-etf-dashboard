@@ -3,14 +3,14 @@
  "name": "PLUS 태양광&ESS",
  "manager": "PLUS",
  "source": "한화 PLUS",
- "asof": "2026-12-29",
- "total_weight": 99.67,
+ "asof": "2026-12-30",
+ "total_weight": 99.71,
  "count": 10,
  "holdings": [
   {
    "code": "010060",
    "name": "OCI홀딩스",
-   "weight": 21.4159,
+   "weight": 22.1942,
    "shares": 1551.0,
    "amount": 0.0,
    "over_cap": true
@@ -18,15 +18,15 @@
   {
    "code": "009830",
    "name": "한화솔루션",
-   "weight": 19.2908,
+   "weight": 20.331,
    "shares": 12223.0,
    "amount": 0.0,
-   "over_cap": false
+   "over_cap": true
   },
   {
    "code": "475150",
    "name": "SK이터닉스",
-   "weight": 15.3626,
+   "weight": 15.2962,
    "shares": 6706.0,
    "amount": 0.0,
    "over_cap": false
@@ -34,7 +34,7 @@
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 9.9391,
+   "weight": 9.0616,
    "shares": 418.0,
    "amount": 0.0,
    "over_cap": false
@@ -42,7 +42,7 @@
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 8.7999,
+   "weight": 8.6604,
    "shares": 301.0,
    "amount": 0.0,
    "over_cap": false
@@ -50,31 +50,31 @@
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 7.424,
+   "weight": 6.8879,
    "shares": 697.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "389260",
-   "name": "대명에너지",
-   "weight": 5.6363,
-   "shares": 5803.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "322000",
    "name": "HD현대에너지솔루션",
-   "weight": 4.8491,
+   "weight": 5.4157,
    "shares": 811.0,
+   "amount": 0.0,
+   "over_cap": false
+  },
+  {
+   "code": "389260",
+   "name": "대명에너지",
+   "weight": 5.3159,
+   "shares": 5803.0,
    "amount": 0.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 3.4996,
+   "weight": 3.3198,
    "shares": 520.0,
    "amount": 0.0,
    "over_cap": false
@@ -82,7 +82,7 @@
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 3.4545,
+   "weight": 3.229,
    "shares": 294.0,
    "amount": 0.0,
    "over_cap": false
@@ -91,16 +91,24 @@
  "breach_summary": {
   "cap_pct": 20.0,
   "verified": false,
-  "count": 1,
-  "total_sell": 2428985160,
+  "count": 2,
+  "total_sell": 4931545937,
   "items": [
    {
     "code": "010060",
     "name": "OCI홀딩스",
-    "weight": 21.416,
+    "weight": 22.194,
     "cap_pct": 20.0,
-    "excess_pp": 1.416,
-    "sell_amount": 2428985160
+    "excess_pp": 2.194,
+    "sell_amount": 4285073975
+   },
+   {
+    "code": "009830",
+    "name": "한화솔루션",
+    "weight": 20.331,
+    "cap_pct": 20.0,
+    "excess_pp": 0.331,
+    "sell_amount": 646471962
    }
   ]
  },
