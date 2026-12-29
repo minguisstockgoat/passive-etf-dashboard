@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-28",
- "generated_at": "2026-12-29T08:58:49+09:00",
+ "generated_at": "2026-12-29T20:48:51+09:00",
  "count": 157,
  "min_cap_eok": 300,
  "reg_note": "자본시장법 시행령 §80 — 지수형 ETF는 동일종목을 자산의 30%까지 편입 가능. 기초지수 내 비중이 30%를 넘는 대표종목(예: 삼성전자)은 그 지수 비중까지 예외 허용. cap을 둔 테마·전략 지수는 정기변경 때 상한으로 재조정된다.",
@@ -490,7 +490,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2198,28 +2198,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 16403082500,
+    "total_sell": 13479054750,
     "items": [
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 17.04,
+      "weight": 16.75,
       "cap_pct": 15.0,
-      "excess_pp": 2.04,
-      "sell_amount": 14548821000
+      "excess_pp": 1.75,
+      "sell_amount": 12480606250
      },
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 15.26,
+      "weight": 15.14,
       "cap_pct": 15.0,
-      "excess_pp": 0.26,
-      "sell_amount": 1854261500
+      "excess_pp": 0.14,
+      "sell_amount": 998448500
      }
     ]
    },
@@ -2807,7 +2807,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -2865,7 +2865,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3152,7 +3152,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3212,7 +3212,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3446,7 +3446,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3504,7 +3504,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -3562,7 +3562,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -4153,7 +4153,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": null,
    "links": {
@@ -4202,7 +4202,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -5077,7 +5077,7 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": null,
    "rebalance": {
     "dates": [
@@ -6243,28 +6243,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 4906902000,
+    "total_sell": 5337332000,
     "items": [
      {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 17.0,
+      "weight": 17.48,
       "cap_pct": 15.0,
-      "excess_pp": 2.0,
-      "sell_amount": 2459600000
+      "excess_pp": 2.48,
+      "sell_amount": 3049904000
      },
      {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 16.99,
+      "weight": 16.86,
       "cap_pct": 15.0,
-      "excess_pp": 1.99,
-      "sell_amount": 2447302000
+      "excess_pp": 1.86,
+      "sell_amount": 2287428000
      }
     ]
    },
@@ -6954,28 +6954,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 2005249950,
+    "total_sell": 1532396250,
     "items": [
      {
       "code": "005380",
       "name": "현대차",
-      "weight": 16.43,
+      "weight": 15.94,
       "cap_pct": 15.0,
-      "excess_pp": 1.43,
-      "sell_amount": 1252186650
+      "excess_pp": 0.94,
+      "sell_amount": 823115700
      },
      {
       "code": "012330",
       "name": "현대모비스",
-      "weight": 15.86,
+      "weight": 15.81,
       "cap_pct": 15.0,
-      "excess_pp": 0.86,
-      "sell_amount": 753063300
+      "excess_pp": 0.81,
+      "sell_amount": 709280550
      }
     ]
    },
@@ -7677,23 +7677,8 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
-   "breach_summary": {
-    "cap_pct": 25.0,
-    "verified": true,
-    "count": 1,
-    "total_sell": 85179600,
-    "items": [
-     {
-      "code": "005930",
-      "name": "삼성전자",
-      "weight": 25.11,
-      "cap_pct": 25.0,
-      "excess_pp": 0.11,
-      "sell_amount": 85179600
-     }
-    ]
-   },
+   "holdings_asof": "2026-12-29",
+   "breach_summary": null,
    "rebalance": {
     "dates": [
      "2027-06-14",
@@ -8691,28 +8676,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": {
     "cap_pct": 15.0,
     "verified": true,
     "count": 2,
-    "total_sell": 631750500,
+    "total_sell": 669873375,
     "items": [
      {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "weight": 15.66,
+      "weight": 15.8,
       "cap_pct": 15.0,
-      "excess_pp": 0.66,
-      "sell_amount": 359444250
+      "excess_pp": 0.8,
+      "sell_amount": 435690000
      },
      {
       "code": "005490",
       "name": "POSCO홀딩스",
-      "weight": 15.5,
+      "weight": 15.43,
       "cap_pct": 15.0,
-      "excess_pp": 0.5,
-      "sell_amount": 272306250
+      "excess_pp": 0.43,
+      "sell_amount": 234183375
      }
     ]
    },
@@ -9818,36 +9803,28 @@
    },
    "cap_verified": true,
    "has_holdings": true,
-   "holdings_asof": "2026-12-28",
+   "holdings_asof": "2026-12-29",
    "breach_summary": {
     "cap_pct": 10.0,
     "verified": true,
-    "count": 3,
-    "total_sell": 630444720,
+    "count": 2,
+    "total_sell": 393592560,
     "items": [
      {
       "code": "011070",
       "name": "LG이노텍",
-      "weight": 11.5,
+      "weight": 10.98,
       "cap_pct": 10.0,
-      "excess_pp": 1.5,
-      "sell_amount": 522468000
+      "excess_pp": 0.98,
+      "sell_amount": 341345760
      },
      {
       "code": "009150",
       "name": "삼성전기",
-      "weight": 10.26,
+      "weight": 10.15,
       "cap_pct": 10.0,
-      "excess_pp": 0.26,
-      "sell_amount": 90561120
-     },
-     {
-      "code": "035420",
-      "name": "NAVER",
-      "weight": 10.05,
-      "cap_pct": 10.0,
-      "excess_pp": 0.05,
-      "sell_amount": 17415600
+      "excess_pp": 0.15,
+      "sell_amount": 52246800
      }
     ]
    },
@@ -10031,16 +10008,24 @@
    "breach_summary": {
     "cap_pct": 20.0,
     "verified": true,
-    "count": 1,
-    "total_sell": 27108000000,
+    "count": 2,
+    "total_sell": 1358788500,
     "items": [
      {
-      "code": "KRD010010001",
-      "name": "원화현금",
-      "weight": 100.0,
+      "code": "443060",
+      "name": "HD현대마린솔루션",
+      "weight": 23.51,
       "cap_pct": 20.0,
-      "excess_pp": 80.0,
-      "sell_amount": 27108000000
+      "excess_pp": 3.51,
+      "sell_amount": 1189363500
+     },
+     {
+      "code": "082740",
+      "name": "한화엔진",
+      "weight": 20.5,
+      "cap_pct": 20.0,
+      "excess_pp": 0.5,
+      "sell_amount": 169425000
      }
     ]
    },
