@@ -2,97 +2,105 @@
  "ticker": "102970",
  "name": "KODEX 증권",
  "manager": "KODEX",
- "source": "삼성 KODEX",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 99.98,
- "count": 11,
+ "total_weight": 100.0,
+ "count": 12,
  "holdings": [
   {
    "code": "016360",
    "name": "삼성증권",
-   "weight": 20.76,
+   "weight": 20.43,
    "shares": 2020.0,
-   "amount": 162206000.0,
+   "amount": 159984000.0,
    "over_cap": false
   },
   {
    "code": "071050",
    "name": "한국금융지주",
-   "weight": 19.19,
+   "weight": 19.31,
    "shares": 981.0,
-   "amount": 149994900.0,
+   "amount": 151172100.0,
    "over_cap": false
   },
   {
    "code": "006800",
    "name": "미래에셋증권",
-   "weight": 17.2,
+   "weight": 17.36,
    "shares": 4970.0,
-   "amount": 134438500.0,
+   "amount": 135929500.0,
    "over_cap": false
   },
   {
    "code": "039490",
    "name": "키움증권",
-   "weight": 16.66,
+   "weight": 15.62,
    "shares": 546.0,
-   "amount": 130221000.0,
+   "amount": 122304000.0,
    "over_cap": false
   },
   {
    "code": "005940",
    "name": "NH투자증권",
-   "weight": 15.33,
+   "weight": 15.24,
    "shares": 4690.0,
-   "amount": 119829500.0,
+   "amount": 119360500.0,
    "over_cap": false
   },
   {
    "code": "003540",
    "name": "대신증권",
-   "weight": 2.93,
+   "weight": 2.89,
    "shares": 976.0,
-   "amount": 22936000.0,
+   "amount": 22594400.0,
    "over_cap": false
   },
   {
    "code": "001720",
    "name": "신영증권",
-   "weight": 2.69,
+   "weight": 2.65,
    "shares": 157.0,
-   "amount": 21038000.0,
+   "amount": 20786800.0,
    "over_cap": false
   },
   {
    "code": "003530",
    "name": "한화투자증권",
-   "weight": 2.02,
+   "weight": 1.95,
    "shares": 4107.0,
-   "amount": 15811950.0,
+   "amount": 15257505.0,
    "over_cap": false
   },
   {
    "code": "003470",
    "name": "유안타증권",
-   "weight": 1.4,
+   "weight": 1.39,
    "shares": 2583.0,
-   "amount": 10939005.0,
+   "amount": 10848600.0,
    "over_cap": false
   },
   {
    "code": "001500",
    "name": "현대차증권",
-   "weight": 1.19,
+   "weight": 1.17,
    "shares": 1222.0,
-   "amount": 9274980.0,
+   "amount": 9177220.0,
    "over_cap": false
   },
   {
    "code": "030610",
    "name": "교보증권",
-   "weight": 0.61,
+   "weight": 0.6,
    "shares": 603.0,
-   "amount": 4793850.0,
+   "amount": 4715460.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 1.39,
+   "shares": 0.0,
+   "amount": 10907928.0,
    "over_cap": false
   }
  ],

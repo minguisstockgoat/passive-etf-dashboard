@@ -2,65 +2,57 @@
  "ticker": "213610",
  "name": "KODEX 삼성그룹밸류",
  "manager": "KODEX",
- "source": "삼성 KODEX",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 100.0,
- "count": 16,
+ "total_weight": 100.01,
+ "count": 17,
  "holdings": [
   {
    "code": "005930",
    "name": "삼성전자",
-   "weight": 24.7,
+   "weight": 23.94,
    "shares": 2735.0,
-   "amount": 495308500.0,
+   "amount": 481633500.0,
    "over_cap": false
   },
   {
    "code": "028260",
    "name": "삼성물산",
-   "weight": 9.15,
+   "weight": 8.8,
    "shares": 592.0,
-   "amount": 183520000.0,
+   "amount": 177008000.0,
    "over_cap": false
   },
   {
    "code": "032830",
    "name": "삼성생명",
-   "weight": 7.16,
+   "weight": 7.02,
    "shares": 523.0,
-   "amount": 143563500.0,
+   "amount": 141210000.0,
    "over_cap": false
   },
   {
    "code": "009150",
    "name": "삼성전기",
-   "weight": 6.84,
+   "weight": 6.58,
    "shares": 149.0,
-   "amount": 137229000.0,
+   "amount": 132312000.0,
    "over_cap": false
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
-   "weight": 5.78,
+   "weight": 6.25,
    "shares": 79.0,
-   "amount": 115893000.0,
+   "amount": 125689000.0,
    "over_cap": false
   },
   {
    "code": "028050",
    "name": "삼성E&A",
-   "weight": 5.62,
+   "weight": 5.32,
    "shares": 1573.0,
-   "amount": 112626800.0,
-   "over_cap": false
-  },
-  {
-   "code": "016360",
-   "name": "삼성증권",
-   "weight": 5.15,
-   "shares": 1287.0,
-   "amount": 103346100.0,
+   "amount": 107121300.0,
    "over_cap": false
   },
   {
@@ -68,71 +60,87 @@
    "name": "삼성화재",
    "weight": 5.13,
    "shares": 171.0,
-   "amount": 102942000.0,
+   "amount": 103284000.0,
+   "over_cap": false
+  },
+  {
+   "code": "016360",
+   "name": "삼성증권",
+   "weight": 5.07,
+   "shares": 1287.0,
+   "amount": 101930400.0,
    "over_cap": false
   },
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 4.9,
+   "weight": 4.92,
    "shares": 209.0,
-   "amount": 98334500.0,
+   "amount": 98961500.0,
    "over_cap": false
   },
   {
    "code": "008770",
    "name": "호텔신라",
-   "weight": 4.5,
+   "weight": 4.56,
    "shares": 2516.0,
-   "amount": 90198600.0,
+   "amount": 91708200.0,
    "over_cap": false
   },
   {
    "code": "029780",
    "name": "삼성카드",
-   "weight": 4.03,
+   "weight": 3.98,
    "shares": 1803.0,
-   "amount": 80774400.0,
+   "amount": 80053200.0,
    "over_cap": false
   },
   {
    "code": "010140",
    "name": "삼성중공업",
-   "weight": 3.97,
+   "weight": 3.96,
    "shares": 5011.0,
-   "amount": 79524570.0,
+   "amount": 79725010.0,
    "over_cap": false
   },
   {
    "code": "012750",
    "name": "에스원",
-   "weight": 3.88,
+   "weight": 3.91,
    "shares": 781.0,
-   "amount": 77787600.0,
+   "amount": 78568600.0,
    "over_cap": false
   },
   {
    "code": "018260",
    "name": "삼성에스디에스",
-   "weight": 3.88,
+   "weight": 3.9,
    "shares": 263.0,
-   "amount": 77716500.0,
+   "amount": 78374000.0,
    "over_cap": false
   },
   {
    "code": "030000",
    "name": "제일기획",
-   "weight": 3.48,
+   "weight": 3.43,
    "shares": 3883.0,
-   "amount": 69816340.0,
+   "amount": 69039740.0,
    "over_cap": false
   },
   {
    "code": "0126Z0",
    "name": "삼성에피스홀딩스",
-   "weight": 1.83,
+   "weight": 1.97,
    "shares": 81.0,
-   "amount": 36774000.0,
+   "amount": 39690000.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 1.27,
+   "shares": 0.0,
+   "amount": 25619507.0,
    "over_cap": false
   }
  ],

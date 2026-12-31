@@ -2,169 +2,169 @@
  "ticker": "421320",
  "name": "PLUS 우주항공",
  "manager": "PLUS",
- "source": "한화 PLUS",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 99.68,
- "count": 15,
+ "total_weight": 99.99,
+ "count": 16,
  "holdings": [
   {
    "code": "099320",
    "name": "쎄트렉아이",
-   "weight": 13.6797,
+   "weight": 14.23,
    "shares": 2022.0,
-   "amount": 0.0,
+   "amount": 224037600.0,
    "over_cap": true
   },
   {
    "code": "218410",
    "name": "RFHIC",
-   "weight": 13.0587,
+   "weight": 13.03,
    "shares": 2221.0,
-   "amount": 0.0,
+   "amount": 205220400.0,
    "over_cap": true
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 11.1246,
+   "weight": 11.11,
    "shares": 5546.0,
-   "amount": 0.0,
-   "over_cap": true
-  },
-  {
-   "code": "189300",
-   "name": "인텔리안테크",
-   "weight": 10.1586,
-   "shares": 2029.0,
-   "amount": 0.0,
+   "amount": 174976300.0,
    "over_cap": true
   },
   {
    "code": "295310",
    "name": "에이치브이엠",
-   "weight": 9.7427,
+   "weight": 9.89,
    "shares": 1717.0,
-   "amount": 0.0,
+   "amount": 155731900.0,
+   "over_cap": false
+  },
+  {
+   "code": "189300",
+   "name": "인텔리안테크",
+   "weight": 9.88,
+   "shares": 2029.0,
+   "amount": 155624300.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 9.0655,
+   "weight": 9.2,
    "shares": 1781.0,
-   "amount": 0.0,
+   "amount": 144795300.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 7.865,
+   "weight": 7.77,
    "shares": 269.0,
-   "amount": 0.0,
+   "amount": 122395000.0,
    "over_cap": false
   },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
-   "weight": 7.531,
+   "weight": 7.21,
    "shares": 151.0,
-   "amount": 0.0,
+   "amount": 113552000.0,
    "over_cap": false
   },
   {
    "code": "368770",
    "name": "파이버프로",
-   "weight": 5.0111,
+   "weight": 4.96,
    "shares": 6123.0,
-   "amount": 0.0,
+   "amount": 78068250.0,
    "over_cap": false
   },
   {
    "code": "211270",
    "name": "AP위성",
-   "weight": 2.9342,
+   "weight": 2.92,
    "shares": 3226.0,
-   "amount": 0.0,
+   "amount": 46002760.0,
    "over_cap": false
   },
   {
    "code": "462350",
    "name": "이노스페이스",
-   "weight": 2.7235,
+   "weight": 2.68,
    "shares": 8082.0,
-   "amount": 0.0,
+   "amount": 42268860.0,
    "over_cap": false
   },
   {
    "code": "451760",
    "name": "컨텍",
-   "weight": 2.3988,
+   "weight": 2.4,
    "shares": 3379.0,
-   "amount": 0.0,
+   "amount": 37777220.0,
    "over_cap": false
   },
   {
    "code": "274090",
    "name": "켄코아에어로스페이스",
-   "weight": 2.1158,
+   "weight": 2.11,
    "shares": 3072.0,
-   "amount": 0.0,
-   "over_cap": false
-  },
-  {
-   "code": "474170",
-   "name": "루미르",
-   "weight": 1.1457,
-   "shares": 2776.0,
-   "amount": 0.0,
+   "amount": 33177600.0,
    "over_cap": false
   },
   {
    "code": "361390",
    "name": "제노코",
-   "weight": 1.1212,
+   "weight": 1.15,
    "shares": 1458.0,
-   "amount": 0.0,
+   "amount": 18137520.0,
+   "over_cap": false
+  },
+  {
+   "code": "474170",
+   "name": "루미르",
+   "weight": 1.13,
+   "shares": 2776.0,
+   "amount": 17766400.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.32,
+   "shares": 0.0,
+   "amount": 5045925.0,
    "over_cap": false
   }
  ],
  "breach_summary": {
   "cap_pct": 10.0,
   "verified": true,
-  "count": 4,
-  "total_sell": 20836533300,
+  "count": 3,
+  "total_sell": 21737727000,
   "items": [
    {
     "code": "099320",
     "name": "쎄트렉아이",
-    "weight": 13.68,
+    "weight": 14.23,
     "cap_pct": 10.0,
-    "excess_pp": 3.68,
-    "sell_amount": 9557328000
+    "excess_pp": 4.23,
+    "sell_amount": 10985733000
    },
    {
     "code": "218410",
     "name": "RFHIC",
-    "weight": 13.059,
+    "weight": 13.03,
     "cap_pct": 10.0,
-    "excess_pp": 3.059,
-    "sell_amount": 7944528900
+    "excess_pp": 3.03,
+    "sell_amount": 7869213000
    },
    {
     "code": "347700",
     "name": "스피어",
-    "weight": 11.125,
+    "weight": 11.11,
     "cap_pct": 10.0,
-    "excess_pp": 1.125,
-    "sell_amount": 2921737500
-   },
-   {
-    "code": "189300",
-    "name": "인텔리안테크",
-    "weight": 10.159,
-    "cap_pct": 10.0,
-    "excess_pp": 0.159,
-    "sell_amount": 412938900
+    "excess_pp": 1.11,
+    "sell_amount": 2882781000
    }
   ]
  },

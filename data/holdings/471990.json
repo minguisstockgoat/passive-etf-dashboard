@@ -2,81 +2,81 @@
  "ticker": "471990",
  "name": "KODEX AI반도체핵심장비",
  "manager": "KODEX",
- "source": "삼성 KODEX",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 99.99,
- "count": 18,
+ "total_weight": 100.0,
+ "count": 19,
  "holdings": [
   {
    "code": "042700",
    "name": "한미반도체",
-   "weight": 20.45,
+   "weight": 20.25,
    "shares": 1104.0,
-   "amount": 180945600.0,
+   "amount": 178848000.0,
    "over_cap": true
   },
   {
    "code": "007660",
    "name": "이수페타시스",
-   "weight": 19.64,
+   "weight": 19.41,
    "shares": 2336.0,
-   "amount": 173798400.0,
+   "amount": 171462400.0,
    "over_cap": false
   },
   {
    "code": "036930",
    "name": "주성엔지니어링",
-   "weight": 16.0,
+   "weight": 16.19,
    "shares": 1007.0,
-   "amount": 141584200.0,
+   "amount": 142994000.0,
    "over_cap": false
   },
   {
    "code": "353200",
    "name": "대덕전자",
-   "weight": 15.77,
+   "weight": 15.24,
    "shares": 1731.0,
-   "amount": 139518600.0,
+   "amount": 134671800.0,
    "over_cap": false
   },
   {
    "code": "058470",
    "name": "리노공업",
-   "weight": 8.17,
+   "weight": 8.31,
    "shares": 1369.0,
-   "amount": 72283200.0,
+   "amount": 73378400.0,
    "over_cap": false
   },
   {
    "code": "222800",
    "name": "심텍",
-   "weight": 6.06,
+   "weight": 5.98,
    "shares": 534.0,
-   "amount": 53613600.0,
+   "amount": 52812600.0,
    "over_cap": false
   },
   {
    "code": "039030",
    "name": "이오테크닉스",
-   "weight": 5.75,
+   "weight": 5.8,
    "shares": 174.0,
-   "amount": 50895000.0,
+   "amount": 51243000.0,
    "over_cap": false
   },
   {
    "code": "095340",
    "name": "ISC",
-   "weight": 3.42,
+   "weight": 3.41,
    "shares": 277.0,
-   "amount": 30220700.0,
+   "amount": 30082200.0,
    "over_cap": false
   },
   {
    "code": "403870",
    "name": "HPSP",
-   "weight": 1.38,
+   "weight": 1.4,
    "shares": 297.0,
-   "amount": 12191850.0,
+   "amount": 12384900.0,
    "over_cap": false
   },
   {
@@ -84,7 +84,7 @@
    "name": "피에스케이홀딩스",
    "weight": 1.24,
    "shares": 72.0,
-   "amount": 10980000.0,
+   "amount": 10965600.0,
    "over_cap": false
   },
   {
@@ -92,7 +92,7 @@
    "name": "하나마이크론",
    "weight": 0.7,
    "shares": 272.0,
-   "amount": 6215200.0,
+   "amount": 6188000.0,
    "over_cap": false
   },
   {
@@ -100,7 +100,7 @@
    "name": "티엘비",
    "weight": 0.36,
    "shares": 71.0,
-   "amount": 3216300.0,
+   "amount": 3219850.0,
    "over_cap": false
   },
   {
@@ -108,15 +108,15 @@
    "name": "브이엠",
    "weight": 0.29,
    "shares": 71.0,
-   "amount": 2545350.0,
+   "amount": 2566650.0,
    "over_cap": false
   },
   {
    "code": "131290",
    "name": "티에스이",
-   "weight": 0.27,
+   "weight": 0.26,
    "shares": 14.0,
-   "amount": 2360400.0,
+   "amount": 2324000.0,
    "over_cap": false
   },
   {
@@ -124,7 +124,7 @@
    "name": "파크시스템스",
    "weight": 0.13,
    "shares": 7.0,
-   "amount": 1190000.0,
+   "amount": 1190700.0,
    "over_cap": false
   },
   {
@@ -132,7 +132,7 @@
    "name": "테크윙",
    "weight": 0.13,
    "shares": 35.0,
-   "amount": 1113000.0,
+   "amount": 1118250.0,
    "over_cap": false
   },
   {
@@ -140,7 +140,7 @@
    "name": "두산테스나",
    "weight": 0.12,
    "shares": 17.0,
-   "amount": 1064200.0,
+   "amount": 1050600.0,
    "over_cap": false
   },
   {
@@ -148,7 +148,15 @@
    "name": "SFA반도체",
    "weight": 0.11,
    "shares": 104.0,
-   "amount": 993200.0,
+   "amount": 969280.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.67,
+   "shares": 0.0,
+   "amount": 5940785.0,
    "over_cap": false
   }
  ],
@@ -156,15 +164,15 @@
   "cap_pct": 20.0,
   "verified": true,
   "count": 1,
-  "total_sell": 1814347125,
+  "total_sell": 1007970625,
   "items": [
    {
     "code": "042700",
     "name": "한미반도체",
-    "weight": 20.45,
+    "weight": 20.25,
     "cap_pct": 20.0,
-    "excess_pp": 0.45,
-    "sell_amount": 1814347125
+    "excess_pp": 0.25,
+    "sell_amount": 1007970625
    }
   ]
  },

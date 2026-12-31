@@ -2,89 +2,97 @@
  "ticker": "457990",
  "name": "PLUS 태양광&ESS",
  "manager": "PLUS",
- "source": "한화 PLUS",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 99.71,
- "count": 10,
+ "total_weight": 100.01,
+ "count": 11,
  "holdings": [
   {
    "code": "010060",
    "name": "OCI홀딩스",
-   "weight": 22.1942,
+   "weight": 21.9,
    "shares": 1551.0,
-   "amount": 0.0,
+   "amount": 362158500.0,
    "over_cap": true
   },
   {
    "code": "009830",
    "name": "한화솔루션",
-   "weight": 20.331,
+   "weight": 20.18,
    "shares": 12223.0,
-   "amount": 0.0,
+   "amount": 333687900.0,
    "over_cap": true
   },
   {
    "code": "475150",
    "name": "SK이터닉스",
-   "weight": 15.2962,
+   "weight": 15.45,
    "shares": 6706.0,
-   "amount": 0.0,
+   "amount": 255498600.0,
    "over_cap": false
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
-   "weight": 9.0616,
+   "weight": 9.28,
    "shares": 418.0,
-   "amount": 0.0,
+   "amount": 153406000.0,
    "over_cap": false
   },
   {
    "code": "006400",
    "name": "삼성SDI",
-   "weight": 8.6604,
+   "weight": 8.62,
    "shares": 301.0,
-   "amount": 0.0,
+   "amount": 142523500.0,
    "over_cap": false
   },
   {
    "code": "010120",
    "name": "LS ELECTRIC",
-   "weight": 6.8879,
+   "weight": 6.6,
    "shares": 697.0,
-   "amount": 0.0,
+   "amount": 109150200.0,
    "over_cap": false
   },
   {
    "code": "322000",
    "name": "HD현대에너지솔루션",
-   "weight": 5.4157,
+   "weight": 5.55,
    "shares": 811.0,
-   "amount": 0.0,
+   "amount": 91724100.0,
    "over_cap": false
   },
   {
    "code": "389260",
    "name": "대명에너지",
-   "weight": 5.3159,
+   "weight": 5.23,
    "shares": 5803.0,
-   "amount": 0.0,
+   "amount": 86522730.0,
    "over_cap": false
   },
   {
    "code": "247540",
    "name": "에코프로비엠",
-   "weight": 3.3198,
+   "weight": 3.61,
    "shares": 520.0,
-   "amount": 0.0,
+   "amount": 59696000.0,
    "over_cap": false
   },
   {
    "code": "003670",
    "name": "포스코퓨처엠",
-   "weight": 3.229,
+   "weight": 3.3,
    "shares": 294.0,
-   "amount": 0.0,
+   "amount": 54625200.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.29,
+   "shares": 0.0,
+   "amount": 4716134.0,
    "over_cap": false
   }
  ],
@@ -92,23 +100,23 @@
   "cap_pct": 20.0,
   "verified": false,
   "count": 2,
-  "total_sell": 4953330375,
+  "total_sell": 4080367200,
   "items": [
    {
     "code": "010060",
     "name": "OCI홀딩스",
-    "weight": 22.194,
+    "weight": 21.9,
     "cap_pct": 20.0,
-    "excess_pp": 2.194,
-    "sell_amount": 4304002710
+    "excess_pp": 1.9,
+    "sell_amount": 3727258500
    },
    {
     "code": "009830",
     "name": "한화솔루션",
-    "weight": 20.331,
+    "weight": 20.18,
     "cap_pct": 20.0,
-    "excess_pp": 0.331,
-    "sell_amount": 649327665
+    "excess_pp": 0.18,
+    "sell_amount": 353108700
    }
   ]
  },

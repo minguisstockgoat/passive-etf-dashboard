@@ -2,65 +2,65 @@
  "ticker": "0080G0",
  "name": "KODEX 방산TOP10",
  "manager": "KODEX",
- "source": "삼성 KODEX",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 100.0,
- "count": 10,
+ "total_weight": 100.02,
+ "count": 11,
  "holdings": [
-  {
-   "code": "012450",
-   "name": "한화에어로스페이스",
-   "weight": 19.66,
-   "shares": 200.0,
-   "amount": 155400000.0,
-   "over_cap": false
-  },
   {
    "code": "047810",
    "name": "한국항공우주",
-   "weight": 19.51,
+   "weight": 19.34,
    "shares": 1359.0,
-   "amount": 154246500.0,
+   "amount": 151256700.0,
    "over_cap": false
   },
   {
    "code": "079550",
    "name": "LIG디펜스앤에어로스페이스",
-   "weight": 19.08,
+   "weight": 19.25,
    "shares": 331.0,
-   "amount": 150770500.0,
+   "amount": 150605000.0,
+   "over_cap": false
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "weight": 19.23,
+   "shares": 200.0,
+   "amount": 150400000.0,
    "over_cap": false
   },
   {
    "code": "064350",
    "name": "현대로템",
-   "weight": 18.87,
+   "weight": 18.71,
    "shares": 1975.0,
-   "amount": 149112500.0,
+   "amount": 146347500.0,
    "over_cap": false
   },
   {
    "code": "272210",
    "name": "한화시스템",
-   "weight": 16.82,
+   "weight": 17.42,
    "shares": 1676.0,
-   "amount": 132906800.0,
+   "amount": 136258800.0,
    "over_cap": false
   },
   {
    "code": "103140",
    "name": "풍산",
-   "weight": 2.77,
+   "weight": 2.69,
    "shares": 390.0,
-   "amount": 21918000.0,
+   "amount": 21060000.0,
    "over_cap": false
   },
   {
    "code": "347700",
    "name": "스피어",
-   "weight": 1.36,
+   "weight": 1.38,
    "shares": 343.0,
-   "amount": 10718750.0,
+   "amount": 10821650.0,
    "over_cap": false
   },
   {
@@ -68,23 +68,31 @@
    "name": "인텔리안테크",
    "weight": 1.15,
    "shares": 117.0,
-   "amount": 9126000.0,
+   "amount": 8973900.0,
    "over_cap": false
   },
   {
    "code": "214430",
    "name": "아이쓰리시스템",
-   "weight": 0.67,
+   "weight": 0.68,
    "shares": 86.0,
-   "amount": 5306200.0,
+   "amount": 5280400.0,
    "over_cap": false
   },
   {
    "code": "010820",
    "name": "퍼스텍",
-   "weight": 0.11,
+   "weight": 0.12,
    "shares": 194.0,
-   "amount": 896280.0,
+   "amount": 902100.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": 0.05,
+   "shares": 0.0,
+   "amount": 373961.0,
    "over_cap": false
   }
  ],

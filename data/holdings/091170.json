@@ -2,89 +2,97 @@
  "ticker": "091170",
  "name": "KODEX 은행",
  "manager": "KODEX",
- "source": "삼성 KODEX",
+ "source": "KRX PDF (운용사 사이트 대체)",
  "asof": "2026-12-30",
- "total_weight": 100.01,
- "count": 10,
+ "total_weight": 100.0,
+ "count": 11,
  "holdings": [
   {
    "code": "086790",
    "name": "하나금융지주",
-   "weight": 20.06,
+   "weight": 20.12,
    "shares": 1221.0,
-   "amount": 140537100.0,
+   "amount": 138949800.0,
    "over_cap": false
   },
   {
    "code": "316140",
    "name": "우리금융지주",
-   "weight": 19.63,
+   "weight": 19.56,
    "shares": 4501.0,
-   "amount": 137505550.0,
+   "amount": 135030000.0,
    "over_cap": false
   },
   {
    "code": "105560",
    "name": "KB금융",
-   "weight": 19.39,
+   "weight": 19.35,
    "shares": 938.0,
-   "amount": 135822400.0,
+   "amount": 133571200.0,
    "over_cap": false
   },
   {
    "code": "055550",
    "name": "신한지주",
-   "weight": 18.63,
+   "weight": 18.64,
    "shares": 1488.0,
-   "amount": 130497600.0,
+   "amount": 128712000.0,
    "over_cap": false
   },
   {
    "code": "323410",
    "name": "카카오뱅크",
-   "weight": 7.11,
+   "weight": 7.26,
    "shares": 2274.0,
-   "amount": 49800600.0,
+   "amount": 50141700.0,
    "over_cap": false
   },
   {
    "code": "024110",
    "name": "기업은행",
-   "weight": 4.86,
+   "weight": 4.9,
    "shares": 1820.0,
-   "amount": 34015800.0,
+   "amount": 33815600.0,
    "over_cap": false
   },
   {
    "code": "175330",
    "name": "JB금융지주",
-   "weight": 3.49,
+   "weight": 3.52,
    "shares": 1039.0,
-   "amount": 24468450.0,
+   "amount": 24312600.0,
    "over_cap": false
   },
   {
    "code": "138930",
    "name": "BNK금융지주",
-   "weight": 3.48,
+   "weight": 3.51,
    "shares": 1792.0,
-   "amount": 24407040.0,
+   "amount": 24227840.0,
    "over_cap": false
   },
   {
    "code": "139130",
    "name": "iM금융지주",
-   "weight": 2.1,
+   "weight": 2.14,
    "shares": 914.0,
-   "amount": 14715400.0,
+   "amount": 14761100.0,
    "over_cap": false
   },
   {
    "code": "279570",
    "name": "케이뱅크",
-   "weight": 1.26,
+   "weight": 1.27,
    "shares": 1852.0,
-   "amount": 8824780.0,
+   "amount": 8787740.0,
+   "over_cap": false
+  },
+  {
+   "code": "KRD010010001",
+   "name": "원화현금",
+   "weight": -0.27,
+   "shares": 0.0,
+   "amount": -1841953.0,
    "over_cap": false
   }
  ],
